@@ -111674,6 +111674,40 @@
         "updated_at": "2026-12-26T10:59:02.552Z"
       },
       {
+        "title": "Chapter 104",
+        "images": [
+          "CAACAgUAAyEGAAMBVfiD3gABAbVqay-eBo9ZUDAeRaAazBapshRNeHMAAuo4AAKAuHlVvlqGUUhHszA9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVray-eDRvVveUwe95FTjS_YKHCrVMAAus4AAKAuHlVS85h9m9Y1DI9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVsay-eE3QRCX5ll_Sk6n5xZTcXjKYAAuw4AAKAuHlV4s9BJUmL66k9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVtay-eGYvVHL2bAWz5zb-OVYfh4WsAAu04AAKAuHlV4vV8ZzDqK749BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVuay-eIDu2OKX3gKwjy0aWLzjxuNYAAu44AAKAuHlVmX9hcTpxruU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVvay-eJUi_0y2x95gwqxYmEHtJtucAAu84AAKAuHlV-d8jbo-ZjZc9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVway-eKQkHvHIRjMkWqM2U5HnKazMAAvA4AAKAuHlVjCs-OSvsePk9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVxay-eLWdP4dBCxoxzIb4GAAFfsA3pAALxOAACgLh5VTg5G-hHjdTuPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVyay-eMSWXF9Nf-4cwXGK2mqUZmP4AAvI4AAKAuHlVfT1c3RGGdW09BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbVzay-eNXxwH10_jxDNzb01TthNabQAAvU4AAKAuHlVbjdc5JDH1Eo9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV0ay-eOnt3Ct9bFt9zjLFqExThHYQAAvY4AAKAuHlVPiVp-emy98E9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV1ay-ePtDaJGdq-DQVDTuUXhf7H2UAAvc4AAKAuHlVzU_iaN_K2IE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV2ay-eQvaywmX12zx6xA_3LG11G7oAAvg4AAKAuHlV6xAtlIDkjfM9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV3ay-eRaVDuYXZZ9VgeXS-UqKtIgMAAvk4AAKAuHlV2brRlGZOA6k9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV4ay-eSKna_zFfct42TcJdjwVTuP4AAvo4AAKAuHlVhTDWdkLE8kM9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV5ay-eTDvt96nOAxSevhM_nvisjQgAAvs4AAKAuHlVsgRxLpwSHRc9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV6ay-eUuWHvmsJzES5l3y25EVJdSwAAv04AAKAuHlVRwvUX5R7Ah09BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV7ay-eVeOBulVdRqZDP2KchU6PUqkAAv44AAKAuHlViD7gtoHyTQ49BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV8ay-eWtVxRc9SlCsPt6HmLnC3NSMAAv84AAKAuHlVhGrfzn-5xWU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV9ay-eX8L5Qc8trEerlCqXOW0O-SAAAzkAAoC4eVUkTKYiwWJPaj0E",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV-ay-eZDqrSlbiA_rIeVbZj1Jz8bUAAgE5AAKAuHlVlPamA3cdzu89BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbV_ay-eaVn_8Dz-Ex9a1Ycvt-HOjI4AAgI5AAKAuHlVv7Kew4GhfOg9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbWAay-ebTbIo4rjy0Ik75TkBWOexqkAAgM5AAKAuHlVjylcq7ot0cQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbWBay-ecRVvyIKacAGzQ-wnXuLgLFMAAgU5AAKAuHlVTDooZox5ziQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbWCay-edVQYWDLjJvTLYnX1zV6QrYwAAgY5AAKAuHlViwO-f0LpBsE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbWDay-eeksJj_GF-3LSfj9LIiZxXpkAAgc5AAKAuHlVQIU2sr2bco89BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbWEay-efcb_VAVMV0M669BZh-7BMqAAAgg5AAKAuHlVpSOpB7PqkwE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAbWFay-egWhQM9OSRAs0L2N1HILBQzQAAgk5AAKAuHlVtYqnS1M6kNg9BA"
+        ],
+        "updated_at": "2026-12-26T11:01:23.249Z"
+      },
+      {
         "title": "Chapter 108",
         "images": [
           "CAACAgUAAyEGAAMBVfiD3gABAat_ay9aPNcRfAfMp6Bx385NRNqhAkIAAi4uAAKAuHlVY0jN04JkBXc9BA",
@@ -114408,7 +114442,7 @@
         "updated_at": "2026-12-26T09:14:06.434Z"
       }
     ],
-    "last_chapter_at": "2026-12-26T10:59:02.552Z"
+    "last_chapter_at": "2026-12-26T11:01:23.249Z"
   },
   "": {
     "ten_truyen": "Chim cú không vương miện (The Uncrowned Owl / Entwined / Vô miện chi hào)",
