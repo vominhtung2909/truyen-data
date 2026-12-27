@@ -134914,6 +134914,42 @@
         "updated_at": "2026-12-27T06:24:03.492Z"
       },
       {
+        "title": "Chapter 54",
+        "images": [
+          "CAACAgUAAyEGAAMBVfiD3gABAfxLazCvC6LvXyf97LAbWtiafHeEFRsAAsVVAAKOJoFVyU1u1_fJNi09BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxNazCvDaMhWEM_8iGHAivbCP8J1a0AAsdVAAKOJoFV84Z2oCiXl_s9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxPazCvELqp87W9wQVQtcrH2aRDiPkAAslVAAKOJoFVjT_na8ZyYAk9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxRazCvErv2kGg63MbQw0li3c7bNnwAAstVAAKOJoFVrvoAAUfHZN2SPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxTazCvFeHk2yQIvvA5YO18qgX_PC4AAs1VAAKOJoFV6P0HpKIjoOo9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxVazCvGNwMgHT3MKu_rUrM6Td8eXUAAs9VAAKOJoFVTpImpnhnmm89BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxYazCvG_20AuLxFpVPJOTdm1aAIpMAAtJVAAKOJoFVZy0vksf4kYU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxaazCvHoJWkrStlgg2fyuuLjI72mEAAtRVAAKOJoFVLGkQl_zjBjQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxeazCvRy7jkAABMaXqmDgzJ2Ng78rUAALYVQACjiaBVVB0Nc6rXOGwPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxhazCvS6IN-2NnzBxWPBohY5UX8HQAAttVAAKOJoFVmf2E2K1oE1Q9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxjazCvUPENMypUAAEKZZo_oVkOOk7eAALdVQACjiaBVcXi5oojLgABHj0E",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxlazCvUwtway7UbC_Sti4ZaDUi0fEAAt9VAAKOJoFVCm50YcM2Ljc9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxoazCvVrqfMAZA_BWQviarSVS_aQ8AAuJVAAKOJoFVog6ua2XIJtI9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxqazCvWsRLFSsVtylCEMJMvEKuCpQAAuRVAAKOJoFVGq2J8T9VmqY9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxsazCvXX2BlddsSDimbWSxtgkm7TMAAuZVAAKOJoFV9XmIcccI6p49BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxvazCvhm46G8AqRIDfgitfJjiI-tMAAulVAAKOJoFV3bIJPZbsxl09BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxwazCvi7BZy4E_-LLRljszCIdtnZkAAupVAAKOJoFVFhm8cjwcAuQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxxazCvkJ1BV3X5xR76upjpQXrij-YAAutVAAKOJoFVb4QOYYVz8rI9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxyazCvlPXWUPBd9FCxVOrQT-bC0uYAAuxVAAKOJoFVAhYtiZvZTnk9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfxzazCvl_LeFx-9nwzrrAqJsj7EhRkAAu1VAAKOJoFVo6LnwkvpdGE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx0azCvmvy4NbuAzrsGNWWTZpx19B8AAu5VAAKOJoFV400sqGgo3sQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx1azCvnHodHw54ij12MayF7zC2rukAAu9VAAKOJoFVLErng36qgc89BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx2azCvn0y-xvJYke3seWu3vR85LZwAAvBVAAKOJoFVTyWR0_Xn5Wg9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx3azCvo1il3v_c5cSN61UAAYNv5akSAALxVQACjiaBVVaB3vl4abvvPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx4azCvqZqhxl_OvzReDJNEk-iuuDwAAvJVAAKOJoFVGAzxpesIJZY9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx5azCvrodEGy_Wz-eBjSkBEfVPfc8AAvNVAAKOJoFVaM9NAsFXJWY9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx6azCvtHqC2Xuy-JhJFkmoEEVixIQAAvRVAAKOJoFVy35ZbMAhdtQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx7azCvuLphtvlSAAF3pAVJDngtofMcAAL1VQACjiaBVZUQb1xgQ6DUPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx8azCvvIhVP34mbvvA_cOeTy7N3sYAAvZVAAKOJoFVzTMMhJUfJJA9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAfx9azCvvjmP_Jd6XAkhPa-2mvwjoJEAAvdVAAKOJoFV2Uwlbev69No9BA"
+        ],
+        "updated_at": "2026-12-27T06:27:12.156Z"
+      },
+      {
         "title": "Chapter 60",
         "images": [
           "CAACAgUAAyEGAAMBVfiD3gABAflNazCMUtxEZoofqWY1Eh7wzprqR1gAAo9SAAKOJoFV-TY-9g0e7-k9BA",
@@ -135480,7 +135516,7 @@
         "updated_at": "2026-12-27T04:20:39.975Z"
       }
     ],
-    "last_chapter_at": "2026-12-27T06:24:03.492Z"
+    "last_chapter_at": "2026-12-27T06:27:12.156Z"
   },
   "": {
     "ten_truyen": "Chim cú không vương miện (The Uncrowned Owl / Entwined / Vô miện chi hào)",
