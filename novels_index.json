@@ -1206,8 +1206,8 @@
   },
   "243": {
     "file": "novels/243.json",
-    "chapters": 34,
-    "updatedAt": "2026-12-27T08:45:54.272Z"
+    "chapters": 35,
+    "updatedAt": "2026-12-27T15:14:24.973Z"
   },
   "244": {
     "file": "novels/244.json",
@@ -1944,8 +1944,8 @@
     "chapters": 116,
     "updatedAt": "2026-12-27T13:17:28.441Z"
   },
-  "": {
-    "file": "novels/unknown.json",
+  "392": {
+    "file": "novels/392.json",
     "chapters": 85,
     "updatedAt": "2026-12-27T05:53:33.455Z"
   }
