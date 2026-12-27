@@ -948,5 +948,10 @@
     "file": "novels/190.json",
     "chapters": 20,
     "updatedAt": "2026-12-23T11:36:44.286Z"
+  },
+  "": {
+    "file": "novels/unknown.json",
+    "chapters": 85,
+    "updatedAt": "2026-12-27T05:53:33.455Z"
   }
 }
