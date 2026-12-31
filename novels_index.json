@@ -6,58 +6,58 @@
   },
   "2": {
     "file": "novels/2.json",
-    "chapters": 50,
-    "updatedAt": "2026-12-23T11:36:43.443Z"
+    "chapters": 55,
+    "updatedAt": "2026-12-31T10:51:32.288Z"
   },
   "3": {
     "file": "novels/3.json",
-    "chapters": 20,
-    "updatedAt": "2026-12-23T11:36:43.444Z"
+    "chapters": 106,
+    "updatedAt": "2026-12-31T10:56:32.312Z"
   },
   "4": {
     "file": "novels/4.json",
-    "chapters": 101,
-    "updatedAt": "2026-12-23T13:03:18.185Z"
+    "chapters": 177,
+    "updatedAt": "2026-12-31T11:01:03.529Z"
   },
   "5": {
     "file": "novels/5.json",
-    "chapters": 76,
-    "updatedAt": "2026-12-23T13:09:11.664Z"
+    "chapters": 123,
+    "updatedAt": "2026-12-31T11:04:05.336Z"
   },
   "6": {
     "file": "novels/6.json",
-    "chapters": 47,
-    "updatedAt": "2026-12-23T11:36:43.473Z"
+    "chapters": 127,
+    "updatedAt": "2026-12-31T11:08:19.463Z"
   },
   "7": {
     "file": "novels/7.json",
-    "chapters": 80,
-    "updatedAt": "2026-12-23T13:09:46.869Z"
+    "chapters": 81,
+    "updatedAt": "2026-12-31T11:08:27.188Z"
   },
   "8": {
     "file": "novels/8.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-23T13:09:50.076Z"
+    "chapters": 86,
+    "updatedAt": "2026-12-31T11:09:41.382Z"
   },
   "9": {
     "file": "novels/9.json",
-    "chapters": 34,
-    "updatedAt": "2026-12-23T11:36:43.493Z"
+    "chapters": 90,
+    "updatedAt": "2026-12-31T11:10:51.850Z"
   },
   "10": {
     "file": "novels/10.json",
-    "chapters": 56,
-    "updatedAt": "2026-12-23T13:10:02.877Z"
+    "chapters": 95,
+    "updatedAt": "2026-12-31T11:12:48.743Z"
   },
   "11": {
     "file": "novels/11.json",
-    "chapters": 39,
-    "updatedAt": "2026-12-23T11:36:43.503Z"
+    "chapters": 178,
+    "updatedAt": "2026-12-31T11:20:37.106Z"
   },
   "12": {
     "file": "novels/12.json",
-    "chapters": 178,
-    "updatedAt": "2026-12-23T13:12:58.113Z"
+    "chapters": 179,
+    "updatedAt": "2026-12-31T11:20:39.046Z"
   },
   "13": {
     "file": "novels/13.json",
@@ -66,58 +66,58 @@
   },
   "14": {
     "file": "novels/14.json",
-    "chapters": 2,
-    "updatedAt": "2026-12-23T11:36:43.512Z"
+    "chapters": 14,
+    "updatedAt": "2026-12-31T11:20:54.668Z"
   },
   "15": {
     "file": "novels/15.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-23T11:36:43.512Z"
+    "chapters": 14,
+    "updatedAt": "2026-12-31T11:20:56.198Z"
   },
   "16": {
     "file": "novels/16.json",
-    "chapters": 6,
-    "updatedAt": "2026-12-23T11:36:43.513Z"
+    "chapters": 7,
+    "updatedAt": "2026-12-31T11:20:58.389Z"
   },
   "17": {
     "file": "novels/17.json",
-    "chapters": 4,
-    "updatedAt": "2026-12-23T11:36:43.514Z"
+    "chapters": 86,
+    "updatedAt": "2026-12-31T11:22:54.356Z"
   },
   "18": {
     "file": "novels/18.json",
-    "chapters": 82,
-    "updatedAt": "2026-12-23T13:13:35.769Z"
+    "chapters": 199,
+    "updatedAt": "2026-12-31T11:26:01.965Z"
   },
   "19": {
     "file": "novels/19.json",
-    "chapters": 117,
-    "updatedAt": "2026-12-23T13:15:03.285Z"
+    "chapters": 121,
+    "updatedAt": "2026-12-31T11:26:07.119Z"
   },
   "20": {
     "file": "novels/20.json",
-    "chapters": 29,
-    "updatedAt": "2026-12-23T11:36:43.531Z"
+    "chapters": 116,
+    "updatedAt": "2026-12-31T11:27:45.938Z"
   },
   "21": {
     "file": "novels/21.json",
-    "chapters": 87,
-    "updatedAt": "2026-12-23T13:15:59.712Z"
+    "chapters": 112,
+    "updatedAt": "2026-12-31T11:28:13.523Z"
   },
   "22": {
     "file": "novels/22.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-23T11:36:43.542Z"
+    "chapters": 133,
+    "updatedAt": "2026-12-31T11:30:19.215Z"
   },
   "23": {
     "file": "novels/23.json",
-    "chapters": 108,
-    "updatedAt": "2026-12-23T13:17:09.235Z"
+    "chapters": 116,
+    "updatedAt": "2026-12-31T11:30:29.106Z"
   },
   "24": {
     "file": "novels/24.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-23T11:36:43.548Z"
+    "chapters": 15,
+    "updatedAt": "2026-12-31T11:30:37.247Z"
   },
   "25": {
     "file": "novels/25.json",
@@ -126,13 +126,13 @@
   },
   "26": {
     "file": "novels/26.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-23T11:36:43.549Z"
+    "chapters": 13,
+    "updatedAt": "2026-12-31T11:30:41.749Z"
   },
   "27": {
     "file": "novels/27.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-23T11:36:43.551Z"
+    "chapters": 14,
+    "updatedAt": "2026-12-31T11:30:42.954Z"
   },
   "28": {
     "file": "novels/28.json",
@@ -141,58 +141,58 @@
   },
   "29": {
     "file": "novels/29.json",
-    "chapters": 189,
-    "updatedAt": "2026-12-23T13:20:08.103Z"
+    "chapters": 214,
+    "updatedAt": "2026-12-31T11:31:09.504Z"
   },
   "30": {
     "file": "novels/30.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-23T11:36:43.565Z"
+    "chapters": 70,
+    "updatedAt": "2026-12-31T11:32:01.154Z"
   },
   "31": {
     "file": "novels/31.json",
-    "chapters": 65,
-    "updatedAt": "2026-12-23T13:20:29.919Z"
+    "chapters": 70,
+    "updatedAt": "2026-12-31T11:32:07.264Z"
   },
   "32": {
     "file": "novels/32.json",
-    "chapters": 5,
-    "updatedAt": "2026-12-23T11:36:43.573Z"
+    "chapters": 18,
+    "updatedAt": "2026-12-31T11:32:21.732Z"
   },
   "33": {
     "file": "novels/33.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-23T11:36:43.574Z"
+    "chapters": 46,
+    "updatedAt": "2026-12-31T11:32:58.858Z"
   },
   "34": {
     "file": "novels/34.json",
-    "chapters": 44,
-    "updatedAt": "2026-12-23T11:36:43.581Z"
+    "chapters": 136,
+    "updatedAt": "2026-12-31T11:36:45.880Z"
   },
   "35": {
     "file": "novels/35.json",
-    "chapters": 92,
-    "updatedAt": "2026-12-23T13:21:20.119Z"
+    "chapters": 124,
+    "updatedAt": "2026-12-31T11:38:52.656Z"
   },
   "36": {
     "file": "novels/36.json",
-    "chapters": 32,
-    "updatedAt": "2026-12-23T11:36:43.590Z"
+    "chapters": 36,
+    "updatedAt": "2026-12-31T11:39:08.679Z"
   },
   "37": {
     "file": "novels/37.json",
-    "chapters": 4,
-    "updatedAt": "2026-12-23T11:36:43.591Z"
+    "chapters": 46,
+    "updatedAt": "2026-12-31T11:42:16.935Z"
   },
   "38": {
     "file": "novels/38.json",
-    "chapters": 45,
-    "updatedAt": "2026-12-23T11:36:43.596Z"
+    "chapters": 46,
+    "updatedAt": "2026-12-31T11:42:23.719Z"
   },
   "39": {
     "file": "novels/39.json",
-    "chapters": 4,
-    "updatedAt": "2026-12-23T11:36:43.597Z"
+    "chapters": 49,
+    "updatedAt": "2026-12-31T11:45:45.942Z"
   },
   "40": {
     "file": "novels/40.json",
@@ -201,18 +201,18 @@
   },
   "41": {
     "file": "novels/41.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-23T11:36:43.605Z"
+    "chapters": 35,
+    "updatedAt": "2026-12-31T11:47:10.524Z"
   },
   "42": {
     "file": "novels/42.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-23T11:36:43.608Z"
+    "chapters": 140,
+    "updatedAt": "2026-12-31T11:53:00.425Z"
   },
   "43": {
     "file": "novels/43.json",
-    "chapters": 105,
-    "updatedAt": "2026-12-23T13:22:30.488Z"
+    "chapters": 266,
+    "updatedAt": "2026-12-31T11:59:14.906Z"
   },
   "44": {
     "file": "novels/44.json",
@@ -221,193 +221,193 @@
   },
   "45": {
     "file": "novels/45.json",
-    "chapters": 161,
-    "updatedAt": "2026-12-23T13:27:13.051Z"
+    "chapters": 173,
+    "updatedAt": "2026-12-31T11:59:33.041Z"
   },
   "46": {
     "file": "novels/46.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-23T11:36:43.627Z"
+    "chapters": 14,
+    "updatedAt": "2026-12-31T11:59:36.375Z"
   },
   "47": {
     "file": "novels/47.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-23T11:36:43.628Z"
+    "chapters": 196,
+    "updatedAt": "2026-12-31T12:03:23.262Z"
   },
   "48": {
     "file": "novels/48.json",
-    "chapters": 196,
-    "updatedAt": "2026-12-23T13:30:36.302Z"
+    "chapters": 197,
+    "updatedAt": "2026-12-31T12:03:24.493Z"
   },
   "49": {
     "file": "novels/49.json",
-    "chapters": 5,
-    "updatedAt": "2026-12-23T11:36:43.632Z"
+    "chapters": 59,
+    "updatedAt": "2026-12-31T12:04:24.616Z"
   },
   "50": {
     "file": "novels/50.json",
-    "chapters": 58,
-    "updatedAt": "2026-12-23T13:30:49.648Z"
+    "chapters": 59,
+    "updatedAt": "2026-12-31T12:04:26.661Z"
   },
   "51": {
     "file": "novels/51.json",
-    "chapters": 4,
-    "updatedAt": "2026-12-23T11:36:43.643Z"
+    "chapters": 10,
+    "updatedAt": "2026-12-31T12:04:32.880Z"
   },
   "52": {
     "file": "novels/52.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-23T11:36:43.644Z"
+    "chapters": 30,
+    "updatedAt": "2026-12-31T12:04:57.769Z"
   },
   "53": {
     "file": "novels/53.json",
-    "chapters": 29,
-    "updatedAt": "2026-12-23T11:36:43.645Z"
+    "chapters": 58,
+    "updatedAt": "2026-12-31T12:05:32.820Z"
   },
   "54": {
     "file": "novels/54.json",
-    "chapters": 56,
-    "updatedAt": "2026-12-23T13:31:00.079Z"
+    "chapters": 102,
+    "updatedAt": "2026-12-31T12:06:30.638Z"
   },
   "55": {
     "file": "novels/55.json",
-    "chapters": 93,
-    "updatedAt": "2026-12-23T13:32:04.089Z"
+    "chapters": 131,
+    "updatedAt": "2026-12-31T12:07:08.339Z"
   },
   "56": {
     "file": "novels/56.json",
-    "chapters": 38,
-    "updatedAt": "2026-12-23T11:36:43.656Z"
+    "chapters": 43,
+    "updatedAt": "2026-12-31T12:07:14.152Z"
   },
   "57": {
     "file": "novels/57.json",
-    "chapters": 5,
-    "updatedAt": "2026-12-23T11:36:43.657Z"
+    "chapters": 53,
+    "updatedAt": "2026-12-31T12:15:49.460Z"
   },
   "58": {
     "file": "novels/58.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-23T13:32:07.823Z"
+    "chapters": 147,
+    "updatedAt": "2026-12-31T12:17:44.686Z"
   },
   "59": {
     "file": "novels/59.json",
-    "chapters": 146,
-    "updatedAt": "2026-12-23T13:34:13.440Z"
+    "chapters": 155,
+    "updatedAt": "2026-12-31T12:17:57.129Z"
   },
   "60": {
     "file": "novels/60.json",
-    "chapters": 130,
-    "updatedAt": "2026-12-23T13:35:57.572Z"
+    "chapters": 151,
+    "updatedAt": "2026-12-31T12:18:22.061Z"
   },
   "61": {
     "file": "novels/61.json",
-    "chapters": 72,
-    "updatedAt": "2026-12-23T13:36:24.966Z"
+    "chapters": 76,
+    "updatedAt": "2026-12-31T12:18:27.393Z"
   },
   "62": {
     "file": "novels/62.json",
-    "chapters": 56,
-    "updatedAt": "2026-12-23T13:36:33.368Z"
+    "chapters": 69,
+    "updatedAt": "2026-12-31T12:18:42.228Z"
   },
   "63": {
     "file": "novels/63.json",
-    "chapters": 49,
-    "updatedAt": "2026-12-23T11:36:43.703Z"
+    "chapters": 105,
+    "updatedAt": "2026-12-31T12:19:50.001Z"
   },
   "64": {
     "file": "novels/64.json",
-    "chapters": 92,
-    "updatedAt": "2026-12-23T13:37:29.194Z"
+    "chapters": 350,
+    "updatedAt": "2026-12-31T12:24:58.038Z"
   },
   "65": {
     "file": "novels/65.json",
-    "chapters": 349,
-    "updatedAt": "2026-12-23T13:43:44.596Z"
+    "chapters": 399,
+    "updatedAt": "2026-12-31T12:25:56.614Z"
   },
   "66": {
     "file": "novels/66.json",
-    "chapters": 50,
-    "updatedAt": "2026-12-23T11:36:43.718Z"
+    "chapters": 120,
+    "updatedAt": "2026-12-31T12:27:34.499Z"
   },
   "67": {
     "file": "novels/67.json",
-    "chapters": 70,
-    "updatedAt": "2026-12-23T13:44:13.484Z"
+    "chapters": 137,
+    "updatedAt": "2026-12-31T12:28:52.136Z"
   },
   "68": {
     "file": "novels/68.json",
-    "chapters": 67,
-    "updatedAt": "2026-12-23T13:44:34.985Z"
+    "chapters": 134,
+    "updatedAt": "2026-12-31T12:30:08.707Z"
   },
   "69": {
     "file": "novels/69.json",
-    "chapters": 67,
-    "updatedAt": "2026-12-23T13:44:57.895Z"
+    "chapters": 156,
+    "updatedAt": "2026-12-31T12:31:59.711Z"
   },
   "70": {
     "file": "novels/70.json",
-    "chapters": 89,
-    "updatedAt": "2026-12-23T13:45:46.115Z"
+    "chapters": 187,
+    "updatedAt": "2026-12-31T12:33:54.609Z"
   },
   "71": {
     "file": "novels/71.json",
-    "chapters": 98,
-    "updatedAt": "2026-12-23T13:46:47.643Z"
+    "chapters": 100,
+    "updatedAt": "2026-12-31T12:33:58.187Z"
   },
   "72": {
     "file": "novels/72.json",
-    "chapters": 92,
-    "updatedAt": "2026-12-23T13:47:48.758Z"
+    "chapters": 123,
+    "updatedAt": "2026-12-31T12:34:34.372Z"
   },
   "73": {
     "file": "novels/73.json",
-    "chapters": 31,
-    "updatedAt": "2026-12-23T11:36:43.766Z"
+    "chapters": 88,
+    "updatedAt": "2026-12-31T12:35:52.109Z"
   },
   "74": {
     "file": "novels/74.json",
-    "chapters": 57,
-    "updatedAt": "2026-12-23T13:47:57.938Z"
+    "chapters": 153,
+    "updatedAt": "2026-12-31T12:37:41.644Z"
   },
   "75": {
     "file": "novels/75.json",
-    "chapters": 96,
-    "updatedAt": "2026-12-23T13:48:56.647Z"
+    "chapters": 149,
+    "updatedAt": "2026-12-31T12:38:41.590Z"
   },
   "76": {
     "file": "novels/76.json",
-    "chapters": 53,
-    "updatedAt": "2026-12-23T13:49:01.421Z"
+    "chapters": 183,
+    "updatedAt": "2026-12-31T12:41:11.195Z"
   },
   "77": {
     "file": "novels/77.json",
-    "chapters": 130,
-    "updatedAt": "2026-12-23T13:50:37.569Z"
+    "chapters": 158,
+    "updatedAt": "2026-12-31T12:41:44.629Z"
   },
   "78": {
     "file": "novels/78.json",
-    "chapters": 30,
-    "updatedAt": "2026-12-23T11:36:43.791Z"
+    "chapters": 129,
+    "updatedAt": "2026-12-31T12:43:49.019Z"
   },
   "79": {
     "file": "novels/79.json",
-    "chapters": 128,
-    "updatedAt": "2026-12-23T13:52:16.646Z"
+    "chapters": 129,
+    "updatedAt": "2026-12-31T12:43:50.925Z"
   },
   "80": {
     "file": "novels/80.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-23T11:36:43.802Z"
+    "chapters": 46,
+    "updatedAt": "2026-12-31T12:43:57.254Z"
   },
   "81": {
     "file": "novels/81.json",
-    "chapters": 45,
-    "updatedAt": "2026-12-23T11:36:43.807Z"
+    "chapters": 124,
+    "updatedAt": "2026-12-31T12:47:25.429Z"
   },
   "82": {
     "file": "novels/82.json",
-    "chapters": 79,
-    "updatedAt": "2026-12-23T13:52:50.503Z"
+    "chapters": 134,
+    "updatedAt": "2026-12-31T12:50:26.391Z"
   },
   "83": {
     "file": "novels/83.json",
@@ -416,28 +416,28 @@
   },
   "84": {
     "file": "novels/84.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:43.817Z"
+    "chapters": 104,
+    "updatedAt": "2026-12-31T12:56:07.402Z"
   },
   "85": {
     "file": "novels/85.json",
-    "chapters": 94,
-    "updatedAt": "2026-12-23T13:53:46.788Z"
+    "chapters": 123,
+    "updatedAt": "2026-12-31T12:56:48.699Z"
   },
   "86": {
     "file": "novels/86.json",
-    "chapters": 29,
-    "updatedAt": "2026-12-23T11:36:43.824Z"
+    "chapters": 105,
+    "updatedAt": "2026-12-31T12:58:56.035Z"
   },
   "87": {
     "file": "novels/87.json",
-    "chapters": 76,
-    "updatedAt": "2026-12-23T13:54:15.394Z"
+    "chapters": 83,
+    "updatedAt": "2026-12-31T12:59:12.997Z"
   },
   "88": {
     "file": "novels/88.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-23T11:36:43.830Z"
+    "chapters": 31,
+    "updatedAt": "2026-12-31T12:59:56.826Z"
   },
   "89": {
     "file": "novels/89.json",
@@ -446,53 +446,53 @@
   },
   "90": {
     "file": "novels/90.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-23T11:36:43.834Z"
+    "chapters": 46,
+    "updatedAt": "2026-12-31T13:01:15.797Z"
   },
   "91": {
     "file": "novels/91.json",
-    "chapters": 34,
-    "updatedAt": "2026-12-23T11:36:43.837Z"
+    "chapters": 66,
+    "updatedAt": "2026-12-31T13:03:02.520Z"
   },
   "92": {
     "file": "novels/92.json",
-    "chapters": 33,
-    "updatedAt": "2026-12-23T11:36:43.838Z"
+    "chapters": 58,
+    "updatedAt": "2026-12-31T13:03:48.667Z"
   },
   "93": {
     "file": "novels/93.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-23T11:36:43.839Z"
+    "chapters": 32,
+    "updatedAt": "2026-12-31T13:03:59.001Z"
   },
   "94": {
     "file": "novels/94.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-23T11:36:43.840Z"
+    "chapters": 212,
+    "updatedAt": "2026-12-31T13:15:27.774Z"
   },
   "95": {
     "file": "novels/95.json",
-    "chapters": 210,
-    "updatedAt": "2026-12-23T13:57:36.032Z"
+    "chapters": 313,
+    "updatedAt": "2026-12-31T13:19:45.506Z"
   },
   "96": {
     "file": "novels/96.json",
-    "chapters": 103,
-    "updatedAt": "2026-12-23T13:58:38.138Z"
+    "chapters": 274,
+    "updatedAt": "2026-12-31T13:24:05.641Z"
   },
   "97": {
     "file": "novels/97.json",
-    "chapters": 171,
-    "updatedAt": "2026-12-23T14:01:09.631Z"
+    "chapters": 293,
+    "updatedAt": "2026-12-31T13:27:43.290Z"
   },
   "98": {
     "file": "novels/98.json",
-    "chapters": 122,
-    "updatedAt": "2026-12-23T14:02:44.135Z"
+    "chapters": 174,
+    "updatedAt": "2026-12-31T13:28:47.287Z"
   },
   "99": {
     "file": "novels/99.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-23T14:02:46.988Z"
+    "chapters": 376,
+    "updatedAt": "2026-12-31T13:36:10.857Z"
   },
   "100": {
     "file": "novels/100.json",
@@ -501,218 +501,218 @@
   },
   "101": {
     "file": "novels/101.json",
-    "chapters": 324,
-    "updatedAt": "2026-12-23T14:14:09.221Z"
+    "chapters": 979,
+    "updatedAt": "2026-12-31T14:02:38.119Z"
   },
   "102": {
     "file": "novels/102.json",
-    "chapters": 658,
-    "updatedAt": "2026-12-23T15:12:51.473Z"
+    "chapters": 749,
+    "updatedAt": "2026-12-31T14:04:42.175Z"
   },
   "103": {
     "file": "novels/103.json",
-    "chapters": 91,
-    "updatedAt": "2026-12-23T14:29:26.993Z"
+    "chapters": 236,
+    "updatedAt": "2026-12-31T14:08:09.478Z"
   },
   "104": {
     "file": "novels/104.json",
-    "chapters": 145,
-    "updatedAt": "2026-12-23T14:31:28.288Z"
+    "chapters": 167,
+    "updatedAt": "2026-12-31T14:08:36.147Z"
   },
   "105": {
     "file": "novels/105.json",
-    "chapters": 22,
-    "updatedAt": "2026-12-23T11:36:43.897Z"
+    "chapters": 29,
+    "updatedAt": "2026-12-31T14:08:45.954Z"
   },
   "106": {
     "file": "novels/106.json",
-    "chapters": 17,
-    "updatedAt": "2026-12-23T11:36:43.901Z"
+    "chapters": 78,
+    "updatedAt": "2026-12-31T14:10:17.945Z"
   },
   "107": {
     "file": "novels/107.json",
-    "chapters": 61,
-    "updatedAt": "2026-12-23T14:31:45.372Z"
+    "chapters": 179,
+    "updatedAt": "2026-12-31T14:13:07.580Z"
   },
   "108": {
     "file": "novels/108.json",
-    "chapters": 118,
-    "updatedAt": "2026-12-23T14:33:13.850Z"
+    "chapters": 237,
+    "updatedAt": "2026-12-31T14:15:56.130Z"
   },
   "109": {
     "file": "novels/109.json",
-    "chapters": 119,
-    "updatedAt": "2026-12-23T14:34:43.760Z"
+    "chapters": 129,
+    "updatedAt": "2026-12-31T14:16:10.204Z"
   },
   "110": {
     "file": "novels/110.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:43.916Z"
+    "chapters": 179,
+    "updatedAt": "2026-12-31T14:21:41.488Z"
   },
   "111": {
     "file": "novels/111.json",
-    "chapters": 169,
-    "updatedAt": "2026-12-23T14:37:18.149Z"
+    "chapters": 224,
+    "updatedAt": "2026-12-31T14:23:22.787Z"
   },
   "112": {
     "file": "novels/112.json",
-    "chapters": 55,
-    "updatedAt": "2026-12-23T14:37:24.526Z"
+    "chapters": 338,
+    "updatedAt": "2026-12-31T14:29:33.952Z"
   },
   "113": {
     "file": "novels/113.json",
-    "chapters": 283,
-    "updatedAt": "2026-12-23T14:42:26.592Z"
+    "chapters": 372,
+    "updatedAt": "2026-12-31T14:31:47.378Z"
   },
   "114": {
     "file": "novels/114.json",
-    "chapters": 89,
-    "updatedAt": "2026-12-23T14:43:11.498Z"
+    "chapters": 197,
+    "updatedAt": "2026-12-31T14:33:59.634Z"
   },
   "115": {
     "file": "novels/115.json",
-    "chapters": 108,
-    "updatedAt": "2026-12-23T14:44:24.434Z"
+    "chapters": 167,
+    "updatedAt": "2026-12-31T14:35:15.119Z"
   },
   "116": {
     "file": "novels/116.json",
-    "chapters": 59,
-    "updatedAt": "2026-12-23T14:44:36.119Z"
+    "chapters": 99,
+    "updatedAt": "2026-12-31T14:36:06.080Z"
   },
   "117": {
     "file": "novels/117.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-23T11:36:43.957Z"
+    "chapters": 70,
+    "updatedAt": "2026-12-31T14:36:42.786Z"
   },
   "118": {
     "file": "novels/118.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-23T14:44:59.542Z"
+    "chapters": 171,
+    "updatedAt": "2026-12-31T14:38:50.442Z"
   },
   "119": {
     "file": "novels/119.json",
-    "chapters": 102,
-    "updatedAt": "2026-12-23T14:46:08.998Z"
+    "chapters": 177,
+    "updatedAt": "2026-12-31T14:40:27.885Z"
   },
   "120": {
     "file": "novels/120.json",
-    "chapters": 75,
-    "updatedAt": "2026-12-23T14:46:39.314Z"
+    "chapters": 110,
+    "updatedAt": "2026-12-31T14:41:14.774Z"
   },
   "121": {
     "file": "novels/121.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-23T11:36:43.973Z"
+    "chapters": 73,
+    "updatedAt": "2026-12-31T14:41:58.397Z"
   },
   "122": {
     "file": "novels/122.json",
-    "chapters": 38,
-    "updatedAt": "2026-12-23T11:36:43.979Z"
+    "chapters": 47,
+    "updatedAt": "2026-12-31T14:42:09.090Z"
   },
   "123": {
     "file": "novels/123.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-23T11:36:43.982Z"
+    "chapters": 180,
+    "updatedAt": "2026-12-31T14:45:43.851Z"
   },
   "124": {
     "file": "novels/124.json",
-    "chapters": 171,
-    "updatedAt": "2026-12-23T14:49:43.467Z"
+    "chapters": 181,
+    "updatedAt": "2026-12-31T14:45:59.405Z"
   },
   "125": {
     "file": "novels/125.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:43.988Z"
+    "chapters": 186,
+    "updatedAt": "2026-12-31T14:54:10.793Z"
   },
   "126": {
     "file": "novels/126.json",
-    "chapters": 177,
-    "updatedAt": "2026-12-23T14:52:29.406Z"
+    "chapters": 186,
+    "updatedAt": "2026-12-31T14:54:41.151Z"
   },
   "127": {
     "file": "novels/127.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-23T11:36:43.993Z"
+    "chapters": 10,
+    "updatedAt": "2026-12-31T14:54:43.455Z"
   },
   "128": {
     "file": "novels/128.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:43.994Z"
+    "chapters": 114,
+    "updatedAt": "2026-12-31T14:58:03.286Z"
   },
   "129": {
     "file": "novels/129.json",
-    "chapters": 104,
-    "updatedAt": "2026-12-23T14:53:40.584Z"
+    "chapters": 163,
+    "updatedAt": "2026-12-31T14:59:26.137Z"
   },
   "130": {
     "file": "novels/130.json",
-    "chapters": 59,
-    "updatedAt": "2026-12-23T14:54:01.704Z"
+    "chapters": 145,
+    "updatedAt": "2026-12-31T15:01:58.097Z"
   },
   "131": {
     "file": "novels/131.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-23T14:54:46.045Z"
+    "chapters": 192,
+    "updatedAt": "2026-12-31T15:05:28.910Z"
   },
   "132": {
     "file": "novels/132.json",
-    "chapters": 106,
-    "updatedAt": "2026-12-23T14:56:00.283Z"
+    "chapters": 131,
+    "updatedAt": "2026-12-31T15:06:04.122Z"
   },
   "133": {
     "file": "novels/133.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-23T11:36:44.016Z"
+    "chapters": 33,
+    "updatedAt": "2026-12-31T15:06:16.120Z"
   },
   "134": {
     "file": "novels/134.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-23T11:36:44.017Z"
+    "chapters": 41,
+    "updatedAt": "2026-12-31T15:07:23.822Z"
   },
   "135": {
     "file": "novels/135.json",
-    "chapters": 33,
-    "updatedAt": "2026-12-23T11:36:44.019Z"
+    "chapters": 70,
+    "updatedAt": "2026-12-31T15:08:20.001Z"
   },
   "136": {
     "file": "novels/136.json",
-    "chapters": 37,
-    "updatedAt": "2026-12-23T11:36:44.023Z"
+    "chapters": 88,
+    "updatedAt": "2026-12-31T15:10:02.703Z"
   },
   "137": {
     "file": "novels/137.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-23T14:56:05.363Z"
+    "chapters": 107,
+    "updatedAt": "2026-12-31T15:11:48.159Z"
   },
   "138": {
     "file": "novels/138.json",
-    "chapters": 105,
-    "updatedAt": "2026-12-23T14:57:19.388Z"
+    "chapters": 133,
+    "updatedAt": "2026-12-31T15:12:47.944Z"
   },
   "139": {
     "file": "novels/139.json",
-    "chapters": 28,
-    "updatedAt": "2026-12-23T11:36:44.037Z"
+    "chapters": 36,
+    "updatedAt": "2026-12-31T15:12:56.345Z"
   },
   "140": {
     "file": "novels/140.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-23T11:36:44.037Z"
+    "chapters": 36,
+    "updatedAt": "2026-12-31T15:13:27.380Z"
   },
   "141": {
     "file": "novels/141.json",
-    "chapters": 28,
-    "updatedAt": "2026-12-23T11:36:44.042Z"
+    "chapters": 29,
+    "updatedAt": "2026-12-31T15:13:28.470Z"
   },
   "142": {
     "file": "novels/142.json",
-    "chapters": 17,
-    "updatedAt": "2026-12-23T11:36:44.056Z"
+    "chapters": 19,
+    "updatedAt": "2026-12-31T15:13:30.496Z"
   },
   "143": {
     "file": "novels/143.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:44.058Z"
+    "chapters": 75,
+    "updatedAt": "2026-12-31T15:14:43.333Z"
   },
   "144": {
     "file": "novels/144.json",
@@ -721,8 +721,8 @@
   },
   "145": {
     "file": "novels/145.json",
-    "chapters": 17,
-    "updatedAt": "2026-12-23T11:36:44.065Z"
+    "chapters": 73,
+    "updatedAt": "2026-12-31T15:15:52.545Z"
   },
   "146": {
     "file": "novels/146.json",
@@ -731,48 +731,48 @@
   },
   "147": {
     "file": "novels/147.json",
-    "chapters": 65,
-    "updatedAt": "2026-12-23T14:58:45.504Z"
+    "chapters": 66,
+    "updatedAt": "2026-12-31T15:16:00.138Z"
   },
   "148": {
     "file": "novels/148.json",
-    "chapters": 21,
-    "updatedAt": "2026-12-23T11:36:44.080Z"
+    "chapters": 146,
+    "updatedAt": "2026-12-31T15:21:35.401Z"
   },
   "149": {
     "file": "novels/149.json",
-    "chapters": 125,
-    "updatedAt": "2026-12-23T15:00:38.476Z"
+    "chapters": 319,
+    "updatedAt": "2026-12-31T15:30:32.118Z"
   },
   "150": {
     "file": "novels/150.json",
-    "chapters": 233,
-    "updatedAt": "2026-12-23T15:15:03.336Z"
+    "chapters": 245,
+    "updatedAt": "2026-12-31T15:31:05.077Z"
   },
   "151": {
     "file": "novels/151.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-23T11:36:44.098Z"
+    "chapters": 63,
+    "updatedAt": "2026-12-31T15:33:25.323Z"
   },
   "152": {
     "file": "novels/152.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-23T15:05:54.961Z"
+    "chapters": 94,
+    "updatedAt": "2026-12-31T15:34:57.770Z"
   },
   "153": {
     "file": "novels/153.json",
-    "chapters": 42,
-    "updatedAt": "2026-12-23T11:36:44.107Z"
+    "chapters": 72,
+    "updatedAt": "2026-12-31T15:36:26.530Z"
   },
   "154": {
     "file": "novels/154.json",
-    "chapters": 31,
-    "updatedAt": "2026-12-23T11:36:44.112Z"
+    "chapters": 72,
+    "updatedAt": "2026-12-31T15:39:27.191Z"
   },
   "155": {
     "file": "novels/155.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-23T15:06:32.416Z"
+    "chapters": 102,
+    "updatedAt": "2026-12-31T15:42:41.266Z"
   },
   "156": {
     "file": "novels/156.json",
@@ -781,33 +781,33 @@
   },
   "157": {
     "file": "novels/157.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:44.126Z"
+    "chapters": 12,
+    "updatedAt": "2026-12-31T15:43:06.040Z"
   },
   "158": {
     "file": "novels/158.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-23T11:36:44.131Z"
+    "chapters": 66,
+    "updatedAt": "2026-12-31T15:47:03.072Z"
   },
   "159": {
     "file": "novels/159.json",
-    "chapters": 54,
-    "updatedAt": "2026-12-23T15:15:11.247Z"
+    "chapters": 76,
+    "updatedAt": "2026-12-31T15:47:55.302Z"
   },
   "160": {
     "file": "novels/160.json",
-    "chapters": 22,
-    "updatedAt": "2026-12-23T11:36:44.138Z"
+    "chapters": 221,
+    "updatedAt": "2026-12-31T15:55:45.525Z"
   },
   "161": {
     "file": "novels/161.json",
-    "chapters": 199,
-    "updatedAt": "2026-12-23T15:19:11.405Z"
+    "chapters": 245,
+    "updatedAt": "2026-12-31T15:57:31.678Z"
   },
   "162": {
     "file": "novels/162.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-23T11:36:44.150Z"
+    "chapters": 67,
+    "updatedAt": "2026-12-31T15:58:21.012Z"
   },
   "163": {
     "file": "novels/163.json",
@@ -816,13 +816,13 @@
   },
   "164": {
     "file": "novels/164.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:44.157Z"
+    "chapters": 116,
+    "updatedAt": "2026-12-31T16:02:44.296Z"
   },
   "165": {
     "file": "novels/165.json",
-    "chapters": 106,
-    "updatedAt": "2026-12-23T15:20:35.031Z"
+    "chapters": 126,
+    "updatedAt": "2026-12-31T16:03:21.601Z"
   },
   "166": {
     "file": "novels/166.json",
@@ -831,143 +831,143 @@
   },
   "167": {
     "file": "novels/167.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-23T11:36:44.169Z"
+    "chapters": 74,
+    "updatedAt": "2026-12-31T16:05:25.720Z"
   },
   "168": {
     "file": "novels/168.json",
-    "chapters": 64,
-    "updatedAt": "2026-12-23T15:20:59.633Z"
+    "chapters": 125,
+    "updatedAt": "2026-12-31T16:07:08.193Z"
   },
   "169": {
     "file": "novels/169.json",
-    "chapters": 61,
-    "updatedAt": "2026-12-23T15:21:18.772Z"
+    "chapters": 76,
+    "updatedAt": "2026-12-31T16:07:36.179Z"
   },
   "170": {
     "file": "novels/170.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-23T11:36:44.188Z"
+    "chapters": 36,
+    "updatedAt": "2026-12-31T16:08:15.181Z"
   },
   "171": {
     "file": "novels/171.json",
-    "chapters": 21,
-    "updatedAt": "2026-12-23T11:36:44.190Z"
+    "chapters": 47,
+    "updatedAt": "2026-12-31T16:09:01.362Z"
   },
   "172": {
     "file": "novels/172.json",
-    "chapters": 26,
-    "updatedAt": "2026-12-23T11:36:44.198Z"
+    "chapters": 27,
+    "updatedAt": "2026-12-31T16:09:06.516Z"
   },
   "173": {
     "file": "novels/173.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-23T11:36:44.201Z"
+    "chapters": 127,
+    "updatedAt": "2026-12-31T16:16:03.907Z"
   },
   "174": {
     "file": "novels/174.json",
-    "chapters": 116,
-    "updatedAt": "2026-12-23T15:22:45.616Z"
+    "chapters": 195,
+    "updatedAt": "2026-12-31T16:19:01.346Z"
   },
   "175": {
     "file": "novels/175.json",
-    "chapters": 79,
-    "updatedAt": "2026-12-23T15:23:21.854Z"
+    "chapters": 144,
+    "updatedAt": "2026-12-31T16:20:47.367Z"
   },
   "176": {
     "file": "novels/176.json",
-    "chapters": 65,
-    "updatedAt": "2026-12-23T15:23:41.035Z"
+    "chapters": 89,
+    "updatedAt": "2026-12-31T16:21:19.185Z"
   },
   "177": {
     "file": "novels/177.json",
-    "chapters": 24,
-    "updatedAt": "2026-12-23T11:36:44.226Z"
+    "chapters": 117,
+    "updatedAt": "2026-12-31T16:23:14.303Z"
   },
   "178": {
     "file": "novels/178.json",
-    "chapters": 93,
-    "updatedAt": "2026-12-23T15:24:34.107Z"
+    "chapters": 133,
+    "updatedAt": "2026-12-31T16:24:00.533Z"
   },
   "179": {
     "file": "novels/179.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-23T11:36:44.240Z"
+    "chapters": 43,
+    "updatedAt": "2026-12-31T16:24:05.802Z"
   },
   "180": {
     "file": "novels/180.json",
-    "chapters": 3,
-    "updatedAt": "2026-12-23T11:36:44.241Z"
+    "chapters": 16,
+    "updatedAt": "2026-12-31T16:24:22.394Z"
   },
   "181": {
     "file": "novels/181.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-23T11:36:44.244Z"
+    "chapters": 15,
+    "updatedAt": "2026-12-31T16:24:24.966Z"
   },
   "182": {
     "file": "novels/182.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-23T11:36:44.245Z"
+    "chapters": 42,
+    "updatedAt": "2026-12-31T16:25:39.002Z"
   },
   "183": {
     "file": "novels/183.json",
-    "chapters": 41,
-    "updatedAt": "2026-12-23T11:36:44.249Z"
+    "chapters": 42,
+    "updatedAt": "2026-12-31T16:25:40.171Z"
   },
   "184": {
     "file": "novels/184.json",
-    "chapters": 18,
-    "updatedAt": "2026-12-23T11:36:44.254Z"
+    "chapters": 154,
+    "updatedAt": "2026-12-31T16:28:34.647Z"
   },
   "185": {
     "file": "novels/185.json",
-    "chapters": 147,
-    "updatedAt": "2026-12-23T15:26:38.369Z"
+    "chapters": 156,
+    "updatedAt": "2026-12-31T16:28:44.718Z"
   },
   "186": {
     "file": "novels/186.json",
-    "chapters": 23,
-    "updatedAt": "2026-12-23T11:36:44.266Z"
+    "chapters": 25,
+    "updatedAt": "2026-12-31T16:28:46.803Z"
   },
   "187": {
     "file": "novels/187.json",
-    "chapters": 20,
-    "updatedAt": "2026-12-23T11:36:44.270Z"
+    "chapters": 51,
+    "updatedAt": "2026-12-31T16:29:21.417Z"
   },
   "188": {
     "file": "novels/188.json",
-    "chapters": 47,
-    "updatedAt": "2026-12-23T11:36:44.279Z"
+    "chapters": 52,
+    "updatedAt": "2026-12-31T16:29:27.318Z"
   },
   "189": {
     "file": "novels/189.json",
-    "chapters": 5,
-    "updatedAt": "2026-12-23T11:36:44.280Z"
+    "chapters": 25,
+    "updatedAt": "2026-12-31T16:29:49.169Z"
   },
   "190": {
     "file": "novels/190.json",
-    "chapters": 20,
-    "updatedAt": "2026-12-23T11:36:44.286Z"
+    "chapters": 35,
+    "updatedAt": "2026-12-31T16:30:11.841Z"
   },
   "191": {
     "file": "novels/191.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-27T07:50:43.392Z"
+    "chapters": 38,
+    "updatedAt": "2026-12-31T16:30:23.623Z"
   },
   "192": {
     "file": "novels/192.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-27T07:51:11.271Z"
+    "chapters": 40,
+    "updatedAt": "2026-12-31T16:30:53.160Z"
   },
   "193": {
     "file": "novels/193.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T07:51:28.476Z"
+    "chapters": 39,
+    "updatedAt": "2026-12-31T16:31:58.722Z"
   },
   "194": {
     "file": "novels/194.json",
-    "chapters": 24,
-    "updatedAt": "2026-12-27T07:51:53.641Z"
+    "chapters": 69,
+    "updatedAt": "2026-12-31T16:32:45.971Z"
   },
   "195": {
     "file": "novels/195.json",
@@ -976,8 +976,8 @@
   },
   "196": {
     "file": "novels/196.json",
-    "chapters": 3,
-    "updatedAt": "2026-12-27T07:53:15.416Z"
+    "chapters": 14,
+    "updatedAt": "2026-12-31T16:33:00.779Z"
   },
   "197": {
     "file": "novels/197.json",
@@ -986,38 +986,38 @@
   },
   "198": {
     "file": "novels/198.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-27T07:53:46.893Z"
+    "chapters": 94,
+    "updatedAt": "2026-12-31T16:35:32.074Z"
   },
   "199": {
     "file": "novels/199.json",
-    "chapters": 94,
-    "updatedAt": "2026-12-27T07:57:15.256Z"
+    "chapters": 96,
+    "updatedAt": "2026-12-31T16:35:38.413Z"
   },
   "200": {
     "file": "novels/200.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T07:58:02.496Z"
+    "chapters": 36,
+    "updatedAt": "2026-12-31T16:36:24.486Z"
   },
   "201": {
     "file": "novels/201.json",
-    "chapters": 34,
-    "updatedAt": "2026-12-27T07:59:13.404Z"
+    "chapters": 36,
+    "updatedAt": "2026-12-31T16:36:29.407Z"
   },
   "202": {
     "file": "novels/202.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T07:59:40.783Z"
+    "chapters": 16,
+    "updatedAt": "2026-12-31T16:36:47.252Z"
   },
   "203": {
     "file": "novels/203.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-27T08:00:14.438Z"
+    "chapters": 15,
+    "updatedAt": "2026-12-31T16:36:48.534Z"
   },
   "204": {
     "file": "novels/204.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T08:01:22.332Z"
+    "chapters": 53,
+    "updatedAt": "2026-12-31T16:37:34.490Z"
   },
   "205": {
     "file": "novels/205.json",
@@ -1026,43 +1026,43 @@
   },
   "206": {
     "file": "novels/206.json",
-    "chapters": 17,
-    "updatedAt": "2026-12-27T08:04:03.640Z"
+    "chapters": 106,
+    "updatedAt": "2026-12-31T16:39:38.113Z"
   },
   "207": {
     "file": "novels/207.json",
-    "chapters": 90,
-    "updatedAt": "2026-12-27T08:07:30.281Z"
+    "chapters": 136,
+    "updatedAt": "2026-12-31T16:41:20.151Z"
   },
   "208": {
     "file": "novels/208.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-27T08:08:24.027Z"
+    "chapters": 57,
+    "updatedAt": "2026-12-31T16:41:40.894Z"
   },
   "209": {
     "file": "novels/209.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T08:08:37.135Z"
+    "chapters": 20,
+    "updatedAt": "2026-12-31T16:41:55.331Z"
   },
   "210": {
     "file": "novels/210.json",
-    "chapters": 19,
-    "updatedAt": "2026-12-27T08:08:57.689Z"
+    "chapters": 20,
+    "updatedAt": "2026-12-31T16:41:57.198Z"
   },
   "211": {
     "file": "novels/211.json",
-    "chapters": 18,
-    "updatedAt": "2026-12-27T08:09:19.134Z"
+    "chapters": 32,
+    "updatedAt": "2026-12-31T16:42:18.308Z"
   },
   "212": {
     "file": "novels/212.json",
-    "chapters": 31,
-    "updatedAt": "2026-12-27T08:09:51.485Z"
+    "chapters": 36,
+    "updatedAt": "2026-12-31T16:42:28.236Z"
   },
   "213": {
     "file": "novels/213.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-27T08:10:29.528Z"
+    "chapters": 37,
+    "updatedAt": "2026-12-31T16:42:31.720Z"
   },
   "214": {
     "file": "novels/214.json",
@@ -1071,43 +1071,43 @@
   },
   "215": {
     "file": "novels/215.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T08:11:04.239Z"
+    "chapters": 19,
+    "updatedAt": "2026-12-31T16:42:46.633Z"
   },
   "216": {
     "file": "novels/216.json",
-    "chapters": 19,
-    "updatedAt": "2026-12-27T08:11:33.631Z"
+    "chapters": 71,
+    "updatedAt": "2026-12-31T16:44:06.848Z"
   },
   "217": {
     "file": "novels/217.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-27T08:12:37.536Z"
+    "chapters": 69,
+    "updatedAt": "2026-12-31T16:44:30.555Z"
   },
   "218": {
     "file": "novels/218.json",
-    "chapters": 17,
-    "updatedAt": "2026-12-27T08:12:55.529Z"
+    "chapters": 27,
+    "updatedAt": "2026-12-31T16:44:46.632Z"
   },
   "219": {
     "file": "novels/219.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T08:13:09.447Z"
+    "chapters": 79,
+    "updatedAt": "2026-12-31T16:47:32.652Z"
   },
   "220": {
     "file": "novels/220.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-27T08:15:19.426Z"
+    "chapters": 79,
+    "updatedAt": "2026-12-31T16:48:20.444Z"
   },
   "221": {
     "file": "novels/221.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T08:15:31.470Z"
+    "chapters": 45,
+    "updatedAt": "2026-12-31T16:49:15.449Z"
   },
   "222": {
     "file": "novels/222.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-27T08:16:47.202Z"
+    "chapters": 39,
+    "updatedAt": "2026-12-31T16:49:19.814Z"
   },
   "223": {
     "file": "novels/223.json",
@@ -1121,43 +1121,43 @@
   },
   "225": {
     "file": "novels/225.json",
-    "chapters": 19,
-    "updatedAt": "2026-12-27T08:18:39.703Z"
+    "chapters": 29,
+    "updatedAt": "2026-12-31T16:49:31.705Z"
   },
   "226": {
     "file": "novels/226.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T08:18:54.184Z"
+    "chapters": 34,
+    "updatedAt": "2026-12-31T16:49:58.176Z"
   },
   "227": {
     "file": "novels/227.json",
-    "chapters": 24,
-    "updatedAt": "2026-12-27T08:19:23.223Z"
+    "chapters": 87,
+    "updatedAt": "2026-12-31T16:51:13.691Z"
   },
   "228": {
     "file": "novels/228.json",
-    "chapters": 85,
-    "updatedAt": "2026-12-27T08:21:31.460Z"
+    "chapters": 86,
+    "updatedAt": "2026-12-31T16:51:14.983Z"
   },
   "229": {
     "file": "novels/229.json",
-    "chapters": 44,
-    "updatedAt": "2026-12-27T08:22:36.221Z"
+    "chapters": 54,
+    "updatedAt": "2026-12-31T16:51:27.650Z"
   },
   "230": {
     "file": "novels/230.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T08:22:55.201Z"
+    "chapters": 25,
+    "updatedAt": "2026-12-31T16:51:46.249Z"
   },
   "231": {
     "file": "novels/231.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T08:23:18.257Z"
+    "chapters": 34,
+    "updatedAt": "2026-12-31T16:52:09.200Z"
   },
   "232": {
     "file": "novels/232.json",
-    "chapters": 19,
-    "updatedAt": "2026-12-27T08:24:12.765Z"
+    "chapters": 30,
+    "updatedAt": "2026-12-31T16:52:23.355Z"
   },
   "233": {
     "file": "novels/233.json",
@@ -1166,98 +1166,103 @@
   },
   "234": {
     "file": "novels/234.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-27T08:25:21.709Z"
+    "chapters": 111,
+    "updatedAt": "2026-12-31T16:54:38.361Z"
   },
   "235": {
     "file": "novels/235.json",
-    "chapters": 111,
-    "updatedAt": "2026-12-27T08:29:47.485Z"
+    "chapters": 112,
+    "updatedAt": "2026-12-31T16:54:41.062Z"
   },
   "236": {
     "file": "novels/236.json",
-    "chapters": 81,
-    "updatedAt": "2026-12-27T08:31:59.792Z"
+    "chapters": 118,
+    "updatedAt": "2026-12-31T16:55:37.610Z"
   },
   "237": {
     "file": "novels/237.json",
-    "chapters": 87,
-    "updatedAt": "2026-12-27T08:35:53.496Z"
+    "chapters": 115,
+    "updatedAt": "2026-12-31T16:56:11.698Z"
   },
   "238": {
     "file": "novels/238.json",
-    "chapters": 28,
-    "updatedAt": "2026-12-27T08:36:29.879Z"
+    "chapters": 147,
+    "updatedAt": "2026-12-31T16:58:34.751Z"
   },
   "239": {
     "file": "novels/239.json",
-    "chapters": 119,
-    "updatedAt": "2026-12-27T08:41:31.959Z"
+    "chapters": 206,
+    "updatedAt": "2026-12-31T17:00:24.640Z"
+  },
+  "240": {
+    "file": "novels/240.json",
+    "chapters": 10,
+    "updatedAt": "2026-12-31T17:00:38.967Z"
   },
   "241": {
     "file": "novels/241.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T08:42:17.660Z"
+    "chapters": 94,
+    "updatedAt": "2026-12-31T17:02:54.303Z"
   },
   "242": {
     "file": "novels/242.json",
-    "chapters": 84,
-    "updatedAt": "2026-12-27T08:44:12.033Z"
+    "chapters": 119,
+    "updatedAt": "2026-12-31T17:03:39.245Z"
   },
   "243": {
     "file": "novels/243.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-27T15:14:24.973Z"
+    "chapters": 38,
+    "updatedAt": "2026-12-31T17:03:44.818Z"
   },
   "244": {
     "file": "novels/244.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T08:46:21.455Z"
+    "chapters": 60,
+    "updatedAt": "2026-12-31T17:04:47.489Z"
   },
   "245": {
     "file": "novels/245.json",
-    "chapters": 58,
-    "updatedAt": "2026-12-27T08:49:04.724Z"
+    "chapters": 166,
+    "updatedAt": "2026-12-31T17:07:00.751Z"
   },
   "246": {
     "file": "novels/246.json",
-    "chapters": 110,
-    "updatedAt": "2026-12-27T08:55:23.644Z"
+    "chapters": 120,
+    "updatedAt": "2026-12-31T17:07:14.874Z"
   },
   "247": {
     "file": "novels/247.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T08:56:09.074Z"
+    "chapters": 74,
+    "updatedAt": "2026-12-31T17:09:28.085Z"
   },
   "248": {
     "file": "novels/248.json",
-    "chapters": 63,
-    "updatedAt": "2026-12-27T08:58:38.318Z"
+    "chapters": 126,
+    "updatedAt": "2026-12-31T17:11:53.880Z"
   },
   "249": {
     "file": "novels/249.json",
-    "chapters": 63,
-    "updatedAt": "2026-12-27T09:00:27.311Z"
+    "chapters": 143,
+    "updatedAt": "2026-12-31T17:14:16.972Z"
   },
   "250": {
     "file": "novels/250.json",
-    "chapters": 80,
-    "updatedAt": "2026-12-27T09:01:54.011Z"
+    "chapters": 108,
+    "updatedAt": "2026-12-31T17:14:59.568Z"
   },
   "251": {
     "file": "novels/251.json",
-    "chapters": 63,
-    "updatedAt": "2026-12-27T09:03:02.493Z"
+    "chapters": 148,
+    "updatedAt": "2026-12-31T17:16:54.689Z"
   },
   "252": {
     "file": "novels/252.json",
-    "chapters": 85,
-    "updatedAt": "2026-12-27T09:04:37.534Z"
+    "chapters": 96,
+    "updatedAt": "2026-12-31T17:17:09.895Z"
   },
   "253": {
     "file": "novels/253.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T09:04:49.232Z"
+    "chapters": 60,
+    "updatedAt": "2026-12-31T17:18:36.941Z"
   },
   "254": {
     "file": "novels/254.json",
@@ -1349,65 +1354,70 @@
     "chapters": 48,
     "updatedAt": "2026-12-27T09:16:55.495Z"
   },
+  "272": {
+    "file": "novels/272.json",
+    "chapters": 13,
+    "updatedAt": "2026-12-31T17:19:22.728Z"
+  },
   "273": {
     "file": "novels/273.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-27T09:17:10.229Z"
+    "chapters": 95,
+    "updatedAt": "2026-12-31T17:21:45.972Z"
   },
   "274": {
     "file": "novels/274.json",
-    "chapters": 82,
-    "updatedAt": "2026-12-27T09:18:42.726Z"
+    "chapters": 313,
+    "updatedAt": "2026-12-31T17:26:20.129Z"
   },
   "275": {
     "file": "novels/275.json",
-    "chapters": 231,
-    "updatedAt": "2026-12-27T09:23:08.155Z"
+    "chapters": 232,
+    "updatedAt": "2026-12-31T17:26:22.640Z"
   },
   "276": {
     "file": "novels/276.json",
-    "chapters": 102,
-    "updatedAt": "2026-12-27T09:25:01.222Z"
+    "chapters": 103,
+    "updatedAt": "2026-12-31T17:26:23.886Z"
   },
   "277": {
     "file": "novels/277.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T09:25:19.456Z"
+    "chapters": 88,
+    "updatedAt": "2026-12-31T17:28:11.647Z"
   },
   "278": {
     "file": "novels/278.json",
-    "chapters": 73,
-    "updatedAt": "2026-12-27T09:26:41.165Z"
+    "chapters": 84,
+    "updatedAt": "2026-12-31T17:28:32.385Z"
   },
   "279": {
     "file": "novels/279.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T09:26:52.735Z"
+    "chapters": 95,
+    "updatedAt": "2026-12-31T17:30:48.457Z"
   },
   "280": {
     "file": "novels/280.json",
-    "chapters": 84,
-    "updatedAt": "2026-12-27T09:28:27.568Z"
+    "chapters": 199,
+    "updatedAt": "2026-12-31T17:33:42.616Z"
   },
   "281": {
     "file": "novels/281.json",
-    "chapters": 115,
-    "updatedAt": "2026-12-27T09:30:35.292Z"
+    "chapters": 124,
+    "updatedAt": "2026-12-31T17:33:57.788Z"
   },
   "282": {
     "file": "novels/282.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-27T09:30:45.940Z"
+    "chapters": 11,
+    "updatedAt": "2026-12-31T17:34:01.394Z"
   },
   "283": {
     "file": "novels/283.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T09:30:57.871Z"
+    "chapters": 63,
+    "updatedAt": "2026-12-31T17:35:37.904Z"
   },
   "284": {
     "file": "novels/284.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-27T09:31:54.496Z"
+    "chapters": 220,
+    "updatedAt": "2026-12-31T17:43:10.252Z"
   },
   "285": {
     "file": "novels/285.json",
@@ -1416,18 +1426,18 @@
   },
   "286": {
     "file": "novels/286.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-27T09:35:40.926Z"
+    "chapters": 911,
+    "updatedAt": "2026-12-31T18:02:21.361Z"
   },
   "287": {
     "file": "novels/287.json",
-    "chapters": 899,
-    "updatedAt": "2026-12-27T09:52:34.451Z"
+    "chapters": 976,
+    "updatedAt": "2026-12-31T18:04:05.690Z"
   },
   "288": {
     "file": "novels/288.json",
-    "chapters": 77,
-    "updatedAt": "2026-12-27T09:54:04.291Z"
+    "chapters": 138,
+    "updatedAt": "2026-12-31T18:05:07.938Z"
   },
   "289": {
     "file": "novels/289.json",
@@ -1436,28 +1446,28 @@
   },
   "290": {
     "file": "novels/290.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-27T09:57:05.779Z"
+    "chapters": 16,
+    "updatedAt": "2026-12-31T18:05:11.573Z"
   },
   "291": {
     "file": "novels/291.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T09:57:21.553Z"
+    "chapters": 809,
+    "updatedAt": "2026-12-31T18:19:17.382Z"
   },
   "292": {
     "file": "novels/292.json",
-    "chapters": 808,
-    "updatedAt": "2026-12-27T10:35:25.928Z"
+    "chapters": 909,
+    "updatedAt": "2026-12-31T18:20:54.875Z"
   },
   "293": {
     "file": "novels/293.json",
-    "chapters": 101,
-    "updatedAt": "2026-12-27T10:37:31.491Z"
+    "chapters": 242,
+    "updatedAt": "2026-12-31T18:23:11.845Z"
   },
   "294": {
     "file": "novels/294.json",
-    "chapters": 141,
-    "updatedAt": "2026-12-27T10:40:11.999Z"
+    "chapters": 471,
+    "updatedAt": "2026-12-31T18:28:37.380Z"
   },
   "295": {
     "file": "novels/295.json",
@@ -1466,33 +1476,33 @@
   },
   "296": {
     "file": "novels/296.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-27T10:47:06.760Z"
+    "chapters": 130,
+    "updatedAt": "2026-12-31T18:30:05.768Z"
   },
   "297": {
     "file": "novels/297.json",
-    "chapters": 91,
-    "updatedAt": "2026-12-27T10:48:48.616Z"
+    "chapters": 105,
+    "updatedAt": "2026-12-31T18:30:19.291Z"
   },
   "298": {
     "file": "novels/298.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T10:49:05.268Z"
+    "chapters": 875,
+    "updatedAt": "2026-12-31T18:44:26.789Z"
   },
   "299": {
     "file": "novels/299.json",
-    "chapters": 874,
-    "updatedAt": "2026-12-27T11:06:31.560Z"
+    "chapters": 958,
+    "updatedAt": "2026-12-31T18:45:55.301Z"
   },
   "300": {
     "file": "novels/300.json",
-    "chapters": 84,
-    "updatedAt": "2026-12-27T11:08:06.531Z"
+    "chapters": 93,
+    "updatedAt": "2026-12-31T18:46:03.841Z"
   },
   "301": {
     "file": "novels/301.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-27T11:08:16.152Z"
+    "chapters": 62,
+    "updatedAt": "2026-12-31T18:46:54.556Z"
   },
   "302": {
     "file": "novels/302.json",
@@ -1501,28 +1511,28 @@
   },
   "303": {
     "file": "novels/303.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-27T11:09:39.398Z"
+    "chapters": 15,
+    "updatedAt": "2026-12-31T18:46:58.116Z"
   },
   "304": {
     "file": "novels/304.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T11:09:56.493Z"
+    "chapters": 55,
+    "updatedAt": "2026-12-31T18:47:37.846Z"
   },
   "305": {
     "file": "novels/305.json",
-    "chapters": 55,
-    "updatedAt": "2026-12-27T11:11:01.438Z"
+    "chapters": 95,
+    "updatedAt": "2026-12-31T18:48:19.270Z"
   },
   "306": {
     "file": "novels/306.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-27T11:11:44.168Z"
+    "chapters": 102,
+    "updatedAt": "2026-12-31T18:49:22.093Z"
   },
   "307": {
     "file": "novels/307.json",
-    "chapters": 62,
-    "updatedAt": "2026-12-27T11:12:50.109Z"
+    "chapters": 160,
+    "updatedAt": "2026-12-31T18:50:58.789Z"
   },
   "308": {
     "file": "novels/308.json",
@@ -1531,8 +1541,8 @@
   },
   "309": {
     "file": "novels/309.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T11:16:03.918Z"
+    "chapters": 280,
+    "updatedAt": "2026-12-31T18:55:07.771Z"
   },
   "310": {
     "file": "novels/310.json",
@@ -1541,13 +1551,13 @@
   },
   "311": {
     "file": "novels/311.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-27T11:21:21.532Z"
+    "chapters": 90,
+    "updatedAt": "2026-12-31T18:56:33.267Z"
   },
   "312": {
     "file": "novels/312.json",
-    "chapters": 83,
-    "updatedAt": "2026-12-27T11:22:59.054Z"
+    "chapters": 182,
+    "updatedAt": "2026-12-31T18:58:11.543Z"
   },
   "313": {
     "file": "novels/313.json",
@@ -1556,13 +1566,13 @@
   },
   "314": {
     "file": "novels/314.json",
-    "chapters": 67,
-    "updatedAt": "2026-12-27T11:26:07.749Z"
+    "chapters": 424,
+    "updatedAt": "2026-12-31T19:04:37.214Z"
   },
   "315": {
     "file": "novels/315.json",
-    "chapters": 357,
-    "updatedAt": "2026-12-27T11:33:12.231Z"
+    "chapters": 537,
+    "updatedAt": "2026-12-31T19:07:49.734Z"
   },
   "316": {
     "file": "novels/316.json",
@@ -1576,48 +1586,48 @@
   },
   "318": {
     "file": "novels/318.json",
-    "chapters": 3,
-    "updatedAt": "2026-12-27T11:36:47.198Z"
+    "chapters": 8,
+    "updatedAt": "2026-12-31T19:07:54.381Z"
   },
   "319": {
     "file": "novels/319.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-27T11:36:56.189Z"
+    "chapters": 106,
+    "updatedAt": "2026-12-31T19:09:27.779Z"
   },
   "320": {
     "file": "novels/320.json",
-    "chapters": 105,
-    "updatedAt": "2026-12-27T11:38:54.655Z"
+    "chapters": 197,
+    "updatedAt": "2026-12-31T19:10:59.132Z"
   },
   "321": {
     "file": "novels/321.json",
-    "chapters": 92,
-    "updatedAt": "2026-12-27T11:40:37.572Z"
+    "chapters": 146,
+    "updatedAt": "2026-12-31T19:11:49.323Z"
   },
   "322": {
     "file": "novels/322.json",
-    "chapters": 54,
-    "updatedAt": "2026-12-27T11:41:36.450Z"
+    "chapters": 298,
+    "updatedAt": "2026-12-31T19:15:54.190Z"
   },
   "323": {
     "file": "novels/323.json",
-    "chapters": 244,
-    "updatedAt": "2026-12-27T11:46:12.899Z"
+    "chapters": 324,
+    "updatedAt": "2026-12-31T19:17:00.618Z"
   },
   "324": {
     "file": "novels/324.json",
-    "chapters": 80,
-    "updatedAt": "2026-12-27T11:47:46.599Z"
+    "chapters": 90,
+    "updatedAt": "2026-12-31T19:17:10.561Z"
   },
   "325": {
     "file": "novels/325.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T11:47:57.376Z"
+    "chapters": 171,
+    "updatedAt": "2026-12-31T19:20:02.363Z"
   },
   "326": {
     "file": "novels/326.json",
-    "chapters": 161,
-    "updatedAt": "2026-12-27T11:51:07.126Z"
+    "chapters": 236,
+    "updatedAt": "2026-12-31T19:21:20.457Z"
   },
   "327": {
     "file": "novels/327.json",
@@ -1626,18 +1636,18 @@
   },
   "328": {
     "file": "novels/328.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T11:52:46.488Z"
+    "chapters": 12,
+    "updatedAt": "2026-12-31T19:21:21.781Z"
   },
   "329": {
     "file": "novels/329.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-27T11:52:55.085Z"
+    "chapters": 16,
+    "updatedAt": "2026-12-31T19:21:30.579Z"
   },
   "330": {
     "file": "novels/330.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T11:53:15.811Z"
+    "chapters": 40,
+    "updatedAt": "2026-12-31T19:21:53.833Z"
   },
   "331": {
     "file": "novels/331.json",
@@ -1646,13 +1656,13 @@
   },
   "332": {
     "file": "novels/332.json",
-    "chapters": 39,
-    "updatedAt": "2026-12-27T11:54:47.687Z"
+    "chapters": 48,
+    "updatedAt": "2026-12-31T19:22:03.140Z"
   },
   "333": {
     "file": "novels/333.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-27T11:54:58.781Z"
+    "chapters": 64,
+    "updatedAt": "2026-12-31T19:22:55.300Z"
   },
   "334": {
     "file": "novels/334.json",
@@ -1661,8 +1671,8 @@
   },
   "335": {
     "file": "novels/335.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-27T11:56:11.738Z"
+    "chapters": 16,
+    "updatedAt": "2026-12-31T19:23:01.460Z"
   },
   "336": {
     "file": "novels/336.json",
@@ -1676,38 +1686,38 @@
   },
   "338": {
     "file": "novels/338.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-27T11:57:01.753Z"
+    "chapters": 81,
+    "updatedAt": "2026-12-31T19:24:08.749Z"
   },
   "339": {
     "file": "novels/339.json",
-    "chapters": 80,
-    "updatedAt": "2026-12-27T11:58:32.869Z"
+    "chapters": 112,
+    "updatedAt": "2026-12-31T19:24:36.476Z"
   },
   "340": {
     "file": "novels/340.json",
-    "chapters": 32,
-    "updatedAt": "2026-12-27T11:59:09.070Z"
+    "chapters": 42,
+    "updatedAt": "2026-12-31T19:24:44.932Z"
   },
   "341": {
     "file": "novels/341.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T11:59:20.443Z"
+    "chapters": 14,
+    "updatedAt": "2026-12-31T19:24:48.714Z"
   },
   "342": {
     "file": "novels/342.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-27T11:59:38.337Z"
+    "chapters": 130,
+    "updatedAt": "2026-12-31T19:26:40.614Z"
   },
   "343": {
     "file": "novels/343.json",
-    "chapters": 117,
-    "updatedAt": "2026-12-27T12:01:55.165Z"
+    "chapters": 130,
+    "updatedAt": "2026-12-31T19:26:52.884Z"
   },
   "344": {
     "file": "novels/344.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-27T12:02:09.045Z"
+    "chapters": 77,
+    "updatedAt": "2026-12-31T19:27:54.347Z"
   },
   "345": {
     "file": "novels/345.json",
@@ -1716,168 +1726,168 @@
   },
   "346": {
     "file": "novels/346.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-27T12:03:54.130Z"
+    "chapters": 258,
+    "updatedAt": "2026-12-31T19:32:15.500Z"
   },
   "347": {
     "file": "novels/347.json",
-    "chapters": 249,
-    "updatedAt": "2026-12-27T12:08:56.667Z"
+    "chapters": 332,
+    "updatedAt": "2026-12-31T19:33:45.247Z"
   },
   "348": {
     "file": "novels/348.json",
-    "chapters": 83,
-    "updatedAt": "2026-12-27T12:10:29.715Z"
+    "chapters": 84,
+    "updatedAt": "2026-12-31T19:33:46.373Z"
   },
   "349": {
     "file": "novels/349.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T12:10:47.411Z"
+    "chapters": 24,
+    "updatedAt": "2026-12-31T19:33:55.690Z"
   },
   "350": {
     "file": "novels/350.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-27T12:10:59.202Z"
+    "chapters": 35,
+    "updatedAt": "2026-12-31T19:34:22.159Z"
   },
   "351": {
     "file": "novels/351.json",
-    "chapters": 26,
-    "updatedAt": "2026-12-27T12:11:29.898Z"
+    "chapters": 27,
+    "updatedAt": "2026-12-31T19:34:23.281Z"
   },
   "352": {
     "file": "novels/352.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T12:11:42.281Z"
+    "chapters": 84,
+    "updatedAt": "2026-12-31T19:35:37.674Z"
   },
   "353": {
     "file": "novels/353.json",
-    "chapters": 73,
-    "updatedAt": "2026-12-27T12:13:13.555Z"
+    "chapters": 187,
+    "updatedAt": "2026-12-31T19:37:33.578Z"
   },
   "354": {
     "file": "novels/354.json",
-    "chapters": 114,
-    "updatedAt": "2026-12-27T12:15:23.455Z"
+    "chapters": 174,
+    "updatedAt": "2026-12-31T19:38:33.441Z"
   },
   "355": {
     "file": "novels/355.json",
-    "chapters": 170,
-    "updatedAt": "2026-12-27T12:18:47.747Z"
+    "chapters": 179,
+    "updatedAt": "2026-12-31T19:38:41.117Z"
   },
   "356": {
     "file": "novels/356.json",
-    "chapters": 78,
-    "updatedAt": "2026-12-27T12:20:17.563Z"
+    "chapters": 86,
+    "updatedAt": "2026-12-31T19:38:49.575Z"
   },
   "357": {
     "file": "novels/357.json",
-    "chapters": 77,
-    "updatedAt": "2026-12-27T12:21:46.662Z"
+    "chapters": 208,
+    "updatedAt": "2026-12-31T19:41:00.321Z"
   },
   "358": {
     "file": "novels/358.json",
-    "chapters": 134,
-    "updatedAt": "2026-12-27T12:24:37.212Z"
+    "chapters": 270,
+    "updatedAt": "2026-12-31T19:43:08.415Z"
   },
   "359": {
     "file": "novels/359.json",
-    "chapters": 139,
-    "updatedAt": "2026-12-27T12:27:20.408Z"
+    "chapters": 140,
+    "updatedAt": "2026-12-31T19:43:09.550Z"
   },
   "360": {
     "file": "novels/360.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-27T12:27:33.082Z"
+    "chapters": 68,
+    "updatedAt": "2026-12-31T19:44:02.202Z"
   },
   "361": {
     "file": "novels/361.json",
-    "chapters": 56,
-    "updatedAt": "2026-12-27T12:28:39.696Z"
+    "chapters": 67,
+    "updatedAt": "2026-12-31T19:44:12.484Z"
   },
   "362": {
     "file": "novels/362.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T12:28:53.377Z"
+    "chapters": 12,
+    "updatedAt": "2026-12-31T19:44:13.607Z"
   },
   "363": {
     "file": "novels/363.json",
-    "chapters": 1,
-    "updatedAt": "2026-12-27T12:28:55.862Z"
+    "chapters": 46,
+    "updatedAt": "2026-12-31T19:44:54.809Z"
   },
   "364": {
     "file": "novels/364.json",
-    "chapters": 45,
-    "updatedAt": "2026-12-27T12:29:51.390Z"
+    "chapters": 329,
+    "updatedAt": "2026-12-31T19:49:22.091Z"
   },
   "365": {
     "file": "novels/365.json",
-    "chapters": 284,
-    "updatedAt": "2026-12-27T12:36:41.326Z"
+    "chapters": 343,
+    "updatedAt": "2026-12-31T19:50:18.790Z"
   },
   "366": {
     "file": "novels/366.json",
-    "chapters": 59,
-    "updatedAt": "2026-12-27T12:37:49.385Z"
+    "chapters": 183,
+    "updatedAt": "2026-12-31T19:52:16.734Z"
   },
   "367": {
     "file": "novels/367.json",
-    "chapters": 125,
-    "updatedAt": "2026-12-27T12:40:23.421Z"
+    "chapters": 146,
+    "updatedAt": "2026-12-31T19:52:38.345Z"
   },
   "368": {
     "file": "novels/368.json",
-    "chapters": 141,
-    "updatedAt": "2026-12-27T12:43:32.593Z"
+    "chapters": 210,
+    "updatedAt": "2026-12-31T19:53:45.502Z"
   },
   "369": {
     "file": "novels/369.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-27T12:44:58.950Z"
+    "chapters": 154,
+    "updatedAt": "2026-12-31T19:55:06.505Z"
   },
   "370": {
     "file": "novels/370.json",
-    "chapters": 85,
-    "updatedAt": "2026-12-27T12:46:42.298Z"
+    "chapters": 92,
+    "updatedAt": "2026-12-31T19:55:13.347Z"
   },
   "371": {
     "file": "novels/371.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-27T12:46:50.861Z"
+    "chapters": 34,
+    "updatedAt": "2026-12-31T19:55:38.773Z"
   },
   "372": {
     "file": "novels/372.json",
-    "chapters": 33,
-    "updatedAt": "2026-12-27T12:47:28.281Z"
+    "chapters": 90,
+    "updatedAt": "2026-12-31T19:56:32.911Z"
   },
   "373": {
     "file": "novels/373.json",
-    "chapters": 57,
-    "updatedAt": "2026-12-27T12:48:36.459Z"
+    "chapters": 72,
+    "updatedAt": "2026-12-31T19:56:46.654Z"
   },
   "374": {
     "file": "novels/374.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T12:48:55.278Z"
+    "chapters": 132,
+    "updatedAt": "2026-12-31T19:58:37.249Z"
   },
   "375": {
     "file": "novels/375.json",
-    "chapters": 117,
-    "updatedAt": "2026-12-27T12:51:16.696Z"
+    "chapters": 184,
+    "updatedAt": "2026-12-31T19:59:42.037Z"
   },
   "376": {
     "file": "novels/376.json",
-    "chapters": 67,
-    "updatedAt": "2026-12-27T12:52:41.953Z"
+    "chapters": 68,
+    "updatedAt": "2026-12-31T19:59:43.458Z"
   },
   "377": {
     "file": "novels/377.json",
-    "chapters": 64,
-    "updatedAt": "2026-12-27T12:54:02.309Z"
+    "chapters": 65,
+    "updatedAt": "2026-12-31T19:59:44.493Z"
   },
   "378": {
     "file": "novels/378.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-27T12:54:13.449Z"
+    "chapters": 87,
+    "updatedAt": "2026-12-31T20:00:57.609Z"
   },
   "379": {
     "file": "novels/379.json",
@@ -1886,67 +1896,412 @@
   },
   "380": {
     "file": "novels/380.json",
-    "chapters": 57,
-    "updatedAt": "2026-12-27T12:57:10.449Z"
+    "chapters": 303,
+    "updatedAt": "2026-12-31T20:04:54.510Z"
   },
   "381": {
     "file": "novels/381.json",
-    "chapters": 246,
-    "updatedAt": "2026-12-27T13:02:07.991Z"
+    "chapters": 298,
+    "updatedAt": "2026-12-31T20:05:45.117Z"
   },
   "382": {
     "file": "novels/382.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-27T13:03:23.493Z"
+    "chapters": 53,
+    "updatedAt": "2026-12-31T20:05:46.181Z"
   },
   "383": {
     "file": "novels/383.json",
-    "chapters": 6,
-    "updatedAt": "2026-12-27T13:03:30.797Z"
+    "chapters": 15,
+    "updatedAt": "2026-12-31T20:05:54.686Z"
   },
   "384": {
     "file": "novels/384.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-27T13:03:47.023Z"
+    "chapters": 139,
+    "updatedAt": "2026-12-31T20:07:52.726Z"
   },
   "385": {
     "file": "novels/385.json",
-    "chapters": 125,
-    "updatedAt": "2026-12-27T13:06:20.795Z"
+    "chapters": 205,
+    "updatedAt": "2026-12-31T20:09:09.737Z"
   },
   "386": {
     "file": "novels/386.json",
-    "chapters": 80,
-    "updatedAt": "2026-12-27T13:08:06.293Z"
+    "chapters": 175,
+    "updatedAt": "2026-12-31T20:10:42.011Z"
   },
   "387": {
     "file": "novels/387.json",
-    "chapters": 95,
-    "updatedAt": "2026-12-27T13:09:58.664Z"
+    "chapters": 157,
+    "updatedAt": "2026-12-31T20:11:39.924Z"
   },
   "388": {
     "file": "novels/388.json",
-    "chapters": 62,
-    "updatedAt": "2026-12-27T13:11:07.873Z"
+    "chapters": 140,
+    "updatedAt": "2026-12-31T20:12:51.027Z"
   },
   "389": {
     "file": "novels/389.json",
-    "chapters": 78,
-    "updatedAt": "2026-12-27T13:12:51.141Z"
+    "chapters": 196,
+    "updatedAt": "2026-12-31T20:14:42.898Z"
   },
   "390": {
     "file": "novels/390.json",
-    "chapters": 118,
-    "updatedAt": "2026-12-27T13:15:11.032Z"
+    "chapters": 126,
+    "updatedAt": "2026-12-31T20:14:51.604Z"
   },
   "391": {
     "file": "novels/391.json",
-    "chapters": 116,
-    "updatedAt": "2026-12-27T13:17:28.441Z"
+    "chapters": 201,
+    "updatedAt": "2026-12-31T20:16:11.404Z"
   },
   "392": {
     "file": "novels/392.json",
+    "chapters": 148,
+    "updatedAt": "2026-12-31T20:17:09.665Z"
+  },
+  "393": {
+    "file": "novels/393.json",
+    "chapters": 48,
+    "updatedAt": "2026-12-31T20:17:53.199Z"
+  },
+  "394": {
+    "file": "novels/394.json",
+    "chapters": 74,
+    "updatedAt": "2026-12-31T20:19:01.450Z"
+  },
+  "395": {
+    "file": "novels/395.json",
+    "chapters": 192,
+    "updatedAt": "2026-12-31T20:22:16.131Z"
+  },
+  "396": {
+    "file": "novels/396.json",
+    "chapters": 114,
+    "updatedAt": "2026-12-31T20:24:12.019Z"
+  },
+  "397": {
+    "file": "novels/397.json",
+    "chapters": 10,
+    "updatedAt": "2026-12-31T20:24:19.974Z"
+  },
+  "398": {
+    "file": "novels/398.json",
+    "chapters": 81,
+    "updatedAt": "2026-12-31T20:25:40.098Z"
+  },
+  "399": {
+    "file": "novels/399.json",
+    "chapters": 93,
+    "updatedAt": "2026-12-31T20:27:08.251Z"
+  },
+  "400": {
+    "file": "novels/400.json",
+    "chapters": 37,
+    "updatedAt": "2026-12-31T20:27:39.288Z"
+  },
+  "401": {
+    "file": "novels/401.json",
+    "chapters": 10,
+    "updatedAt": "2026-12-31T20:27:47.190Z"
+  },
+  "402": {
+    "file": "novels/402.json",
+    "chapters": 36,
+    "updatedAt": "2026-12-31T20:28:19.650Z"
+  },
+  "403": {
+    "file": "novels/403.json",
+    "chapters": 125,
+    "updatedAt": "2026-12-31T20:30:16.209Z"
+  },
+  "404": {
+    "file": "novels/404.json",
+    "chapters": 42,
+    "updatedAt": "2026-12-31T20:30:55.135Z"
+  },
+  "405": {
+    "file": "novels/405.json",
+    "chapters": 7,
+    "updatedAt": "2026-12-31T20:31:01.652Z"
+  },
+  "406": {
+    "file": "novels/406.json",
     "chapters": 85,
-    "updatedAt": "2026-12-27T05:53:33.455Z"
+    "updatedAt": "2026-12-31T20:32:22.093Z"
+  },
+  "407": {
+    "file": "novels/407.json",
+    "chapters": 121,
+    "updatedAt": "2026-12-31T20:34:14.307Z"
+  },
+  "408": {
+    "file": "novels/408.json",
+    "chapters": 6,
+    "updatedAt": "2026-12-31T20:34:19.864Z"
+  },
+  "409": {
+    "file": "novels/409.json",
+    "chapters": 89,
+    "updatedAt": "2026-12-31T20:35:44.508Z"
+  },
+  "410": {
+    "file": "novels/410.json",
+    "chapters": 38,
+    "updatedAt": "2026-12-31T20:36:21.087Z"
+  },
+  "411": {
+    "file": "novels/411.json",
+    "chapters": 25,
+    "updatedAt": "2026-12-31T20:36:44.533Z"
+  },
+  "412": {
+    "file": "novels/412.json",
+    "chapters": 73,
+    "updatedAt": "2026-12-31T20:37:56.215Z"
+  },
+  "413": {
+    "file": "novels/413.json",
+    "chapters": 46,
+    "updatedAt": "2026-12-31T20:38:37.380Z"
+  },
+  "414": {
+    "file": "novels/414.json",
+    "chapters": 36,
+    "updatedAt": "2026-12-31T20:39:10.528Z"
+  },
+  "415": {
+    "file": "novels/415.json",
+    "chapters": 6,
+    "updatedAt": "2026-12-31T20:39:14.611Z"
+  },
+  "416": {
+    "file": "novels/416.json",
+    "chapters": 8,
+    "updatedAt": "2026-12-31T20:39:21.900Z"
+  },
+  "417": {
+    "file": "novels/417.json",
+    "chapters": 4,
+    "updatedAt": "2026-12-31T20:39:25.215Z"
+  },
+  "418": {
+    "file": "novels/418.json",
+    "chapters": 87,
+    "updatedAt": "2026-12-31T20:40:50.971Z"
+  },
+  "419": {
+    "file": "novels/419.json",
+    "chapters": 47,
+    "updatedAt": "2026-12-31T20:41:34.632Z"
+  },
+  "420": {
+    "file": "novels/420.json",
+    "chapters": 64,
+    "updatedAt": "2026-12-31T20:42:34.853Z"
+  },
+  "421": {
+    "file": "novels/421.json",
+    "chapters": 67,
+    "updatedAt": "2026-12-31T20:43:38.215Z"
+  },
+  "422": {
+    "file": "novels/422.json",
+    "chapters": 8,
+    "updatedAt": "2026-12-31T20:43:43.966Z"
+  },
+  "423": {
+    "file": "novels/423.json",
+    "chapters": 24,
+    "updatedAt": "2026-12-31T20:44:05.579Z"
+  },
+  "424": {
+    "file": "novels/424.json",
+    "chapters": 9,
+    "updatedAt": "2026-12-31T20:44:13.312Z"
+  },
+  "425": {
+    "file": "novels/425.json",
+    "chapters": 118,
+    "updatedAt": "2026-12-31T20:46:04.714Z"
+  },
+  "426": {
+    "file": "novels/426.json",
+    "chapters": 11,
+    "updatedAt": "2026-12-31T20:46:14.846Z"
+  },
+  "427": {
+    "file": "novels/427.json",
+    "chapters": 25,
+    "updatedAt": "2026-12-31T20:46:38.200Z"
+  },
+  "428": {
+    "file": "novels/428.json",
+    "chapters": 85,
+    "updatedAt": "2026-12-31T20:47:59.521Z"
+  },
+  "429": {
+    "file": "novels/429.json",
+    "chapters": 62,
+    "updatedAt": "2026-12-31T20:48:58.241Z"
+  },
+  "430": {
+    "file": "novels/430.json",
+    "chapters": 7,
+    "updatedAt": "2026-12-31T20:49:04.786Z"
+  },
+  "431": {
+    "file": "novels/431.json",
+    "chapters": 81,
+    "updatedAt": "2026-12-31T20:50:22.148Z"
+  },
+  "432": {
+    "file": "novels/432.json",
+    "chapters": 87,
+    "updatedAt": "2026-12-31T20:51:44.309Z"
+  },
+  "433": {
+    "file": "novels/433.json",
+    "chapters": 671,
+    "updatedAt": "2026-12-31T21:02:36.115Z"
+  },
+  "434": {
+    "file": "novels/434.json",
+    "chapters": 37,
+    "updatedAt": "2026-12-31T21:03:10.687Z"
+  },
+  "435": {
+    "file": "novels/435.json",
+    "chapters": 86,
+    "updatedAt": "2026-12-31T21:04:36.882Z"
+  },
+  "436": {
+    "file": "novels/436.json",
+    "chapters": 28,
+    "updatedAt": "2026-12-31T21:05:03.620Z"
+  },
+  "437": {
+    "file": "novels/437.json",
+    "chapters": 69,
+    "updatedAt": "2026-12-31T21:06:12.591Z"
+  },
+  "438": {
+    "file": "novels/438.json",
+    "chapters": 71,
+    "updatedAt": "2026-12-31T21:07:24.672Z"
+  },
+  "439": {
+    "file": "novels/439.json",
+    "chapters": 99,
+    "updatedAt": "2026-12-31T21:09:04.451Z"
+  },
+  "440": {
+    "file": "novels/440.json",
+    "chapters": 84,
+    "updatedAt": "2026-12-31T21:10:30.006Z"
+  },
+  "441": {
+    "file": "novels/441.json",
+    "chapters": 172,
+    "updatedAt": "2026-12-31T21:13:23.422Z"
+  },
+  "442": {
+    "file": "novels/442.json",
+    "chapters": 200,
+    "updatedAt": "2026-12-31T21:16:26.414Z"
+  },
+  "443": {
+    "file": "novels/443.json",
+    "chapters": 10,
+    "updatedAt": "2026-12-31T21:16:33.733Z"
+  },
+  "444": {
+    "file": "novels/444.json",
+    "chapters": 9,
+    "updatedAt": "2026-12-31T21:16:41.843Z"
+  },
+  "445": {
+    "file": "novels/445.json",
+    "chapters": 11,
+    "updatedAt": "2026-12-31T21:16:50.894Z"
+  },
+  "446": {
+    "file": "novels/446.json",
+    "chapters": 56,
+    "updatedAt": "2026-12-31T21:17:43.271Z"
+  },
+  "447": {
+    "file": "novels/447.json",
+    "chapters": 87,
+    "updatedAt": "2026-12-31T21:19:04.212Z"
+  },
+  "448": {
+    "file": "novels/448.json",
+    "chapters": 89,
+    "updatedAt": "2026-12-31T21:20:27.020Z"
+  },
+  "449": {
+    "file": "novels/449.json",
+    "chapters": 93,
+    "updatedAt": "2026-12-31T21:21:59.152Z"
+  },
+  "450": {
+    "file": "novels/450.json",
+    "chapters": 69,
+    "updatedAt": "2026-12-31T21:23:08.012Z"
+  },
+  "451": {
+    "file": "novels/451.json",
+    "chapters": 199,
+    "updatedAt": "2026-12-31T21:26:28.864Z"
+  },
+  "452": {
+    "file": "novels/452.json",
+    "chapters": 93,
+    "updatedAt": "2026-12-31T21:27:57.179Z"
+  },
+  "453": {
+    "file": "novels/453.json",
+    "chapters": 49,
+    "updatedAt": "2026-12-31T21:28:41.174Z"
+  },
+  "454": {
+    "file": "novels/454.json",
+    "chapters": 12,
+    "updatedAt": "2026-12-31T21:28:49.940Z"
+  },
+  "455": {
+    "file": "novels/455.json",
+    "chapters": 89,
+    "updatedAt": "2026-12-31T21:30:16.916Z"
+  },
+  "456": {
+    "file": "novels/456.json",
+    "chapters": 199,
+    "updatedAt": "2026-12-31T21:33:21.281Z"
+  },
+  "457": {
+    "file": "novels/457.json",
+    "chapters": 86,
+    "updatedAt": "2026-12-31T21:34:42.851Z"
+  },
+  "458": {
+    "file": "novels/458.json",
+    "chapters": 86,
+    "updatedAt": "2026-12-31T21:36:06.540Z"
+  },
+  "459": {
+    "file": "novels/459.json",
+    "chapters": 80,
+    "updatedAt": "2026-12-31T21:37:21.443Z"
+  },
+  "460": {
+    "file": "novels/460.json",
+    "chapters": 9,
+    "updatedAt": "2026-12-31T21:37:29.727Z"
+  },
+  "461": {
+    "file": "novels/461.json",
+    "chapters": 70,
+    "updatedAt": "2026-12-31T21:38:35.710Z"
   }
 }
