@@ -195754,6 +195754,32 @@
         "updated_at": "2027-01-01T18:24:10.760Z"
       },
       {
+        "title": "Chapter 16",
+        "images": [
+          "CAACAgUAAyEGAAMBVfiD3gABAsfUazfvVIncAAErjXWUgyNJ-dKZ_ypVAAJALgACzLXAVYNSEiFx6FB8PQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfVazfvYFuPTmMx_hpaKAULFRGjhSMAAkEuAALMtcBV_lNpd7mtNVU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfWazfvt9z4VxuX2feLoUrkEsd43BkAAkIuAALMtcBVAAEp_HGEVWGPPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfXazfvuXKh5mkMlkGRsavToXSaIlYAAkMuAALMtcBV1fOjUj5kUhw9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfYazfvvP4X5Yjd_DE0f5y-u7P2NpEAAkQuAALMtcBVEkfAPfqmGJ89BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfZazfvwy1H5QxKLgkCZYruv1cLq1gAAkUuAALMtcBV6Pek039NPI09BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfaazfvxQ7Xb8XSNwu9C-_pTjAnBG8AAkYuAALMtcBVLZ-cBHdE5QM9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfbazfvxrAn9Py8cCvg40HB_ctGkpQAAkcuAALMtcBVe8iabhsj5xs9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfcazfvyKxQVSvAzAWJ6nzoiu-huf0AAkguAALMtcBVj4CSYX2fYGg9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfdazfvyjdbhtfZmMjopxVYLG98SxAAAkkuAALMtcBV5uvkDINzj109BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfeazfvzAoPVLKLq_VBQQVk2D3pXb0AAkouAALMtcBVlHzc0oD9_iQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsffazfvzp28T8or_FcctCfIjBdsYrQAAksuAALMtcBV7nTNwRPvlsE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfgazfv0OTKM55dzOZVnTigbNTC3UsAAkwuAALMtcBVkchK3r2w4jU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfhazfv0cWrKPaW5GSc7h3qM7M7WHMAAk0uAALMtcBV3wABZRJP12gjPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfiazfv0wEOyYfVS__NJ4qtfajBzsEAAk4uAALMtcBV0kL0x_COvWU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfjazfv1RnT2UMV7alApXneuAF3NrAAAk8uAALMtcBVUa4njSGob109BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfkazfv19F9ytG-sRl_efle9wRv5IAAAlAuAALMtcBVFoRTIJ2tqbY9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsflazfv2ax37TdwHfK3wCDOy8bQVTcAAlEuAALMtcBVd3DeUAABqiVBPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfmazfv2vMVjglFrfMqz6uFQZXhnxYAAlIuAALMtcBVpvdVLg3OTCw9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsfnazfv3Dc787oAAZTM5Liw1CfXSM3KAAJTLgACzLXAVRGOQe63Om8SPQQ"
+        ],
+        "updated_at": "2027-01-01T18:26:37.643Z"
+      },
+      {
         "title": "Chapter 19",
         "images": [
           "CAACAgUAAyEGAAMBVfiD3gABAsHQazfQEKwfbMoxcNuvevIyXE_WGnAAAh0oAALMtcBVWY3Ho6G6cXY9BA",
@@ -196211,6 +196237,6 @@
         "updated_at": "2027-01-01T17:01:45.180Z"
       }
     ],
-    "last_chapter_at": "2027-01-01T18:24:10.760Z"
+    "last_chapter_at": "2027-01-01T18:26:37.643Z"
   }
 }
