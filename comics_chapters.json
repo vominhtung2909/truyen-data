@@ -617,7 +617,8 @@
         ]
       }
     ],
-    "slug": "huyet-chu-nha-toi-noi-mot-dang-lam-mot-neo"
+    "slug": "huyet-chu-nha-toi-noi-mot-dang-lam-mot-neo",
+    "stt": "1"
   },
   "sau-khi-tro-thanh-con-roi-cua-ten-phan-dien": {
     "ten_truyen": "Sau Khi Trở Thành Con Rối Của Tên Phản Diện",
@@ -1455,7 +1456,8 @@
         ]
       }
     ],
-    "slug": "sau-khi-tro-thanh-con-roi-cua-ten-phan-dien"
+    "slug": "sau-khi-tro-thanh-con-roi-cua-ten-phan-dien",
+    "stt": "2"
   },
   "scandal-ngot-ngao-nguy-hiem": {
     "ten_truyen": "Scandal Ngọt Ngào Nguy Hiểm",
@@ -3974,7 +3976,8 @@
         ]
       }
     ],
-    "slug": "scandal-ngot-ngao-nguy-hiem"
+    "slug": "scandal-ngot-ngao-nguy-hiem",
+    "stt": "3"
   },
   "dong-tuoc-toa-kim-thoa": {
     "ten_truyen": "Đồng Tước Toả Kim Thoa",
@@ -4768,7 +4771,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T03:14:19.717Z",
-    "slug": "dong-tuoc-toa-kim-thoa"
+    "slug": "dong-tuoc-toa-kim-thoa",
+    "stt": "4"
   },
   "chim-cu-khong-vuong-mien-the-uncrowned-owl-entwined-vo-mien-chi-hao": {
     "ten_truyen": "Chim cú không vương miện (The Uncrowned Owl / Entwined / Vô miện chi hào)",
@@ -5206,7 +5210,8 @@
       }
     ],
     "last_chapter_at": "2026-12-25T11:37:23.107Z",
-    "slug": "chim-cu-khong-vuong-mien-the-uncrowned-owl-entwined-vo-mien-chi-hao"
+    "slug": "chim-cu-khong-vuong-mien-the-uncrowned-owl-entwined-vo-mien-chi-hao",
+    "stt": "5"
   },
   "vuong-bat-kien-vuong": {
     "ten_truyen": "Vương bất kiến Vương",
@@ -5551,7 +5556,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T12:19:19.810Z",
-    "slug": "vuong-bat-kien-vuong"
+    "slug": "vuong-bat-kien-vuong",
+    "stt": "6"
   },
   "du-thu": {
     "ten_truyen": "Dụ Thú",
@@ -7148,7 +7154,8 @@
       }
     ],
     "last_chapter_at": "2027-01-01T02:15:58.101Z",
-    "slug": "du-thu"
+    "slug": "du-thu",
+    "stt": "7"
   },
   "tin-tuc-to-dac-biet-nong-nan": {
     "ten_truyen": "Tin tức tố đặc biệt nồng nàn",
@@ -10142,7 +10149,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T10:47:19.070Z",
-    "slug": "tin-tuc-to-dac-biet-nong-nan"
+    "slug": "tin-tuc-to-dac-biet-nong-nan",
+    "stt": "8"
   },
   "khoc-phat-tieu-nga-bien-than-dinh-cap-huong-dao-bien-than-thanh-nguoi-huong-dan-hang-dau": {
     "ten_truyen": "Khốc Phát Tiểu Ngã Biến Thân Đỉnh Cấp Hướng Đạo (Biến Thân Thành Người Hướng Dẫn Hàng Đầu)",
@@ -13438,7 +13446,8 @@
       }
     ],
     "last_chapter_at": "2026-12-28T05:40:01.587Z",
-    "slug": "khoc-phat-tieu-nga-bien-than-dinh-cap-huong-dao-bien-than-thanh-nguoi-huong-dan-hang-dau"
+    "slug": "khoc-phat-tieu-nga-bien-than-dinh-cap-huong-dao-bien-than-thanh-nguoi-huong-dan-hang-dau",
+    "stt": "9"
   },
   "cung-co-the-thu-vi-thuong-bat-kha": {
     "ten_truyen": "Cũng có thể thử (Vị Thường Bất Khả)",
@@ -15079,11 +15088,12 @@
       }
     ],
     "last_chapter_at": "2026-12-25T11:41:56.010Z",
-    "slug": "cung-co-the-thu-vi-thuong-bat-kha"
+    "slug": "cung-co-the-thu-vi-thuong-bat-kha",
+    "stt": "10"
   },
   "xieng-xich-toi-loi-phuoc-toi": {
     "ten_truyen": "Xiềng Xích Tội Lỗi (Phược tội)",
-    "url": "http://meomeoteam.site/manga/xieng-xich-toi-loi/",
+    "url": "https://meomeoteam.site/manga/xieng-xich-toi-loi/",
     "chapters": [
       {
         "title": "Chapter 0 - Giới thiệu",
@@ -16216,7 +16226,8 @@
       }
     ],
     "last_chapter_at": "2026-12-28T14:29:46.760Z",
-    "slug": "xieng-xich-toi-loi-phuoc-toi"
+    "slug": "xieng-xich-toi-loi-phuoc-toi",
+    "stt": "11"
   },
   "chat-di-ung-dang-yeu": {
     "ten_truyen": "Chất Dị Ứng Đáng Yêu",
@@ -23543,7 +23554,8 @@
       }
     ],
     "last_chapter_at": "2026-12-25T11:45:04.097Z",
-    "slug": "chat-di-ung-dang-yeu"
+    "slug": "chat-di-ung-dang-yeu",
+    "stt": "12"
   },
   "ai-than-bat-tai-bai-luyen-truong-than-tinh-yeu-khong-o-phong-tap": {
     "ten_truyen": "Ái Thần Bất Tại Bài Luyện Trường! (Thần tình yêu không ở phòng tập!)",
@@ -24380,7 +24392,8 @@
       }
     ],
     "last_chapter_at": "2026-12-24T08:44:19.524Z",
-    "slug": "ai-than-bat-tai-bai-luyen-truong-than-tinh-yeu-khong-o-phong-tap"
+    "slug": "ai-than-bat-tai-bai-luyen-truong-than-tinh-yeu-khong-o-phong-tap",
+    "stt": "13"
   },
   "ta-song-lai-thanh-ac-long-nho-cua-hoang-tu-dien-ha": {
     "ten_truyen": "Ta Sống Lại Thành Ác Long Nhỏ Của Hoàng Tử Điện Hạ",
@@ -29608,7 +29621,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T12:21:32.713Z",
-    "slug": "ta-song-lai-thanh-ac-long-nho-cua-hoang-tu-dien-ha"
+    "slug": "ta-song-lai-thanh-ac-long-nho-cua-hoang-tu-dien-ha",
+    "stt": "14"
   },
   "quan-he-the-than": {
     "ten_truyen": "Quan Hệ Thế Thân",
@@ -42483,7 +42497,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T10:49:26.135Z",
-    "slug": "quan-he-the-than"
+    "slug": "quan-he-the-than",
+    "stt": "15"
   },
   "ngoi-sao-thuoc-ve-anh": {
     "ten_truyen": "Ngôi sao thuộc về anh",
@@ -45341,7 +45356,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T02:11:54.127Z",
-    "slug": "ngoi-sao-thuoc-ve-anh"
+    "slug": "ngoi-sao-thuoc-ve-anh",
+    "stt": "16"
   },
   "tu-the-hien-te-dung-cach-hien-te-dich-chinh-xac-tu-the": {
     "ten_truyen": "Tư thế hiến tế đúng cách (Hiến tế đích chính xác tư thế)",
@@ -46369,7 +46385,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T10:51:48.778Z",
-    "slug": "tu-the-hien-te-dung-cach-hien-te-dich-chinh-xac-tu-the"
+    "slug": "tu-the-hien-te-dung-cach-hien-te-dich-chinh-xac-tu-the",
+    "stt": "17"
   },
   "a-no-2-tham-hoa": {
     "ten_truyen": "Á Nô 2 – Thám Hoa",
@@ -53072,7 +53089,8 @@
       }
     ],
     "last_chapter_at": "2026-12-20T23:41:47.414Z",
-    "slug": "a-no-2-tham-hoa"
+    "slug": "a-no-2-tham-hoa",
+    "stt": "18"
   },
   "tuyet-mi-bach-lien-day-hoc-truc-tuyen": {
     "ten_truyen": "Tuyệt Mĩ Bạch Liên Dạy Học Trực Tuyến",
@@ -87441,7 +87459,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T02:14:50.227Z",
-    "slug": "tuyet-mi-bach-lien-day-hoc-truc-tuyen"
+    "slug": "tuyet-mi-bach-lien-day-hoc-truc-tuyen",
+    "stt": "19"
   },
   "ha-sung-dau-hang": {
     "ten_truyen": "Hạ Súng Đầu Hàng",
@@ -88055,7 +88074,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T06:15:16.095Z",
-    "slug": "ha-sung-dau-hang"
+    "slug": "ha-sung-dau-hang",
+    "stt": "21"
   },
   "moi-quan-he-khong-hoan-hao": {
     "ten_truyen": "Mối Quan Hệ Không Hoàn Hảo",
@@ -89955,7 +89975,8 @@
       }
     ],
     "last_chapter_at": "2027-01-01T02:18:56.107Z",
-    "slug": "moi-quan-he-khong-hoan-hao"
+    "slug": "moi-quan-he-khong-hoan-hao",
+    "stt": "22"
   },
   "thi-dai-hoc-toan-cau-toan-cau-cao-khao": {
     "ten_truyen": "Thi Đại Học Toàn Cầu (Toàn cầu cao khảo)",
@@ -92272,7 +92293,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T12:29:10.504Z",
-    "slug": "thi-dai-hoc-toan-cau-toan-cau-cao-khao"
+    "slug": "thi-dai-hoc-toan-cau-toan-cau-cao-khao",
+    "stt": "23"
   },
   "con-them-khat-thuc-duc": {
     "ten_truyen": "Cơn thèm khát (Thực Dục)",
@@ -92601,7 +92623,8 @@
       }
     ],
     "last_chapter_at": "2026-12-28T14:36:18.156Z",
-    "slug": "con-them-khat-thuc-duc"
+    "slug": "con-them-khat-thuc-duc",
+    "stt": "24"
   },
   "quan-chi-huy-lanh-lung-vua-hon-la-khoc-cao-lanh-chi-huy-quan-nhat-than-tuu-khoc": {
     "ten_truyen": "Quan Chỉ Huy Lạnh Lùng Vừa Hôn Là Khóc (Cao Lãnh Chỉ Huy Quan Nhất Thân Tựu Khốc)",
@@ -95782,7 +95805,8 @@
       }
     ],
     "last_chapter_at": "2026-12-24T09:02:40.035Z",
-    "slug": "quan-chi-huy-lanh-lung-vua-hon-la-khoc-cao-lanh-chi-huy-quan-nhat-than-tuu-khoc"
+    "slug": "quan-chi-huy-lanh-lung-vua-hon-la-khoc-cao-lanh-chi-huy-quan-nhat-than-tuu-khoc",
+    "stt": "25"
   },
   "tinh-ve": {
     "ten_truyen": "Tinh Vệ",
@@ -98890,7 +98914,8 @@
       }
     ],
     "last_chapter_at": "2026-12-30T07:15:59.185Z",
-    "slug": "tinh-ve"
+    "slug": "tinh-ve",
+    "stt": "26"
   },
   "nghich-ly-cau-fan": {
     "ten_truyen": "Nghịch lý câu fan",
@@ -101874,7 +101899,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T02:43:09.416Z",
-    "slug": "nghich-ly-cau-fan"
+    "slug": "nghich-ly-cau-fan",
+    "stt": "27"
   },
   "dien-ha-hom-nay-da-bi-dam-chua-dien-ha-kim-thien-bi-thu-lieu-ma": {
     "ten_truyen": "Điện hạ hôm nay đã bị đâm chưa? (Điện hạ kim thiên bị thứ liễu mạ?)",
@@ -104352,7 +104378,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T02:45:43.359Z",
-    "slug": "dien-ha-hom-nay-da-bi-dam-chua-dien-ha-kim-thien-bi-thu-lieu-ma"
+    "slug": "dien-ha-hom-nay-da-bi-dam-chua-dien-ha-kim-thien-bi-thu-lieu-ma",
+    "stt": "28"
   },
   "vai-chinh-chi-muon-yeu-duong": {
     "ten_truyen": "Vai Chính Chỉ Muốn Yêu Đương",
@@ -121326,7 +121353,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T15:21:13.669Z",
-    "slug": "vai-chinh-chi-muon-yeu-duong"
+    "slug": "vai-chinh-chi-muon-yeu-duong",
+    "stt": "29"
   },
   "ke-san-bong-anh-thu": {
     "ten_truyen": "Kẻ săn bóng (Ảnh thú)",
@@ -121870,7 +121898,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T15:47:26.492Z",
-    "slug": "ke-san-bong-anh-thu"
+    "slug": "ke-san-bong-anh-thu",
+    "stt": "30"
   },
   "rung-dong-vuot-gioi-han-vi-quy-tam-dong": {
     "ten_truyen": "Rung Động Vượt Giới Hạn (Vi Quy Tâm Động)",
@@ -122358,7 +122387,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T16:11:10.487Z",
-    "slug": "rung-dong-vuot-gioi-han-vi-quy-tam-dong"
+    "slug": "rung-dong-vuot-gioi-han-vi-quy-tam-dong",
+    "stt": "31"
   },
   "ai-chi-duc-ky-sinh-he-thong-sat-the": {
     "ten_truyen": "Ái Chi Dục Kỳ Sinh [Hệ thống sát thê]",
@@ -125188,7 +125218,8 @@
       }
     ],
     "last_chapter_at": "2026-12-30T07:19:30.978Z",
-    "slug": "ai-chi-duc-ky-sinh-he-thong-sat-the"
+    "slug": "ai-chi-duc-ky-sinh-he-thong-sat-the",
+    "stt": "32"
   },
   "0-01": {
     "ten_truyen": "0.01%",
@@ -125963,7 +125994,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T18:53:33.214Z",
-    "slug": "0-01"
+    "slug": "0-01",
+    "stt": "33"
   },
   "anh-trai-day-do-em-trai-khong-nghe-loi": {
     "ten_truyen": "Anh Trai Dạy Dỗ Em Trai Không Nghe Lời",
@@ -131782,7 +131814,8 @@
       }
     ],
     "last_chapter_at": "2026-12-26T23:30:12.729Z",
-    "slug": "anh-trai-day-do-em-trai-khong-nghe-loi"
+    "slug": "anh-trai-day-do-em-trai-khong-nghe-loi",
+    "stt": "34"
   },
   "cung-ke-thu-xa-ton-dien-tro-phu-the-nga-du-tuc-dich-xa-ton-ho-dien-phu-the": {
     "ten_truyen": "Cùng Kẻ Thù Xà Tôn Diễn Trò Phu Thê (Ngã dữ túc địch xà tôn hỗ diễn phu thê)",
@@ -134441,7 +134474,8 @@
       }
     ],
     "last_chapter_at": "2026-12-30T07:22:52.592Z",
-    "slug": "cung-ke-thu-xa-ton-dien-tro-phu-the-nga-du-tuc-dich-xa-ton-ho-dien-phu-the"
+    "slug": "cung-ke-thu-xa-ton-dien-tro-phu-the-nga-du-tuc-dich-xa-ton-ho-dien-phu-the",
+    "stt": "35"
   },
   "cau-vuot-rao-roi-anh-vuot-rao-roi": {
     "ten_truyen": "Cậu Vượt Rào Rồi (Anh Vượt Rào Rồi)",
@@ -138498,7 +138532,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T07:44:39.902Z",
-    "slug": "cau-vuot-rao-roi-anh-vuot-rao-roi"
+    "slug": "cau-vuot-rao-roi-anh-vuot-rao-roi",
+    "stt": "36"
   },
   "thoi-toang-sau-khi-bi-danh-dau-toi-sinh-ra-trung-roi-hoan-lieu-bi-tieu-ky-hau-sinh-xa-dan-lieu": {
     "ten_truyen": "Thôi Toang, Sau Khi Bị Đánh Dấu Tôi Sinh Ra Trứng Rồi (Hoàn Liễu, Bị Tiêu Ký Hậu Sinh Xà Đản Liễu)",
@@ -140645,7 +140680,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T23:42:26.279Z",
-    "slug": "thoi-toang-sau-khi-bi-danh-dau-toi-sinh-ra-trung-roi-hoan-lieu-bi-tieu-ky-hau-sinh-xa-dan-lieu"
+    "slug": "thoi-toang-sau-khi-bi-danh-dau-toi-sinh-ra-trung-roi-hoan-lieu-bi-tieu-ky-hau-sinh-xa-dan-lieu",
+    "stt": "37"
   },
   "thuan-hoa-cho-hoang-liet-khuyen-tuan-luong": {
     "ten_truyen": "Thuần Hóa Chó Hoang (Liệt Khuyển Tuần Lương)",
@@ -141401,7 +141437,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T10:54:21.208Z",
-    "slug": "thuan-hoa-cho-hoang-liet-khuyen-tuan-luong"
+    "slug": "thuan-hoa-cho-hoang-liet-khuyen-tuan-luong",
+    "stt": "38"
   },
   "khong-cam-tam-bi-ke-thu-chu-nho-thuan-phuc": {
     "ten_truyen": "Không Cam Tâm Bị Kẻ Thù - Chú Nhỏ Thuần Phục",
@@ -143715,7 +143752,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T12:44:40.104Z",
-    "slug": "khong-cam-tam-bi-ke-thu-chu-nho-thuan-phuc"
+    "slug": "khong-cam-tam-bi-ke-thu-chu-nho-thuan-phuc",
+    "stt": "39"
   },
   "xin-chao-he-thong-quy-nhan-xin-duoc-phuc-vu-ngai": {
     "ten_truyen": "Xin Chào! Hệ Thống Quý Nhân Xin Được Phục Vụ Ngài",
@@ -147073,7 +147111,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T15:25:17.172Z",
-    "slug": "xin-chao-he-thong-quy-nhan-xin-duoc-phuc-vu-ngai"
+    "slug": "xin-chao-he-thong-quy-nhan-xin-duoc-phuc-vu-ngai",
+    "stt": "40"
   },
   "tieu-roi-bi-anh-ta-de-mat-toi-roi-tao-cao-bi-tha-dinh-thuong-lieu": {
     "ten_truyen": "Tiêu Rồi, Bị Anh Ta Để Mắt Tới Rồi (Tao cao, bị tha đinh thượng liễu)",
@@ -148461,7 +148500,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T16:35:20.429Z",
-    "slug": "tieu-roi-bi-anh-ta-de-mat-toi-roi-tao-cao-bi-tha-dinh-thuong-lieu"
+    "slug": "tieu-roi-bi-anh-ta-de-mat-toi-roi-tao-cao-bi-tha-dinh-thuong-lieu",
+    "stt": "41"
   },
   "gay-roi-lan-nay-chac-chan-bi-cau-ta-an-roi-tao-cao-gia-ha-bi-tha-cat-dinh-lieu": {
     "ten_truyen": "Gay Rồi, Lần Này Chắc Chắn Bị Cậu Ta Ăn Rồi (Tao cao, giá hạ bị tha cật định liễu)",
@@ -149245,7 +149285,8 @@
       }
     ],
     "last_chapter_at": "2026-12-27T23:59:50.949Z",
-    "slug": "gay-roi-lan-nay-chac-chan-bi-cau-ta-an-roi-tao-cao-gia-ha-bi-tha-cat-dinh-lieu"
+    "slug": "gay-roi-lan-nay-chac-chan-bi-cau-ta-an-roi-tao-cao-gia-ha-bi-tha-cat-dinh-lieu",
+    "stt": "42"
   },
   "thanh-tam-khong-kho-quyen-ru": {
     "ten_truyen": "Thánh Tâm Không Khó Quyến Rũ",
@@ -157417,7 +157458,8 @@
       }
     ],
     "last_chapter_at": "2026-12-28T07:34:48.478Z",
-    "slug": "thanh-tam-khong-kho-quyen-ru"
+    "slug": "thanh-tam-khong-kho-quyen-ru",
+    "stt": "43"
   },
   "huou-nho-va-vao-tim-tim-dap-loan-nhip": {
     "ten_truyen": "Hươu Nhỏ Va Vào Tim (Tim Đập Loạn Nhịp)",
@@ -159343,7 +159385,8 @@
       }
     ],
     "last_chapter_at": "2026-12-28T14:42:03.133Z",
-    "slug": "huou-nho-va-vao-tim-tim-dap-loan-nhip"
+    "slug": "huou-nho-va-vao-tim-tim-dap-loan-nhip",
+    "stt": "44"
   },
   "ngong-vang-cua-alpha-ba-dao-xuyen-thanh-alpha-dai-lao-dich-kim-ti-dai-nga": {
     "ten_truyen": "Ngỗng Vàng Của Alpha Bá Đạo (Xuyên Thành Alpha Đại Lão Đích Kim Ti Đại Nga)",
@@ -162400,7 +162443,8 @@
       }
     ],
     "last_chapter_at": "2026-12-28T11:51:02.375Z",
-    "slug": "ngong-vang-cua-alpha-ba-dao-xuyen-thanh-alpha-dai-lao-dich-kim-ti-dai-nga"
+    "slug": "ngong-vang-cua-alpha-ba-dao-xuyen-thanh-alpha-dai-lao-dich-kim-ti-dai-nga",
+    "stt": "45"
   },
   "toi-gap-duoc-tuyet-giua-mua-ha": {
     "ten_truyen": "Tôi Gặp Được Tuyết Giữa Mùa Hạ",
@@ -164797,7 +164841,8 @@
       }
     ],
     "last_chapter_at": "2026-12-30T07:24:44.982Z",
-    "slug": "toi-gap-duoc-tuyet-giua-mua-ha"
+    "slug": "toi-gap-duoc-tuyet-giua-mua-ha",
+    "stt": "46"
   },
   "hac-trieu": {
     "ten_truyen": "Hắc Triều",
@@ -166253,7 +166298,8 @@
       }
     ],
     "last_chapter_at": "2026-12-29T10:32:22.014Z",
-    "slug": "hac-trieu"
+    "slug": "hac-trieu",
+    "stt": "47"
   },
   "chim-se-yeu-ot-trong-long-ban-tay": {
     "ten_truyen": "Chim Sẻ Yếu Ớt Trong Lòng Bàn Tay",
@@ -167864,7 +167910,8 @@
       }
     ],
     "last_chapter_at": "2026-12-30T07:40:31.438Z",
-    "slug": "chim-se-yeu-ot-trong-long-ban-tay"
+    "slug": "chim-se-yeu-ot-trong-long-ban-tay",
+    "stt": "48"
   },
   "ngay-nao-cung-muon-hoang-tu-benh-kieu-phai-nhuc-nha": {
     "ten_truyen": "Ngày Nào Cũng Muốn Hoàng Tử Bệnh Kiều Phải Nhục Nhã",
@@ -171412,7 +171459,8 @@
       }
     ],
     "last_chapter_at": "2026-12-30T10:30:23.670Z",
-    "slug": "ngay-nao-cung-muon-hoang-tu-benh-kieu-phai-nhuc-nha"
+    "slug": "ngay-nao-cung-muon-hoang-tu-benh-kieu-phai-nhuc-nha",
+    "stt": "49"
   },
   "nhin-trom-trong-dem": {
     "ten_truyen": "Nhìn Trộm Trong Đêm",
@@ -172423,7 +172471,8 @@
       }
     ],
     "last_chapter_at": "2026-12-29T12:37:16.305Z",
-    "slug": "nhin-trom-trong-dem"
+    "slug": "nhin-trom-trong-dem",
+    "stt": "50"
   },
   "rot-cuoc-ai-moi-la-mi-ma-day": {
     "ten_truyen": "Rốt cuộc ai mới là mị ma đây!",
@@ -173268,7 +173317,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T03:30:26.962Z",
-    "slug": "rot-cuoc-ai-moi-la-mi-ma-day"
+    "slug": "rot-cuoc-ai-moi-la-mi-ma-day",
+    "stt": "51"
   },
   "chia-khoa-ky-bi": {
     "ten_truyen": "Chìa Khóa Kỳ Bí",
@@ -173671,7 +173721,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T03:46:11.887Z",
-    "slug": "chia-khoa-ky-bi"
+    "slug": "chia-khoa-ky-bi",
+    "stt": "52"
   },
   "ma-dau-la-mot-ten-tam-co": {
     "ten_truyen": "Ma Đầu Là Một Tên Tâm Cơ",
@@ -173858,7 +173909,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T03:54:29.870Z",
-    "slug": "ma-dau-la-mot-ten-tam-co"
+    "slug": "ma-dau-la-mot-ten-tam-co",
+    "stt": "53"
   },
   "chuyen-la-o-benh-vien-tu-nhan-hiep-te-duong-dong-hoa-trung": {
     "ten_truyen": "Chuyện Lạ Ở Bệnh Viện Tư Nhân Hiệp Tế Đường Đồng Hoa Trung",
@@ -174860,7 +174912,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T04:46:10.649Z",
-    "slug": "chuyen-la-o-benh-vien-tu-nhan-hiep-te-duong-dong-hoa-trung"
+    "slug": "chuyen-la-o-benh-vien-tu-nhan-hiep-te-duong-dong-hoa-trung",
+    "stt": "54"
   },
   "trong-cay-khong-trai": {
     "ten_truyen": "Trồng Cây Không Trái",
@@ -177052,7 +177105,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T06:38:23.646Z",
-    "slug": "trong-cay-khong-trai"
+    "slug": "trong-cay-khong-trai",
+    "stt": "55"
   },
   "pha-van": {
     "ten_truyen": "Phá Vân",
@@ -177229,7 +177283,8 @@
       }
     ],
     "last_chapter_at": "2027-01-01T02:21:00.906Z",
-    "slug": "pha-van"
+    "slug": "pha-van",
+    "stt": "56"
   },
   "ngon-lua-bi-giam-cam": {
     "ten_truyen": "Ngọn Lửa Bị Giam Cầm",
@@ -178758,7 +178813,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T08:25:44.556Z",
-    "slug": "ngon-lua-bi-giam-cam"
+    "slug": "ngon-lua-bi-giam-cam",
+    "stt": "57"
   },
   "cam-do": {
     "ten_truyen": "Cám Dỗ",
@@ -178782,7 +178838,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T08:26:12.292Z",
-    "slug": "cam-do"
+    "slug": "cam-do",
+    "stt": "58"
   },
   "cam-nang-nuoi-duong-ke-thu-truyen-kiep": {
     "ten_truyen": "Cẩm Nang Nuôi Dưỡng Kẻ Thù Truyền Kiếp",
@@ -179398,7 +179455,8 @@
       }
     ],
     "last_chapter_at": "2026-12-31T09:10:29.931Z",
-    "slug": "cam-nang-nuoi-duong-ke-thu-truyen-kiep"
+    "slug": "cam-nang-nuoi-duong-ke-thu-truyen-kiep",
+    "stt": "59"
   },
   "nhan-ngu-dessaro": {
     "ten_truyen": "Nhân Ngư Dessaro",
@@ -184124,9 +184182,38 @@
           "CAACAgUAAyEGAAMBVfiD3gABAqBDazcQ7FKr97NPVglOL8uI2oBTDr8AAh4jAALMtbhVzyXN4w8K17k9BA"
         ],
         "updated_at": "2027-01-01T02:35:25.716Z"
+      },
+      {
+        "title": "Chapter 103",
+        "images": [
+          "CAACAgUAAyEGAAMBVfiD3gABAqBYazcR6_5DpF1IaZoC3SdmVQK-48UAAjsjAALMtbhVfDfXOca3img9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBZazcR7QPqW4LiTs8WHcgza0lkNsoAAjwjAALMtbhVusI7q9oDNiU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBaazcR8GCtuT_DY3qqkQdIkS9TtscAAj0jAALMtbhVc56MqZEQz7I9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBbazcR81rJWhwU0yjwp1gq1klaUysAAj4jAALMtbhVp7gQqVyCOG89BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBcazcR9bl1L4FAI8doSI72iyPbiNcAAj8jAALMtbhVeQHh7XuzFmY9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBdazcR94Y29vkKFX9739fmg2T4DOQAAkEjAALMtbhVbmfPQQ3kP7w9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBeazcR-RI_9NoKtH3m_opmtb1lB64AAkIjAALMtbhVqcu_TkJaNlg9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBfazcR-6PCGA0ykhG0Dvj-T7zwcV0AAkMjAALMtbhVdmjioJDv4PI9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBgazcR_T3xfm9b4ngOqYEIgPib3mcAAkQjAALMtbhVNrc4NjzHBaQ9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBhazcR__gphz6PkyM9QWnJ9wwqOhMAAkYjAALMtbhVH0IiOg1ZI9E9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBiazcSATMF91PBat6ZOj1X6zxL0igAAkcjAALMtbhVnm4zsKtFFAs9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBjazcSBEUu4KwUMw6JTK2T2ylv20sAAkgjAALMtbhVBmGin3Y2KLY9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBkazcSBlEdLeY227JD1TPxKE7zgpsAAkkjAALMtbhVaQycpgL_ql49BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBlazcSCF9AEerp2TWEup-DuC5-T-4AAkojAALMtbhViWLUT8Nb3yg9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBmazcSC1wzemxbwMnO0-Gdct9Sd40AAksjAALMtbhVdOQiCno4dWs9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBnazcSDD8MupKpARYb2dFZxtOz7WAAAkwjAALMtbhVFEuhN6mIDpE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBoazcSDuxCskMNJL4K56TVYR9jGV0AAk0jAALMtbhV7lGiakUg6e09BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBpazcSEfsTkoNqeYs_ZKjs8IyG1jAAAk4jAALMtbhVAAGChhkNxwNwPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBqazcSE-jVIDgfE6GDVC5UvUHQJYQAAk8jAALMtbhVQIbCe4ouj1s9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBrazcSFSeT-6i2EoDhumwPqathv_QAAlAjAALMtbhVKnQ9MU-PEkw9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBsazcSLTzS6NSM6YTfvrxY0fHInZgAAlIjAALMtbhVt34XOg6yTUU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAqBtazcSLxTop683CmrGUiUHp201IHsAAlMjAALMtbhVVUZXAAE2Sl8FPQQ"
+        ],
+        "updated_at": "2027-01-01T02:40:48.214Z"
       }
     ],
-    "last_chapter_at": "2027-01-01T02:35:25.716Z",
-    "slug": "nhan-ngu-dessaro"
+    "last_chapter_at": "2027-01-01T02:40:48.214Z",
+    "slug": "nhan-ngu-dessaro",
+    "stt": "60"
   }
 }
