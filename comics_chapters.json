@@ -195883,6 +195883,39 @@
         "updated_at": "2027-01-01T16:14:13.696Z"
       },
       {
+        "title": "Chapter 20",
+        "images": [
+          "CAACAgUAAyEGAAMBVfiD3gABAsgaazfwj0Ct82FQEMBeP4Fgz62Cjd0AAocuAALMtcBV-KRDZ0KdB5U9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgbazfwkZxog5-HNvE5wSNmhlemKeQAAoguAALMtcBVPDMBAAFglTNOPQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgcazfwkhQwREbB83n9DDi5uzOYK4YAAokuAALMtcBVBstpCLUP0Vo9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgdazfwlGygvpr18uosaIcGCxak1xcAAoouAALMtcBVMEkm5NziheM9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgeazfwljQnI7HZU1FLOfMUedrfwosAAosuAALMtcBVwctOY_gfQ_o9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgfazfwmNPb-zS_Mm6SwEt1Lrt4u2cAAowuAALMtcBVL0EVXzGKptA9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsggazfwmq-JoJ-dN_3J3SXUzRESud8AAo0uAALMtcBVFy91PnJjXY49BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsghazfwnAPz89q3tBfOgQbPnrV-avYAAo4uAALMtcBVRBmcS7bbhpo9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgiazfwni-Pth0vzSOfCo8NtyQE2tQAAo8uAALMtcBVbl4mDEx8xM49BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgjazfwoCtM1BYDGWePm2c6aKeWiB8AApAuAALMtcBVFg-X7T1PeHk9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgkazfwoyLVHizwhBSZw1A4D7tGop8AApEuAALMtcBV_ccuZ8ArMDk9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsglazfwpUYBo18jdh_EGKYS4R7jBNAAApIuAALMtcBVN1QQNFvOsdE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgmazfwrgABeQ_2DEhfthnjJTNPAymaAAKTLgACzLXAVV6QPbADeGC_PQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgnazfwsK722gU46eDFRgn-ksO0vOgAApQuAALMtcBVdlneSpGt8fE9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgoazfwsppbZZNgsKcayjubUhi5yBQAApUuAALMtcBVuZe6_VTazvo9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgpazfwtK7LUS9wrm_H8ZwPcV5ja38AApYuAALMtcBVqyd8w51J0qg9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgqazfwvFAbDES1TV1qJtl64tb4NcAAApcuAALMtcBVvkTkPN909qM9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgrazfwwBHdWpQfheF3esbkBJU6Y4YAApguAALMtcBVlk-k5qnpbbk9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgsazfwww_7wpJXlLgAAW4aF02msHjtAAKZLgACzLXAVVhMv8YRsZA6PQQ",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgtazfwxriVUNaEDP_R9VS6oUvjgUQAApouAALMtcBV3kPgGtdbk7o9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsguazfwyDf3yY2ROY7e53-g-9PgNQ4AApsuAALMtcBVTld5EHAOFD49BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgvazfwyv9m83u2YLjoOYAHqwzvGvAAApwuAALMtcBVlyg3INotOwM9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgwazfwzQ7Pc5gbskbvMXyBxjyvgwYAAp0uAALMtcBVWf4zrDIzH589BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgxazfwzxgLWbm-XJ6VKaeaiVH5kjoAAp4uAALMtcBV8EBiYrXcbZU9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgyazfw0mrN1-M4Ys7JP4JsP6EEnGAAAp8uAALMtcBVe13sJFU8wlA9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsgzazfw1A6hoSXhmv9QDzj9kxNhGwcAAqAuAALMtcBVQYdNTEu57ws9BA",
+          "CAACAgUAAyEGAAMBVfiD3gABAsg0azfw1Zkgj2_dfcqiLDdL8Al6OxQAAqEuAALMtcBVR8fxo4TY0m09BA"
+        ],
+        "updated_at": "2027-01-01T18:30:46.824Z"
+      },
+      {
         "title": "Chapter 25",
         "images": [
           "CAACAgUAAyEGAAMBVfiD3gABAsHzazfTDutQpUHTUbc_c2nIxIcw-x0AAkEoAALMtcBVP58Y7S5SPFM9BA",
@@ -196299,6 +196332,6 @@
         "updated_at": "2027-01-01T17:01:45.180Z"
       }
     ],
-    "last_chapter_at": "2027-01-01T18:29:27.283Z"
+    "last_chapter_at": "2027-01-01T18:30:46.824Z"
   }
 }
