@@ -1,2307 +1,3650 @@
 {
-  "1": {
-    "file": "novels/1.json",
+  "sau-ly-hon-co-tin-mung": {
+    "slug": "sau-ly-hon-co-tin-mung",
+    "stt": "1",
+    "ten_truyen": "Sau Ly Hôn Có Tin Mừng",
+    "file": "novels/sau-ly-hon-co-tin-mung.json",
     "chapters": 45,
-    "updatedAt": "2026-12-23T11:36:43.430Z"
+    "updatedAt": "2027-01-01T02:39:26.678Z"
   },
-  "2": {
-    "file": "novels/2.json",
-    "chapters": 55,
-    "updatedAt": "2026-12-31T10:51:32.288Z"
+  "nguy-trang-thanh-su-ton-phan-dien": {
+    "slug": "nguy-trang-thanh-su-ton-phan-dien",
+    "stt": "2",
+    "ten_truyen": "Nguỵ Trang Thành Sư Tôn Phản Diện",
+    "file": "novels/nguy-trang-thanh-su-ton-phan-dien.json",
+    "chapters": 20,
+    "updatedAt": "2027-01-01T02:39:47.310Z"
   },
-  "3": {
-    "file": "novels/3.json",
-    "chapters": 106,
-    "updatedAt": "2026-12-31T10:56:32.312Z"
+  "vuot-nui": {
+    "slug": "vuot-nui",
+    "stt": "3",
+    "ten_truyen": "Vượt Núi",
+    "file": "novels/vuot-nui.json",
+    "chapters": 101,
+    "updatedAt": "2027-01-01T02:41:36.185Z"
   },
-  "4": {
-    "file": "novels/4.json",
-    "chapters": 177,
-    "updatedAt": "2026-12-31T11:01:03.529Z"
-  },
-  "5": {
-    "file": "novels/5.json",
-    "chapters": 123,
-    "updatedAt": "2026-12-31T11:04:05.336Z"
-  },
-  "6": {
-    "file": "novels/6.json",
-    "chapters": 127,
-    "updatedAt": "2026-12-31T11:08:19.463Z"
-  },
-  "7": {
-    "file": "novels/7.json",
-    "chapters": 81,
-    "updatedAt": "2026-12-31T11:08:27.188Z"
-  },
-  "8": {
-    "file": "novels/8.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-31T11:09:41.382Z"
-  },
-  "9": {
-    "file": "novels/9.json",
-    "chapters": 90,
-    "updatedAt": "2026-12-31T11:10:51.850Z"
-  },
-  "10": {
-    "file": "novels/10.json",
-    "chapters": 95,
-    "updatedAt": "2026-12-31T11:12:48.743Z"
-  },
-  "11": {
-    "file": "novels/11.json",
-    "chapters": 178,
-    "updatedAt": "2026-12-31T11:20:37.106Z"
-  },
-  "12": {
-    "file": "novels/12.json",
-    "chapters": 179,
-    "updatedAt": "2026-12-31T11:20:39.046Z"
-  },
-  "13": {
-    "file": "novels/13.json",
-    "chapters": 2,
-    "updatedAt": "2026-12-23T11:36:43.511Z"
-  },
-  "14": {
-    "file": "novels/14.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-31T11:20:54.668Z"
-  },
-  "15": {
-    "file": "novels/15.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-31T11:20:56.198Z"
-  },
-  "16": {
-    "file": "novels/16.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-31T11:20:58.389Z"
-  },
-  "17": {
-    "file": "novels/17.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-31T11:22:54.356Z"
-  },
-  "18": {
-    "file": "novels/18.json",
-    "chapters": 199,
-    "updatedAt": "2026-12-31T11:26:01.965Z"
-  },
-  "19": {
-    "file": "novels/19.json",
-    "chapters": 121,
-    "updatedAt": "2026-12-31T11:26:07.119Z"
-  },
-  "20": {
-    "file": "novels/20.json",
-    "chapters": 116,
-    "updatedAt": "2026-12-31T11:27:45.938Z"
-  },
-  "21": {
-    "file": "novels/21.json",
-    "chapters": 112,
-    "updatedAt": "2026-12-31T11:28:13.523Z"
-  },
-  "22": {
-    "file": "novels/22.json",
-    "chapters": 133,
-    "updatedAt": "2026-12-31T11:30:19.215Z"
-  },
-  "23": {
-    "file": "novels/23.json",
-    "chapters": 116,
-    "updatedAt": "2026-12-31T11:30:29.106Z"
-  },
-  "24": {
-    "file": "novels/24.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-31T11:30:37.247Z"
-  },
-  "25": {
-    "file": "novels/25.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-23T11:36:43.549Z"
-  },
-  "26": {
-    "file": "novels/26.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-31T11:30:41.749Z"
-  },
-  "27": {
-    "file": "novels/27.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-31T11:30:42.954Z"
-  },
-  "28": {
-    "file": "novels/28.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-23T11:36:43.552Z"
-  },
-  "29": {
-    "file": "novels/29.json",
-    "chapters": 214,
-    "updatedAt": "2026-12-31T11:31:09.504Z"
-  },
-  "30": {
-    "file": "novels/30.json",
-    "chapters": 70,
-    "updatedAt": "2026-12-31T11:32:01.154Z"
-  },
-  "31": {
-    "file": "novels/31.json",
-    "chapters": 70,
-    "updatedAt": "2026-12-31T11:32:07.264Z"
-  },
-  "32": {
-    "file": "novels/32.json",
-    "chapters": 18,
-    "updatedAt": "2026-12-31T11:32:21.732Z"
-  },
-  "33": {
-    "file": "novels/33.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-31T11:32:58.858Z"
-  },
-  "34": {
-    "file": "novels/34.json",
-    "chapters": 136,
-    "updatedAt": "2026-12-31T11:36:45.880Z"
-  },
-  "35": {
-    "file": "novels/35.json",
-    "chapters": 124,
-    "updatedAt": "2026-12-31T11:38:52.656Z"
-  },
-  "36": {
-    "file": "novels/36.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T11:39:08.679Z"
-  },
-  "37": {
-    "file": "novels/37.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-31T11:42:16.935Z"
-  },
-  "38": {
-    "file": "novels/38.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-31T11:42:23.719Z"
-  },
-  "39": {
-    "file": "novels/39.json",
-    "chapters": 49,
-    "updatedAt": "2026-12-31T11:45:45.942Z"
-  },
-  "40": {
-    "file": "novels/40.json",
-    "chapters": 48,
-    "updatedAt": "2026-12-23T11:36:43.604Z"
-  },
-  "41": {
-    "file": "novels/41.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-31T11:47:10.524Z"
-  },
-  "42": {
-    "file": "novels/42.json",
-    "chapters": 140,
-    "updatedAt": "2026-12-31T11:53:00.425Z"
-  },
-  "43": {
-    "file": "novels/43.json",
-    "chapters": 266,
-    "updatedAt": "2026-12-31T11:59:14.906Z"
-  },
-  "44": {
-    "file": "novels/44.json",
-    "chapters": 161,
-    "updatedAt": "2026-12-23T13:24:45.346Z"
-  },
-  "45": {
-    "file": "novels/45.json",
-    "chapters": 173,
-    "updatedAt": "2026-12-31T11:59:33.041Z"
-  },
-  "46": {
-    "file": "novels/46.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-31T11:59:36.375Z"
-  },
-  "47": {
-    "file": "novels/47.json",
-    "chapters": 196,
-    "updatedAt": "2026-12-31T12:03:23.262Z"
-  },
-  "48": {
-    "file": "novels/48.json",
-    "chapters": 197,
-    "updatedAt": "2026-12-31T12:03:24.493Z"
-  },
-  "49": {
-    "file": "novels/49.json",
-    "chapters": 59,
-    "updatedAt": "2026-12-31T12:04:24.616Z"
-  },
-  "50": {
-    "file": "novels/50.json",
-    "chapters": 59,
-    "updatedAt": "2026-12-31T12:04:26.661Z"
-  },
-  "51": {
-    "file": "novels/51.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-31T12:04:32.880Z"
-  },
-  "52": {
-    "file": "novels/52.json",
-    "chapters": 30,
-    "updatedAt": "2026-12-31T12:04:57.769Z"
-  },
-  "53": {
-    "file": "novels/53.json",
-    "chapters": 58,
-    "updatedAt": "2026-12-31T12:05:32.820Z"
-  },
-  "54": {
-    "file": "novels/54.json",
-    "chapters": 102,
-    "updatedAt": "2026-12-31T12:06:30.638Z"
-  },
-  "55": {
-    "file": "novels/55.json",
-    "chapters": 131,
-    "updatedAt": "2026-12-31T12:07:08.339Z"
-  },
-  "56": {
-    "file": "novels/56.json",
-    "chapters": 43,
-    "updatedAt": "2026-12-31T12:07:14.152Z"
-  },
-  "57": {
-    "file": "novels/57.json",
-    "chapters": 53,
-    "updatedAt": "2026-12-31T12:15:49.460Z"
-  },
-  "58": {
-    "file": "novels/58.json",
-    "chapters": 147,
-    "updatedAt": "2026-12-31T12:17:44.686Z"
-  },
-  "59": {
-    "file": "novels/59.json",
-    "chapters": 155,
-    "updatedAt": "2026-12-31T12:17:57.129Z"
-  },
-  "60": {
-    "file": "novels/60.json",
-    "chapters": 151,
-    "updatedAt": "2026-12-31T12:18:22.061Z"
-  },
-  "61": {
-    "file": "novels/61.json",
+  "nguoi-yeu-bi-thoi-mien": {
+    "slug": "nguoi-yeu-bi-thoi-mien",
+    "stt": "4",
+    "ten_truyen": "Người Yêu Bị Thôi Miên",
+    "file": "novels/nguoi-yeu-bi-thoi-mien.json",
     "chapters": 76,
-    "updatedAt": "2026-12-31T12:18:27.393Z"
+    "updatedAt": "2027-01-01T02:43:00.101Z"
   },
-  "62": {
-    "file": "novels/62.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-31T12:18:42.228Z"
-  },
-  "63": {
-    "file": "novels/63.json",
-    "chapters": 105,
-    "updatedAt": "2026-12-31T12:19:50.001Z"
-  },
-  "64": {
-    "file": "novels/64.json",
-    "chapters": 350,
-    "updatedAt": "2026-12-31T12:24:58.038Z"
-  },
-  "65": {
-    "file": "novels/65.json",
-    "chapters": 399,
-    "updatedAt": "2026-12-31T12:25:56.614Z"
-  },
-  "66": {
-    "file": "novels/66.json",
-    "chapters": 120,
-    "updatedAt": "2026-12-31T12:27:34.499Z"
-  },
-  "67": {
-    "file": "novels/67.json",
-    "chapters": 137,
-    "updatedAt": "2026-12-31T12:28:52.136Z"
-  },
-  "68": {
-    "file": "novels/68.json",
-    "chapters": 134,
-    "updatedAt": "2026-12-31T12:30:08.707Z"
-  },
-  "69": {
-    "file": "novels/69.json",
-    "chapters": 156,
-    "updatedAt": "2026-12-31T12:31:59.711Z"
-  },
-  "70": {
-    "file": "novels/70.json",
-    "chapters": 187,
-    "updatedAt": "2026-12-31T12:33:54.609Z"
-  },
-  "71": {
-    "file": "novels/71.json",
-    "chapters": 100,
-    "updatedAt": "2026-12-31T12:33:58.187Z"
-  },
-  "72": {
-    "file": "novels/72.json",
-    "chapters": 123,
-    "updatedAt": "2026-12-31T12:34:34.372Z"
-  },
-  "73": {
-    "file": "novels/73.json",
-    "chapters": 88,
-    "updatedAt": "2026-12-31T12:35:52.109Z"
-  },
-  "74": {
-    "file": "novels/74.json",
-    "chapters": 153,
-    "updatedAt": "2026-12-31T12:37:41.644Z"
-  },
-  "75": {
-    "file": "novels/75.json",
-    "chapters": 149,
-    "updatedAt": "2026-12-31T12:38:41.590Z"
-  },
-  "76": {
-    "file": "novels/76.json",
-    "chapters": 183,
-    "updatedAt": "2026-12-31T12:41:11.195Z"
-  },
-  "77": {
-    "file": "novels/77.json",
-    "chapters": 158,
-    "updatedAt": "2026-12-31T12:41:44.629Z"
-  },
-  "78": {
-    "file": "novels/78.json",
-    "chapters": 129,
-    "updatedAt": "2026-12-31T12:43:49.019Z"
-  },
-  "79": {
-    "file": "novels/79.json",
-    "chapters": 129,
-    "updatedAt": "2026-12-31T12:43:50.925Z"
-  },
-  "80": {
-    "file": "novels/80.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-31T12:43:57.254Z"
-  },
-  "81": {
-    "file": "novels/81.json",
-    "chapters": 124,
-    "updatedAt": "2026-12-31T12:47:25.429Z"
-  },
-  "82": {
-    "file": "novels/82.json",
-    "chapters": 134,
-    "updatedAt": "2026-12-31T12:50:26.391Z"
-  },
-  "83": {
-    "file": "novels/83.json",
-    "chapters": 55,
-    "updatedAt": "2026-12-23T13:52:57.739Z"
-  },
-  "84": {
-    "file": "novels/84.json",
-    "chapters": 104,
-    "updatedAt": "2026-12-31T12:56:07.402Z"
-  },
-  "85": {
-    "file": "novels/85.json",
-    "chapters": 123,
-    "updatedAt": "2026-12-31T12:56:48.699Z"
-  },
-  "86": {
-    "file": "novels/86.json",
-    "chapters": 105,
-    "updatedAt": "2026-12-31T12:58:56.035Z"
-  },
-  "87": {
-    "file": "novels/87.json",
-    "chapters": 83,
-    "updatedAt": "2026-12-31T12:59:12.997Z"
-  },
-  "88": {
-    "file": "novels/88.json",
-    "chapters": 31,
-    "updatedAt": "2026-12-31T12:59:56.826Z"
-  },
-  "89": {
-    "file": "novels/89.json",
-    "chapters": 31,
-    "updatedAt": "2026-12-23T11:36:43.833Z"
-  },
-  "90": {
-    "file": "novels/90.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-31T13:01:15.797Z"
-  },
-  "91": {
-    "file": "novels/91.json",
-    "chapters": 66,
-    "updatedAt": "2026-12-31T13:03:02.520Z"
-  },
-  "92": {
-    "file": "novels/92.json",
-    "chapters": 58,
-    "updatedAt": "2026-12-31T13:03:48.667Z"
-  },
-  "93": {
-    "file": "novels/93.json",
-    "chapters": 32,
-    "updatedAt": "2026-12-31T13:03:59.001Z"
-  },
-  "94": {
-    "file": "novels/94.json",
-    "chapters": 212,
-    "updatedAt": "2026-12-31T13:15:27.774Z"
-  },
-  "95": {
-    "file": "novels/95.json",
-    "chapters": 313,
-    "updatedAt": "2026-12-31T13:19:45.506Z"
-  },
-  "96": {
-    "file": "novels/96.json",
-    "chapters": 274,
-    "updatedAt": "2026-12-31T13:24:05.641Z"
-  },
-  "97": {
-    "file": "novels/97.json",
-    "chapters": 293,
-    "updatedAt": "2026-12-31T13:27:43.290Z"
-  },
-  "98": {
-    "file": "novels/98.json",
-    "chapters": 174,
-    "updatedAt": "2026-12-31T13:28:47.287Z"
-  },
-  "99": {
-    "file": "novels/99.json",
-    "chapters": 376,
-    "updatedAt": "2026-12-31T13:36:10.857Z"
-  },
-  "100": {
-    "file": "novels/100.json",
-    "chapters": 324,
-    "updatedAt": "2026-12-23T14:08:46.131Z"
-  },
-  "101": {
-    "file": "novels/101.json",
-    "chapters": 979,
-    "updatedAt": "2026-12-31T14:02:38.119Z"
-  },
-  "102": {
-    "file": "novels/102.json",
-    "chapters": 749,
-    "updatedAt": "2026-12-31T14:04:42.175Z"
-  },
-  "103": {
-    "file": "novels/103.json",
-    "chapters": 236,
-    "updatedAt": "2026-12-31T14:08:09.478Z"
-  },
-  "104": {
-    "file": "novels/104.json",
-    "chapters": 167,
-    "updatedAt": "2026-12-31T14:08:36.147Z"
-  },
-  "105": {
-    "file": "novels/105.json",
-    "chapters": 29,
-    "updatedAt": "2026-12-31T14:08:45.954Z"
-  },
-  "106": {
-    "file": "novels/106.json",
-    "chapters": 78,
-    "updatedAt": "2026-12-31T14:10:17.945Z"
-  },
-  "107": {
-    "file": "novels/107.json",
-    "chapters": 179,
-    "updatedAt": "2026-12-31T14:13:07.580Z"
-  },
-  "108": {
-    "file": "novels/108.json",
-    "chapters": 237,
-    "updatedAt": "2026-12-31T14:15:56.130Z"
-  },
-  "109": {
-    "file": "novels/109.json",
-    "chapters": 129,
-    "updatedAt": "2026-12-31T14:16:10.204Z"
-  },
-  "110": {
-    "file": "novels/110.json",
-    "chapters": 179,
-    "updatedAt": "2026-12-31T14:21:41.488Z"
-  },
-  "111": {
-    "file": "novels/111.json",
-    "chapters": 224,
-    "updatedAt": "2026-12-31T14:23:22.787Z"
-  },
-  "112": {
-    "file": "novels/112.json",
-    "chapters": 338,
-    "updatedAt": "2026-12-31T14:29:33.952Z"
-  },
-  "113": {
-    "file": "novels/113.json",
-    "chapters": 372,
-    "updatedAt": "2026-12-31T14:31:47.378Z"
-  },
-  "114": {
-    "file": "novels/114.json",
-    "chapters": 197,
-    "updatedAt": "2026-12-31T14:33:59.634Z"
-  },
-  "115": {
-    "file": "novels/115.json",
-    "chapters": 167,
-    "updatedAt": "2026-12-31T14:35:15.119Z"
-  },
-  "116": {
-    "file": "novels/116.json",
-    "chapters": 99,
-    "updatedAt": "2026-12-31T14:36:06.080Z"
-  },
-  "117": {
-    "file": "novels/117.json",
-    "chapters": 70,
-    "updatedAt": "2026-12-31T14:36:42.786Z"
-  },
-  "118": {
-    "file": "novels/118.json",
-    "chapters": 171,
-    "updatedAt": "2026-12-31T14:38:50.442Z"
-  },
-  "119": {
-    "file": "novels/119.json",
-    "chapters": 177,
-    "updatedAt": "2026-12-31T14:40:27.885Z"
-  },
-  "120": {
-    "file": "novels/120.json",
-    "chapters": 110,
-    "updatedAt": "2026-12-31T14:41:14.774Z"
-  },
-  "121": {
-    "file": "novels/121.json",
-    "chapters": 73,
-    "updatedAt": "2026-12-31T14:41:58.397Z"
-  },
-  "122": {
-    "file": "novels/122.json",
+  "tinh-dau-den-muon": {
+    "slug": "tinh-dau-den-muon",
+    "stt": "5",
+    "ten_truyen": "Tình Đầu Đến Muộn",
+    "file": "novels/tinh-dau-den-muon.json",
     "chapters": 47,
-    "updatedAt": "2026-12-31T14:42:09.090Z"
-  },
-  "123": {
-    "file": "novels/123.json",
-    "chapters": 180,
-    "updatedAt": "2026-12-31T14:45:43.851Z"
-  },
-  "124": {
-    "file": "novels/124.json",
-    "chapters": 181,
-    "updatedAt": "2026-12-31T14:45:59.405Z"
-  },
-  "125": {
-    "file": "novels/125.json",
-    "chapters": 186,
-    "updatedAt": "2026-12-31T14:54:10.793Z"
-  },
-  "126": {
-    "file": "novels/126.json",
-    "chapters": 186,
-    "updatedAt": "2026-12-31T14:54:41.151Z"
-  },
-  "127": {
-    "file": "novels/127.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-31T14:54:43.455Z"
-  },
-  "128": {
-    "file": "novels/128.json",
-    "chapters": 114,
-    "updatedAt": "2026-12-31T14:58:03.286Z"
-  },
-  "129": {
-    "file": "novels/129.json",
-    "chapters": 163,
-    "updatedAt": "2026-12-31T14:59:26.137Z"
-  },
-  "130": {
-    "file": "novels/130.json",
-    "chapters": 145,
-    "updatedAt": "2026-12-31T15:01:58.097Z"
-  },
-  "131": {
-    "file": "novels/131.json",
-    "chapters": 192,
-    "updatedAt": "2026-12-31T15:05:28.910Z"
-  },
-  "132": {
-    "file": "novels/132.json",
-    "chapters": 131,
-    "updatedAt": "2026-12-31T15:06:04.122Z"
-  },
-  "133": {
-    "file": "novels/133.json",
-    "chapters": 33,
-    "updatedAt": "2026-12-31T15:06:16.120Z"
-  },
-  "134": {
-    "file": "novels/134.json",
-    "chapters": 41,
-    "updatedAt": "2026-12-31T15:07:23.822Z"
-  },
-  "135": {
-    "file": "novels/135.json",
-    "chapters": 70,
-    "updatedAt": "2026-12-31T15:08:20.001Z"
-  },
-  "136": {
-    "file": "novels/136.json",
-    "chapters": 88,
-    "updatedAt": "2026-12-31T15:10:02.703Z"
-  },
-  "137": {
-    "file": "novels/137.json",
-    "chapters": 107,
-    "updatedAt": "2026-12-31T15:11:48.159Z"
-  },
-  "138": {
-    "file": "novels/138.json",
-    "chapters": 133,
-    "updatedAt": "2026-12-31T15:12:47.944Z"
-  },
-  "139": {
-    "file": "novels/139.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T15:12:56.345Z"
-  },
-  "140": {
-    "file": "novels/140.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T15:13:27.380Z"
-  },
-  "141": {
-    "file": "novels/141.json",
-    "chapters": 29,
-    "updatedAt": "2026-12-31T15:13:28.470Z"
-  },
-  "142": {
-    "file": "novels/142.json",
-    "chapters": 19,
-    "updatedAt": "2026-12-31T15:13:30.496Z"
-  },
-  "143": {
-    "file": "novels/143.json",
-    "chapters": 75,
-    "updatedAt": "2026-12-31T15:14:43.333Z"
-  },
-  "144": {
-    "file": "novels/144.json",
-    "chapters": 74,
-    "updatedAt": "2026-12-23T14:57:56.820Z"
-  },
-  "145": {
-    "file": "novels/145.json",
-    "chapters": 73,
-    "updatedAt": "2026-12-31T15:15:52.545Z"
-  },
-  "146": {
-    "file": "novels/146.json",
-    "chapters": 73,
-    "updatedAt": "2026-12-23T14:58:25.561Z"
-  },
-  "147": {
-    "file": "novels/147.json",
-    "chapters": 66,
-    "updatedAt": "2026-12-31T15:16:00.138Z"
-  },
-  "148": {
-    "file": "novels/148.json",
-    "chapters": 146,
-    "updatedAt": "2026-12-31T15:21:35.401Z"
-  },
-  "149": {
-    "file": "novels/149.json",
-    "chapters": 319,
-    "updatedAt": "2026-12-31T15:30:32.118Z"
-  },
-  "150": {
-    "file": "novels/150.json",
-    "chapters": 245,
-    "updatedAt": "2026-12-31T15:31:05.077Z"
-  },
-  "151": {
-    "file": "novels/151.json",
-    "chapters": 63,
-    "updatedAt": "2026-12-31T15:33:25.323Z"
-  },
-  "152": {
-    "file": "novels/152.json",
-    "chapters": 94,
-    "updatedAt": "2026-12-31T15:34:57.770Z"
-  },
-  "153": {
-    "file": "novels/153.json",
-    "chapters": 72,
-    "updatedAt": "2026-12-31T15:36:26.530Z"
-  },
-  "154": {
-    "file": "novels/154.json",
-    "chapters": 72,
-    "updatedAt": "2026-12-31T15:39:27.191Z"
-  },
-  "155": {
-    "file": "novels/155.json",
-    "chapters": 102,
-    "updatedAt": "2026-12-31T15:42:41.266Z"
-  },
-  "156": {
-    "file": "novels/156.json",
-    "chapters": 102,
-    "updatedAt": "2026-12-23T15:08:18.745Z"
-  },
-  "157": {
-    "file": "novels/157.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-31T15:43:06.040Z"
-  },
-  "158": {
-    "file": "novels/158.json",
-    "chapters": 66,
-    "updatedAt": "2026-12-31T15:47:03.072Z"
-  },
-  "159": {
-    "file": "novels/159.json",
-    "chapters": 76,
-    "updatedAt": "2026-12-31T15:47:55.302Z"
-  },
-  "160": {
-    "file": "novels/160.json",
-    "chapters": 221,
-    "updatedAt": "2026-12-31T15:55:45.525Z"
-  },
-  "161": {
-    "file": "novels/161.json",
-    "chapters": 245,
-    "updatedAt": "2026-12-31T15:57:31.678Z"
-  },
-  "162": {
-    "file": "novels/162.json",
-    "chapters": 67,
-    "updatedAt": "2026-12-31T15:58:21.012Z"
-  },
-  "163": {
-    "file": "novels/163.json",
-    "chapters": 58,
-    "updatedAt": "2026-12-23T15:19:22.800Z"
-  },
-  "164": {
-    "file": "novels/164.json",
-    "chapters": 116,
-    "updatedAt": "2026-12-31T16:02:44.296Z"
-  },
-  "165": {
-    "file": "novels/165.json",
-    "chapters": 126,
-    "updatedAt": "2026-12-31T16:03:21.601Z"
-  },
-  "166": {
-    "file": "novels/166.json",
-    "chapters": 20,
-    "updatedAt": "2026-12-23T11:36:44.166Z"
-  },
-  "167": {
-    "file": "novels/167.json",
-    "chapters": 74,
-    "updatedAt": "2026-12-31T16:05:25.720Z"
-  },
-  "168": {
-    "file": "novels/168.json",
-    "chapters": 125,
-    "updatedAt": "2026-12-31T16:07:08.193Z"
-  },
-  "169": {
-    "file": "novels/169.json",
-    "chapters": 76,
-    "updatedAt": "2026-12-31T16:07:36.179Z"
-  },
-  "170": {
-    "file": "novels/170.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T16:08:15.181Z"
-  },
-  "171": {
-    "file": "novels/171.json",
-    "chapters": 47,
-    "updatedAt": "2026-12-31T16:09:01.362Z"
-  },
-  "172": {
-    "file": "novels/172.json",
-    "chapters": 27,
-    "updatedAt": "2026-12-31T16:09:06.516Z"
-  },
-  "173": {
-    "file": "novels/173.json",
-    "chapters": 127,
-    "updatedAt": "2026-12-31T16:16:03.907Z"
-  },
-  "174": {
-    "file": "novels/174.json",
-    "chapters": 195,
-    "updatedAt": "2026-12-31T16:19:01.346Z"
-  },
-  "175": {
-    "file": "novels/175.json",
-    "chapters": 144,
-    "updatedAt": "2026-12-31T16:20:47.367Z"
-  },
-  "176": {
-    "file": "novels/176.json",
-    "chapters": 89,
-    "updatedAt": "2026-12-31T16:21:19.185Z"
-  },
-  "177": {
-    "file": "novels/177.json",
-    "chapters": 117,
-    "updatedAt": "2026-12-31T16:23:14.303Z"
-  },
-  "178": {
-    "file": "novels/178.json",
-    "chapters": 133,
-    "updatedAt": "2026-12-31T16:24:00.533Z"
-  },
-  "179": {
-    "file": "novels/179.json",
-    "chapters": 43,
-    "updatedAt": "2026-12-31T16:24:05.802Z"
-  },
-  "180": {
-    "file": "novels/180.json",
-    "chapters": 16,
-    "updatedAt": "2026-12-31T16:24:22.394Z"
-  },
-  "181": {
-    "file": "novels/181.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-31T16:24:24.966Z"
-  },
-  "182": {
-    "file": "novels/182.json",
-    "chapters": 42,
-    "updatedAt": "2026-12-31T16:25:39.002Z"
-  },
-  "183": {
-    "file": "novels/183.json",
-    "chapters": 42,
-    "updatedAt": "2026-12-31T16:25:40.171Z"
-  },
-  "184": {
-    "file": "novels/184.json",
-    "chapters": 154,
-    "updatedAt": "2026-12-31T16:28:34.647Z"
-  },
-  "185": {
-    "file": "novels/185.json",
-    "chapters": 156,
-    "updatedAt": "2026-12-31T16:28:44.718Z"
-  },
-  "186": {
-    "file": "novels/186.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-31T16:28:46.803Z"
-  },
-  "187": {
-    "file": "novels/187.json",
-    "chapters": 51,
-    "updatedAt": "2026-12-31T16:29:21.417Z"
-  },
-  "188": {
-    "file": "novels/188.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-31T16:29:27.318Z"
-  },
-  "189": {
-    "file": "novels/189.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-31T16:29:49.169Z"
-  },
-  "190": {
-    "file": "novels/190.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-31T16:30:11.841Z"
-  },
-  "191": {
-    "file": "novels/191.json",
-    "chapters": 38,
-    "updatedAt": "2026-12-31T16:30:23.623Z"
-  },
-  "192": {
-    "file": "novels/192.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-31T16:30:53.160Z"
-  },
-  "193": {
-    "file": "novels/193.json",
-    "chapters": 39,
-    "updatedAt": "2026-12-31T16:31:58.722Z"
-  },
-  "194": {
-    "file": "novels/194.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-31T16:32:45.971Z"
-  },
-  "195": {
-    "file": "novels/195.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-27T07:53:12.316Z"
-  },
-  "196": {
-    "file": "novels/196.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-31T16:33:00.779Z"
-  },
-  "197": {
-    "file": "novels/197.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-27T07:53:35.431Z"
-  },
-  "198": {
-    "file": "novels/198.json",
-    "chapters": 94,
-    "updatedAt": "2026-12-31T16:35:32.074Z"
-  },
-  "199": {
-    "file": "novels/199.json",
-    "chapters": 96,
-    "updatedAt": "2026-12-31T16:35:38.413Z"
-  },
-  "200": {
-    "file": "novels/200.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T16:36:24.486Z"
-  },
-  "201": {
-    "file": "novels/201.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T16:36:29.407Z"
-  },
-  "202": {
-    "file": "novels/202.json",
-    "chapters": 16,
-    "updatedAt": "2026-12-31T16:36:47.252Z"
-  },
-  "203": {
-    "file": "novels/203.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-31T16:36:48.534Z"
-  },
-  "204": {
-    "file": "novels/204.json",
-    "chapters": 53,
-    "updatedAt": "2026-12-31T16:37:34.490Z"
-  },
-  "205": {
-    "file": "novels/205.json",
-    "chapters": 52,
-    "updatedAt": "2026-12-27T08:03:43.786Z"
-  },
-  "206": {
-    "file": "novels/206.json",
-    "chapters": 106,
-    "updatedAt": "2026-12-31T16:39:38.113Z"
-  },
-  "207": {
-    "file": "novels/207.json",
-    "chapters": 136,
-    "updatedAt": "2026-12-31T16:41:20.151Z"
-  },
-  "208": {
-    "file": "novels/208.json",
-    "chapters": 57,
-    "updatedAt": "2026-12-31T16:41:40.894Z"
-  },
-  "209": {
-    "file": "novels/209.json",
-    "chapters": 20,
-    "updatedAt": "2026-12-31T16:41:55.331Z"
-  },
-  "210": {
-    "file": "novels/210.json",
-    "chapters": 20,
-    "updatedAt": "2026-12-31T16:41:57.198Z"
-  },
-  "211": {
-    "file": "novels/211.json",
-    "chapters": 32,
-    "updatedAt": "2026-12-31T16:42:18.308Z"
-  },
-  "212": {
-    "file": "novels/212.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T16:42:28.236Z"
-  },
-  "213": {
-    "file": "novels/213.json",
-    "chapters": 37,
-    "updatedAt": "2026-12-31T16:42:31.720Z"
-  },
-  "214": {
-    "file": "novels/214.json",
-    "chapters": 22,
-    "updatedAt": "2026-12-27T08:10:53.150Z"
-  },
-  "215": {
-    "file": "novels/215.json",
-    "chapters": 19,
-    "updatedAt": "2026-12-31T16:42:46.633Z"
-  },
-  "216": {
-    "file": "novels/216.json",
-    "chapters": 71,
-    "updatedAt": "2026-12-31T16:44:06.848Z"
-  },
-  "217": {
-    "file": "novels/217.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-31T16:44:30.555Z"
-  },
-  "218": {
-    "file": "novels/218.json",
-    "chapters": 27,
-    "updatedAt": "2026-12-31T16:44:46.632Z"
-  },
-  "219": {
-    "file": "novels/219.json",
-    "chapters": 79,
-    "updatedAt": "2026-12-31T16:47:32.652Z"
-  },
-  "220": {
-    "file": "novels/220.json",
-    "chapters": 79,
-    "updatedAt": "2026-12-31T16:48:20.444Z"
-  },
-  "221": {
-    "file": "novels/221.json",
-    "chapters": 45,
-    "updatedAt": "2026-12-31T16:49:15.449Z"
-  },
-  "222": {
-    "file": "novels/222.json",
-    "chapters": 39,
-    "updatedAt": "2026-12-31T16:49:19.814Z"
-  },
-  "223": {
-    "file": "novels/223.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-27T08:17:27.301Z"
-  },
-  "224": {
-    "file": "novels/224.json",
-    "chapters": 22,
-    "updatedAt": "2026-12-27T08:18:09.905Z"
-  },
-  "225": {
-    "file": "novels/225.json",
-    "chapters": 29,
-    "updatedAt": "2026-12-31T16:49:31.705Z"
-  },
-  "226": {
-    "file": "novels/226.json",
-    "chapters": 34,
-    "updatedAt": "2026-12-31T16:49:58.176Z"
-  },
-  "227": {
-    "file": "novels/227.json",
-    "chapters": 87,
-    "updatedAt": "2026-12-31T16:51:13.691Z"
-  },
-  "228": {
-    "file": "novels/228.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-31T16:51:14.983Z"
-  },
-  "229": {
-    "file": "novels/229.json",
-    "chapters": 54,
-    "updatedAt": "2026-12-31T16:51:27.650Z"
-  },
-  "230": {
-    "file": "novels/230.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-31T16:51:46.249Z"
-  },
-  "231": {
-    "file": "novels/231.json",
-    "chapters": 34,
-    "updatedAt": "2026-12-31T16:52:09.200Z"
-  },
-  "232": {
-    "file": "novels/232.json",
-    "chapters": 30,
-    "updatedAt": "2026-12-31T16:52:23.355Z"
-  },
-  "233": {
-    "file": "novels/233.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T08:24:51.869Z"
-  },
-  "234": {
-    "file": "novels/234.json",
-    "chapters": 111,
-    "updatedAt": "2026-12-31T16:54:38.361Z"
-  },
-  "235": {
-    "file": "novels/235.json",
-    "chapters": 112,
-    "updatedAt": "2026-12-31T16:54:41.062Z"
-  },
-  "236": {
-    "file": "novels/236.json",
-    "chapters": 118,
-    "updatedAt": "2026-12-31T16:55:37.610Z"
-  },
-  "237": {
-    "file": "novels/237.json",
-    "chapters": 115,
-    "updatedAt": "2026-12-31T16:56:11.698Z"
-  },
-  "238": {
-    "file": "novels/238.json",
-    "chapters": 147,
-    "updatedAt": "2026-12-31T16:58:34.751Z"
-  },
-  "239": {
-    "file": "novels/239.json",
-    "chapters": 206,
-    "updatedAt": "2026-12-31T17:00:24.640Z"
-  },
-  "240": {
-    "file": "novels/240.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-31T17:00:38.967Z"
-  },
-  "241": {
-    "file": "novels/241.json",
-    "chapters": 94,
-    "updatedAt": "2026-12-31T17:02:54.303Z"
-  },
-  "242": {
-    "file": "novels/242.json",
-    "chapters": 119,
-    "updatedAt": "2026-12-31T17:03:39.245Z"
-  },
-  "243": {
-    "file": "novels/243.json",
-    "chapters": 38,
-    "updatedAt": "2026-12-31T17:03:44.818Z"
-  },
-  "244": {
-    "file": "novels/244.json",
-    "chapters": 60,
-    "updatedAt": "2026-12-31T17:04:47.489Z"
-  },
-  "245": {
-    "file": "novels/245.json",
-    "chapters": 166,
-    "updatedAt": "2026-12-31T17:07:00.751Z"
-  },
-  "246": {
-    "file": "novels/246.json",
-    "chapters": 120,
-    "updatedAt": "2026-12-31T17:07:14.874Z"
-  },
-  "247": {
-    "file": "novels/247.json",
-    "chapters": 74,
-    "updatedAt": "2026-12-31T17:09:28.085Z"
-  },
-  "248": {
-    "file": "novels/248.json",
-    "chapters": 126,
-    "updatedAt": "2026-12-31T17:11:53.880Z"
-  },
-  "249": {
-    "file": "novels/249.json",
-    "chapters": 143,
-    "updatedAt": "2026-12-31T17:14:16.972Z"
-  },
-  "250": {
-    "file": "novels/250.json",
-    "chapters": 108,
-    "updatedAt": "2026-12-31T17:14:59.568Z"
-  },
-  "251": {
-    "file": "novels/251.json",
-    "chapters": 148,
-    "updatedAt": "2026-12-31T17:16:54.689Z"
-  },
-  "252": {
-    "file": "novels/252.json",
-    "chapters": 96,
-    "updatedAt": "2026-12-31T17:17:09.895Z"
-  },
-  "253": {
-    "file": "novels/253.json",
-    "chapters": 60,
-    "updatedAt": "2026-12-31T17:18:36.941Z"
-  },
-  "254": {
-    "file": "novels/254.json",
-    "chapters": 66,
-    "updatedAt": "2026-12-27T09:06:00.724Z"
-  },
-  "255": {
-    "file": "novels/255.json",
-    "chapters": 31,
-    "updatedAt": "2026-12-27T09:06:32.705Z"
-  },
-  "256": {
-    "file": "novels/256.json",
-    "chapters": 20,
-    "updatedAt": "2026-12-27T09:06:54.618Z"
-  },
-  "257": {
-    "file": "novels/257.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T09:07:07.046Z"
-  },
-  "258": {
-    "file": "novels/258.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-27T09:07:20.922Z"
-  },
-  "259": {
-    "file": "novels/259.json",
-    "chapters": 116,
-    "updatedAt": "2026-12-27T09:09:27.655Z"
-  },
-  "260": {
-    "file": "novels/260.json",
-    "chapters": 23,
-    "updatedAt": "2026-12-27T09:09:53.652Z"
-  },
-  "261": {
-    "file": "novels/261.json",
-    "chapters": 78,
-    "updatedAt": "2026-12-27T09:11:19.096Z"
-  },
-  "262": {
-    "file": "novels/262.json",
-    "chapters": 68,
-    "updatedAt": "2026-12-27T09:12:29.897Z"
-  },
-  "263": {
-    "file": "novels/263.json",
-    "chapters": 28,
-    "updatedAt": "2026-12-27T09:12:59.243Z"
-  },
-  "264": {
-    "file": "novels/264.json",
-    "chapters": 56,
-    "updatedAt": "2026-12-27T09:13:57.641Z"
-  },
-  "265": {
-    "file": "novels/265.json",
-    "chapters": 53,
-    "updatedAt": "2026-12-27T09:14:56.146Z"
-  },
-  "266": {
-    "file": "novels/266.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T09:15:07.516Z"
-  },
-  "267": {
-    "file": "novels/267.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-27T09:15:18.895Z"
-  },
-  "268": {
-    "file": "novels/268.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T09:15:29.467Z"
-  },
-  "269": {
-    "file": "novels/269.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-27T09:15:39.662Z"
-  },
-  "270": {
-    "file": "novels/270.json",
-    "chapters": 24,
-    "updatedAt": "2026-12-27T09:16:05.054Z"
-  },
-  "271": {
-    "file": "novels/271.json",
-    "chapters": 48,
-    "updatedAt": "2026-12-27T09:16:55.495Z"
-  },
-  "272": {
-    "file": "novels/272.json",
-    "chapters": 13,
-    "updatedAt": "2026-12-31T17:19:22.728Z"
-  },
-  "273": {
-    "file": "novels/273.json",
-    "chapters": 95,
-    "updatedAt": "2026-12-31T17:21:45.972Z"
-  },
-  "274": {
-    "file": "novels/274.json",
-    "chapters": 313,
-    "updatedAt": "2026-12-31T17:26:20.129Z"
-  },
-  "275": {
-    "file": "novels/275.json",
-    "chapters": 232,
-    "updatedAt": "2026-12-31T17:26:22.640Z"
-  },
-  "276": {
-    "file": "novels/276.json",
-    "chapters": 103,
-    "updatedAt": "2026-12-31T17:26:23.886Z"
-  },
-  "277": {
-    "file": "novels/277.json",
-    "chapters": 88,
-    "updatedAt": "2026-12-31T17:28:11.647Z"
-  },
-  "278": {
-    "file": "novels/278.json",
-    "chapters": 84,
-    "updatedAt": "2026-12-31T17:28:32.385Z"
-  },
-  "279": {
-    "file": "novels/279.json",
-    "chapters": 95,
-    "updatedAt": "2026-12-31T17:30:48.457Z"
-  },
-  "280": {
-    "file": "novels/280.json",
-    "chapters": 199,
-    "updatedAt": "2026-12-31T17:33:42.616Z"
-  },
-  "281": {
-    "file": "novels/281.json",
-    "chapters": 124,
-    "updatedAt": "2026-12-31T17:33:57.788Z"
-  },
-  "282": {
-    "file": "novels/282.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-31T17:34:01.394Z"
-  },
-  "283": {
-    "file": "novels/283.json",
-    "chapters": 63,
-    "updatedAt": "2026-12-31T17:35:37.904Z"
-  },
-  "284": {
-    "file": "novels/284.json",
-    "chapters": 220,
-    "updatedAt": "2026-12-31T17:43:10.252Z"
-  },
-  "285": {
-    "file": "novels/285.json",
-    "chapters": 178,
-    "updatedAt": "2026-12-27T09:35:27.633Z"
-  },
-  "286": {
-    "file": "novels/286.json",
-    "chapters": 911,
-    "updatedAt": "2026-12-31T18:02:21.361Z"
-  },
-  "287": {
-    "file": "novels/287.json",
-    "chapters": 976,
-    "updatedAt": "2026-12-31T18:04:05.690Z"
-  },
-  "288": {
-    "file": "novels/288.json",
-    "chapters": 138,
-    "updatedAt": "2026-12-31T18:05:07.938Z"
-  },
-  "289": {
-    "file": "novels/289.json",
-    "chapters": 133,
-    "updatedAt": "2026-12-27T09:56:52.526Z"
-  },
-  "290": {
-    "file": "novels/290.json",
-    "chapters": 16,
-    "updatedAt": "2026-12-31T18:05:11.573Z"
-  },
-  "291": {
-    "file": "novels/291.json",
-    "chapters": 809,
-    "updatedAt": "2026-12-31T18:19:17.382Z"
-  },
-  "292": {
-    "file": "novels/292.json",
-    "chapters": 909,
-    "updatedAt": "2026-12-31T18:20:54.875Z"
-  },
-  "293": {
-    "file": "novels/293.json",
-    "chapters": 242,
-    "updatedAt": "2026-12-31T18:23:11.845Z"
-  },
-  "294": {
-    "file": "novels/294.json",
-    "chapters": 471,
-    "updatedAt": "2026-12-31T18:28:37.380Z"
-  },
-  "295": {
-    "file": "novels/295.json",
-    "chapters": 330,
-    "updatedAt": "2026-12-27T10:46:23.610Z"
-  },
-  "296": {
-    "file": "novels/296.json",
-    "chapters": 130,
-    "updatedAt": "2026-12-31T18:30:05.768Z"
-  },
-  "297": {
-    "file": "novels/297.json",
-    "chapters": 105,
-    "updatedAt": "2026-12-31T18:30:19.291Z"
-  },
-  "298": {
-    "file": "novels/298.json",
-    "chapters": 875,
-    "updatedAt": "2026-12-31T18:44:26.789Z"
-  },
-  "299": {
-    "file": "novels/299.json",
-    "chapters": 958,
-    "updatedAt": "2026-12-31T18:45:55.301Z"
-  },
-  "300": {
-    "file": "novels/300.json",
-    "chapters": 93,
-    "updatedAt": "2026-12-31T18:46:03.841Z"
-  },
-  "301": {
-    "file": "novels/301.json",
-    "chapters": 62,
-    "updatedAt": "2026-12-31T18:46:54.556Z"
-  },
-  "302": {
-    "file": "novels/302.json",
-    "chapters": 62,
-    "updatedAt": "2026-12-27T11:09:24.275Z"
-  },
-  "303": {
-    "file": "novels/303.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-31T18:46:58.116Z"
-  },
-  "304": {
-    "file": "novels/304.json",
-    "chapters": 55,
-    "updatedAt": "2026-12-31T18:47:37.846Z"
-  },
-  "305": {
-    "file": "novels/305.json",
-    "chapters": 95,
-    "updatedAt": "2026-12-31T18:48:19.270Z"
-  },
-  "306": {
-    "file": "novels/306.json",
-    "chapters": 102,
-    "updatedAt": "2026-12-31T18:49:22.093Z"
-  },
-  "307": {
-    "file": "novels/307.json",
-    "chapters": 160,
-    "updatedAt": "2026-12-31T18:50:58.789Z"
-  },
-  "308": {
-    "file": "novels/308.json",
-    "chapters": 159,
-    "updatedAt": "2026-12-27T11:15:51.419Z"
-  },
-  "309": {
-    "file": "novels/309.json",
-    "chapters": 280,
-    "updatedAt": "2026-12-31T18:55:07.771Z"
-  },
-  "310": {
-    "file": "novels/310.json",
-    "chapters": 279,
-    "updatedAt": "2026-12-27T11:21:13.501Z"
-  },
-  "311": {
-    "file": "novels/311.json",
-    "chapters": 90,
-    "updatedAt": "2026-12-31T18:56:33.267Z"
-  },
-  "312": {
-    "file": "novels/312.json",
-    "chapters": 182,
-    "updatedAt": "2026-12-31T18:58:11.543Z"
-  },
-  "313": {
-    "file": "novels/313.json",
-    "chapters": 99,
-    "updatedAt": "2026-12-27T11:24:53.652Z"
-  },
-  "314": {
-    "file": "novels/314.json",
-    "chapters": 424,
-    "updatedAt": "2026-12-31T19:04:37.214Z"
-  },
-  "315": {
-    "file": "novels/315.json",
-    "chapters": 537,
-    "updatedAt": "2026-12-31T19:07:49.734Z"
-  },
-  "316": {
-    "file": "novels/316.json",
-    "chapters": 180,
-    "updatedAt": "2026-12-27T11:36:34.881Z"
-  },
-  "317": {
-    "file": "novels/317.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-27T11:36:43.891Z"
-  },
-  "318": {
-    "file": "novels/318.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-31T19:07:54.381Z"
-  },
-  "319": {
-    "file": "novels/319.json",
-    "chapters": 106,
-    "updatedAt": "2026-12-31T19:09:27.779Z"
-  },
-  "320": {
-    "file": "novels/320.json",
-    "chapters": 197,
-    "updatedAt": "2026-12-31T19:10:59.132Z"
-  },
-  "321": {
-    "file": "novels/321.json",
-    "chapters": 146,
-    "updatedAt": "2026-12-31T19:11:49.323Z"
-  },
-  "322": {
-    "file": "novels/322.json",
-    "chapters": 298,
-    "updatedAt": "2026-12-31T19:15:54.190Z"
-  },
-  "323": {
-    "file": "novels/323.json",
-    "chapters": 324,
-    "updatedAt": "2026-12-31T19:17:00.618Z"
-  },
-  "324": {
-    "file": "novels/324.json",
-    "chapters": 90,
-    "updatedAt": "2026-12-31T19:17:10.561Z"
-  },
-  "325": {
-    "file": "novels/325.json",
-    "chapters": 171,
-    "updatedAt": "2026-12-31T19:20:02.363Z"
-  },
-  "326": {
-    "file": "novels/326.json",
-    "chapters": 236,
-    "updatedAt": "2026-12-31T19:21:20.457Z"
-  },
-  "327": {
-    "file": "novels/327.json",
-    "chapters": 76,
-    "updatedAt": "2026-12-27T11:52:34.702Z"
-  },
-  "328": {
-    "file": "novels/328.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-31T19:21:21.781Z"
-  },
-  "329": {
-    "file": "novels/329.json",
-    "chapters": 16,
-    "updatedAt": "2026-12-31T19:21:30.579Z"
-  },
-  "330": {
-    "file": "novels/330.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-31T19:21:53.833Z"
-  },
-  "331": {
-    "file": "novels/331.json",
-    "chapters": 40,
-    "updatedAt": "2026-12-27T11:54:02.125Z"
-  },
-  "332": {
-    "file": "novels/332.json",
-    "chapters": 48,
-    "updatedAt": "2026-12-31T19:22:03.140Z"
-  },
-  "333": {
-    "file": "novels/333.json",
-    "chapters": 64,
-    "updatedAt": "2026-12-31T19:22:55.300Z"
-  },
-  "334": {
-    "file": "novels/334.json",
-    "chapters": 55,
-    "updatedAt": "2026-12-27T11:56:01.599Z"
-  },
-  "335": {
-    "file": "novels/335.json",
-    "chapters": 16,
-    "updatedAt": "2026-12-31T19:23:01.460Z"
-  },
-  "336": {
-    "file": "novels/336.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T11:56:27.238Z"
-  },
-  "337": {
-    "file": "novels/337.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-27T11:56:45.310Z"
-  },
-  "338": {
-    "file": "novels/338.json",
-    "chapters": 81,
-    "updatedAt": "2026-12-31T19:24:08.749Z"
-  },
-  "339": {
-    "file": "novels/339.json",
-    "chapters": 112,
-    "updatedAt": "2026-12-31T19:24:36.476Z"
-  },
-  "340": {
-    "file": "novels/340.json",
-    "chapters": 42,
-    "updatedAt": "2026-12-31T19:24:44.932Z"
-  },
-  "341": {
-    "file": "novels/341.json",
-    "chapters": 14,
-    "updatedAt": "2026-12-31T19:24:48.714Z"
-  },
-  "342": {
-    "file": "novels/342.json",
-    "chapters": 130,
-    "updatedAt": "2026-12-31T19:26:40.614Z"
-  },
-  "343": {
-    "file": "novels/343.json",
-    "chapters": 130,
-    "updatedAt": "2026-12-31T19:26:52.884Z"
-  },
-  "344": {
-    "file": "novels/344.json",
-    "chapters": 77,
-    "updatedAt": "2026-12-31T19:27:54.347Z"
-  },
-  "345": {
-    "file": "novels/345.json",
-    "chapters": 76,
-    "updatedAt": "2026-12-27T12:03:44.216Z"
-  },
-  "346": {
-    "file": "novels/346.json",
-    "chapters": 258,
-    "updatedAt": "2026-12-31T19:32:15.500Z"
-  },
-  "347": {
-    "file": "novels/347.json",
-    "chapters": 332,
-    "updatedAt": "2026-12-31T19:33:45.247Z"
-  },
-  "348": {
-    "file": "novels/348.json",
-    "chapters": 84,
-    "updatedAt": "2026-12-31T19:33:46.373Z"
-  },
-  "349": {
-    "file": "novels/349.json",
-    "chapters": 24,
-    "updatedAt": "2026-12-31T19:33:55.690Z"
-  },
-  "350": {
-    "file": "novels/350.json",
-    "chapters": 35,
-    "updatedAt": "2026-12-31T19:34:22.159Z"
-  },
-  "351": {
-    "file": "novels/351.json",
-    "chapters": 27,
-    "updatedAt": "2026-12-31T19:34:23.281Z"
-  },
-  "352": {
-    "file": "novels/352.json",
-    "chapters": 84,
-    "updatedAt": "2026-12-31T19:35:37.674Z"
-  },
-  "353": {
-    "file": "novels/353.json",
-    "chapters": 187,
-    "updatedAt": "2026-12-31T19:37:33.578Z"
-  },
-  "354": {
-    "file": "novels/354.json",
-    "chapters": 174,
-    "updatedAt": "2026-12-31T19:38:33.441Z"
-  },
-  "355": {
-    "file": "novels/355.json",
-    "chapters": 179,
-    "updatedAt": "2026-12-31T19:38:41.117Z"
-  },
-  "356": {
-    "file": "novels/356.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-31T19:38:49.575Z"
-  },
-  "357": {
-    "file": "novels/357.json",
-    "chapters": 208,
-    "updatedAt": "2026-12-31T19:41:00.321Z"
-  },
-  "358": {
-    "file": "novels/358.json",
-    "chapters": 270,
-    "updatedAt": "2026-12-31T19:43:08.415Z"
-  },
-  "359": {
-    "file": "novels/359.json",
-    "chapters": 140,
-    "updatedAt": "2026-12-31T19:43:09.550Z"
-  },
-  "360": {
-    "file": "novels/360.json",
-    "chapters": 68,
-    "updatedAt": "2026-12-31T19:44:02.202Z"
-  },
-  "361": {
-    "file": "novels/361.json",
-    "chapters": 67,
-    "updatedAt": "2026-12-31T19:44:12.484Z"
-  },
-  "362": {
-    "file": "novels/362.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-31T19:44:13.607Z"
-  },
-  "363": {
-    "file": "novels/363.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-31T19:44:54.809Z"
-  },
-  "364": {
-    "file": "novels/364.json",
-    "chapters": 329,
-    "updatedAt": "2026-12-31T19:49:22.091Z"
-  },
-  "365": {
-    "file": "novels/365.json",
-    "chapters": 343,
-    "updatedAt": "2026-12-31T19:50:18.790Z"
-  },
-  "366": {
-    "file": "novels/366.json",
-    "chapters": 183,
-    "updatedAt": "2026-12-31T19:52:16.734Z"
-  },
-  "367": {
-    "file": "novels/367.json",
-    "chapters": 146,
-    "updatedAt": "2026-12-31T19:52:38.345Z"
-  },
-  "368": {
-    "file": "novels/368.json",
-    "chapters": 210,
-    "updatedAt": "2026-12-31T19:53:45.502Z"
-  },
-  "369": {
-    "file": "novels/369.json",
-    "chapters": 154,
-    "updatedAt": "2026-12-31T19:55:06.505Z"
-  },
-  "370": {
-    "file": "novels/370.json",
-    "chapters": 92,
-    "updatedAt": "2026-12-31T19:55:13.347Z"
-  },
-  "371": {
-    "file": "novels/371.json",
-    "chapters": 34,
-    "updatedAt": "2026-12-31T19:55:38.773Z"
-  },
-  "372": {
-    "file": "novels/372.json",
-    "chapters": 90,
-    "updatedAt": "2026-12-31T19:56:32.911Z"
-  },
-  "373": {
-    "file": "novels/373.json",
-    "chapters": 72,
-    "updatedAt": "2026-12-31T19:56:46.654Z"
-  },
-  "374": {
-    "file": "novels/374.json",
-    "chapters": 132,
-    "updatedAt": "2026-12-31T19:58:37.249Z"
-  },
-  "375": {
-    "file": "novels/375.json",
-    "chapters": 184,
-    "updatedAt": "2026-12-31T19:59:42.037Z"
-  },
-  "376": {
-    "file": "novels/376.json",
-    "chapters": 68,
-    "updatedAt": "2026-12-31T19:59:43.458Z"
-  },
-  "377": {
-    "file": "novels/377.json",
-    "chapters": 65,
-    "updatedAt": "2026-12-31T19:59:44.493Z"
-  },
-  "378": {
-    "file": "novels/378.json",
-    "chapters": 87,
-    "updatedAt": "2026-12-31T20:00:57.609Z"
-  },
-  "379": {
-    "file": "novels/379.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-27T12:55:48.485Z"
-  },
-  "380": {
-    "file": "novels/380.json",
-    "chapters": 303,
-    "updatedAt": "2026-12-31T20:04:54.510Z"
-  },
-  "381": {
-    "file": "novels/381.json",
-    "chapters": 298,
-    "updatedAt": "2026-12-31T20:05:45.117Z"
-  },
-  "382": {
-    "file": "novels/382.json",
-    "chapters": 53,
-    "updatedAt": "2026-12-31T20:05:46.181Z"
-  },
-  "383": {
-    "file": "novels/383.json",
-    "chapters": 15,
-    "updatedAt": "2026-12-31T20:05:54.686Z"
-  },
-  "384": {
-    "file": "novels/384.json",
-    "chapters": 139,
-    "updatedAt": "2026-12-31T20:07:52.726Z"
-  },
-  "385": {
-    "file": "novels/385.json",
-    "chapters": 205,
-    "updatedAt": "2026-12-31T20:09:09.737Z"
-  },
-  "386": {
-    "file": "novels/386.json",
-    "chapters": 175,
-    "updatedAt": "2026-12-31T20:10:42.011Z"
-  },
-  "387": {
-    "file": "novels/387.json",
-    "chapters": 157,
-    "updatedAt": "2026-12-31T20:11:39.924Z"
-  },
-  "388": {
-    "file": "novels/388.json",
-    "chapters": 140,
-    "updatedAt": "2026-12-31T20:12:51.027Z"
-  },
-  "389": {
-    "file": "novels/389.json",
-    "chapters": 196,
-    "updatedAt": "2026-12-31T20:14:42.898Z"
-  },
-  "390": {
-    "file": "novels/390.json",
-    "chapters": 126,
-    "updatedAt": "2026-12-31T20:14:51.604Z"
-  },
-  "391": {
-    "file": "novels/391.json",
-    "chapters": 201,
-    "updatedAt": "2026-12-31T20:16:11.404Z"
-  },
-  "392": {
-    "file": "novels/392.json",
-    "chapters": 148,
-    "updatedAt": "2026-12-31T20:17:09.665Z"
-  },
-  "393": {
-    "file": "novels/393.json",
-    "chapters": 48,
-    "updatedAt": "2026-12-31T20:17:53.199Z"
-  },
-  "394": {
-    "file": "novels/394.json",
-    "chapters": 74,
-    "updatedAt": "2026-12-31T20:19:01.450Z"
-  },
-  "395": {
-    "file": "novels/395.json",
-    "chapters": 192,
-    "updatedAt": "2026-12-31T20:22:16.131Z"
-  },
-  "396": {
-    "file": "novels/396.json",
-    "chapters": 114,
-    "updatedAt": "2026-12-31T20:24:12.019Z"
-  },
-  "397": {
-    "file": "novels/397.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-31T20:24:19.974Z"
-  },
-  "398": {
-    "file": "novels/398.json",
-    "chapters": 81,
-    "updatedAt": "2026-12-31T20:25:40.098Z"
-  },
-  "399": {
-    "file": "novels/399.json",
-    "chapters": 93,
-    "updatedAt": "2026-12-31T20:27:08.251Z"
-  },
-  "400": {
-    "file": "novels/400.json",
-    "chapters": 37,
-    "updatedAt": "2026-12-31T20:27:39.288Z"
-  },
-  "401": {
-    "file": "novels/401.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-31T20:27:47.190Z"
-  },
-  "402": {
-    "file": "novels/402.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T20:28:19.650Z"
-  },
-  "403": {
-    "file": "novels/403.json",
-    "chapters": 125,
-    "updatedAt": "2026-12-31T20:30:16.209Z"
-  },
-  "404": {
-    "file": "novels/404.json",
-    "chapters": 42,
-    "updatedAt": "2026-12-31T20:30:55.135Z"
-  },
-  "405": {
-    "file": "novels/405.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-31T20:31:01.652Z"
-  },
-  "406": {
-    "file": "novels/406.json",
-    "chapters": 85,
-    "updatedAt": "2026-12-31T20:32:22.093Z"
-  },
-  "407": {
-    "file": "novels/407.json",
-    "chapters": 121,
-    "updatedAt": "2026-12-31T20:34:14.307Z"
-  },
-  "408": {
-    "file": "novels/408.json",
-    "chapters": 6,
-    "updatedAt": "2026-12-31T20:34:19.864Z"
-  },
-  "409": {
-    "file": "novels/409.json",
-    "chapters": 89,
-    "updatedAt": "2026-12-31T20:35:44.508Z"
-  },
-  "410": {
-    "file": "novels/410.json",
-    "chapters": 38,
-    "updatedAt": "2026-12-31T20:36:21.087Z"
-  },
-  "411": {
-    "file": "novels/411.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-31T20:36:44.533Z"
-  },
-  "412": {
-    "file": "novels/412.json",
-    "chapters": 73,
-    "updatedAt": "2026-12-31T20:37:56.215Z"
-  },
-  "413": {
-    "file": "novels/413.json",
-    "chapters": 46,
-    "updatedAt": "2026-12-31T20:38:37.380Z"
-  },
-  "414": {
-    "file": "novels/414.json",
-    "chapters": 36,
-    "updatedAt": "2026-12-31T20:39:10.528Z"
-  },
-  "415": {
-    "file": "novels/415.json",
-    "chapters": 6,
-    "updatedAt": "2026-12-31T20:39:14.611Z"
-  },
-  "416": {
-    "file": "novels/416.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-31T20:39:21.900Z"
-  },
-  "417": {
-    "file": "novels/417.json",
-    "chapters": 4,
-    "updatedAt": "2026-12-31T20:39:25.215Z"
-  },
-  "418": {
-    "file": "novels/418.json",
-    "chapters": 87,
-    "updatedAt": "2026-12-31T20:40:50.971Z"
-  },
-  "419": {
-    "file": "novels/419.json",
-    "chapters": 47,
-    "updatedAt": "2026-12-31T20:41:34.632Z"
-  },
-  "420": {
-    "file": "novels/420.json",
-    "chapters": 64,
-    "updatedAt": "2026-12-31T20:42:34.853Z"
-  },
-  "421": {
-    "file": "novels/421.json",
-    "chapters": 67,
-    "updatedAt": "2026-12-31T20:43:38.215Z"
-  },
-  "422": {
-    "file": "novels/422.json",
-    "chapters": 8,
-    "updatedAt": "2026-12-31T20:43:43.966Z"
-  },
-  "423": {
-    "file": "novels/423.json",
-    "chapters": 24,
-    "updatedAt": "2026-12-31T20:44:05.579Z"
-  },
-  "424": {
-    "file": "novels/424.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-31T20:44:13.312Z"
-  },
-  "425": {
-    "file": "novels/425.json",
-    "chapters": 118,
-    "updatedAt": "2026-12-31T20:46:04.714Z"
-  },
-  "426": {
-    "file": "novels/426.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-31T20:46:14.846Z"
-  },
-  "427": {
-    "file": "novels/427.json",
-    "chapters": 25,
-    "updatedAt": "2026-12-31T20:46:38.200Z"
-  },
-  "428": {
-    "file": "novels/428.json",
-    "chapters": 85,
-    "updatedAt": "2026-12-31T20:47:59.521Z"
-  },
-  "429": {
-    "file": "novels/429.json",
-    "chapters": 62,
-    "updatedAt": "2026-12-31T20:48:58.241Z"
-  },
-  "430": {
-    "file": "novels/430.json",
-    "chapters": 7,
-    "updatedAt": "2026-12-31T20:49:04.786Z"
-  },
-  "431": {
-    "file": "novels/431.json",
-    "chapters": 81,
-    "updatedAt": "2026-12-31T20:50:22.148Z"
-  },
-  "432": {
-    "file": "novels/432.json",
-    "chapters": 87,
-    "updatedAt": "2026-12-31T20:51:44.309Z"
-  },
-  "433": {
-    "file": "novels/433.json",
-    "chapters": 671,
-    "updatedAt": "2026-12-31T21:02:36.115Z"
-  },
-  "434": {
-    "file": "novels/434.json",
-    "chapters": 37,
-    "updatedAt": "2026-12-31T21:03:10.687Z"
-  },
-  "435": {
-    "file": "novels/435.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-31T21:04:36.882Z"
-  },
-  "436": {
-    "file": "novels/436.json",
-    "chapters": 28,
-    "updatedAt": "2026-12-31T21:05:03.620Z"
-  },
-  "437": {
-    "file": "novels/437.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-31T21:06:12.591Z"
-  },
-  "438": {
-    "file": "novels/438.json",
-    "chapters": 71,
-    "updatedAt": "2026-12-31T21:07:24.672Z"
-  },
-  "439": {
-    "file": "novels/439.json",
-    "chapters": 99,
-    "updatedAt": "2026-12-31T21:09:04.451Z"
-  },
-  "440": {
-    "file": "novels/440.json",
-    "chapters": 84,
-    "updatedAt": "2026-12-31T21:10:30.006Z"
-  },
-  "441": {
-    "file": "novels/441.json",
-    "chapters": 172,
-    "updatedAt": "2026-12-31T21:13:23.422Z"
-  },
-  "442": {
-    "file": "novels/442.json",
-    "chapters": 200,
-    "updatedAt": "2026-12-31T21:16:26.414Z"
-  },
-  "443": {
-    "file": "novels/443.json",
-    "chapters": 10,
-    "updatedAt": "2026-12-31T21:16:33.733Z"
-  },
-  "444": {
-    "file": "novels/444.json",
-    "chapters": 9,
-    "updatedAt": "2026-12-31T21:16:41.843Z"
-  },
-  "445": {
-    "file": "novels/445.json",
-    "chapters": 11,
-    "updatedAt": "2026-12-31T21:16:50.894Z"
-  },
-  "446": {
-    "file": "novels/446.json",
-    "chapters": 56,
-    "updatedAt": "2026-12-31T21:17:43.271Z"
-  },
-  "447": {
-    "file": "novels/447.json",
-    "chapters": 87,
-    "updatedAt": "2026-12-31T21:19:04.212Z"
-  },
-  "448": {
-    "file": "novels/448.json",
-    "chapters": 89,
-    "updatedAt": "2026-12-31T21:20:27.020Z"
-  },
-  "449": {
-    "file": "novels/449.json",
-    "chapters": 93,
-    "updatedAt": "2026-12-31T21:21:59.152Z"
-  },
-  "450": {
-    "file": "novels/450.json",
-    "chapters": 69,
-    "updatedAt": "2026-12-31T21:23:08.012Z"
-  },
-  "451": {
-    "file": "novels/451.json",
-    "chapters": 199,
-    "updatedAt": "2026-12-31T21:26:28.864Z"
-  },
-  "452": {
-    "file": "novels/452.json",
-    "chapters": 93,
-    "updatedAt": "2026-12-31T21:27:57.179Z"
-  },
-  "453": {
-    "file": "novels/453.json",
-    "chapters": 49,
-    "updatedAt": "2026-12-31T21:28:41.174Z"
-  },
-  "454": {
-    "file": "novels/454.json",
-    "chapters": 12,
-    "updatedAt": "2026-12-31T21:28:49.940Z"
-  },
-  "455": {
-    "file": "novels/455.json",
-    "chapters": 89,
-    "updatedAt": "2026-12-31T21:30:16.916Z"
-  },
-  "456": {
-    "file": "novels/456.json",
-    "chapters": 199,
-    "updatedAt": "2026-12-31T21:33:21.281Z"
-  },
-  "457": {
-    "file": "novels/457.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-31T21:34:42.851Z"
-  },
-  "458": {
-    "file": "novels/458.json",
-    "chapters": 86,
-    "updatedAt": "2026-12-31T21:36:06.540Z"
-  },
-  "459": {
-    "file": "novels/459.json",
+    "updatedAt": "2027-01-01T02:43:48.608Z"
+  },
+  "nam-vung": {
+    "slug": "nam-vung",
+    "stt": "6",
+    "ten_truyen": "Nằm Vùng",
+    "file": "novels/nam-vung.json",
     "chapters": 80,
-    "updatedAt": "2026-12-31T21:37:21.443Z"
+    "updatedAt": "2027-01-01T02:45:16.747Z"
   },
-  "460": {
-    "file": "novels/460.json",
+  "den-ngu": {
+    "slug": "den-ngu",
+    "stt": "7",
+    "ten_truyen": "Đèn Ngủ",
+    "file": "novels/den-ngu.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T02:46:16.366Z"
+  },
+  "dai-tieu-thu": {
+    "slug": "dai-tieu-thu",
+    "stt": "8",
+    "ten_truyen": "Đại Tiểu Thư",
+    "file": "novels/dai-tieu-thu.json",
+    "chapters": 34,
+    "updatedAt": "2027-01-01T02:46:54.629Z"
+  },
+  "chu-oi": {
+    "slug": "chu-oi",
+    "stt": "9",
+    "ten_truyen": "Chú Ơi",
+    "file": "novels/chu-oi.json",
+    "chapters": 56,
+    "updatedAt": "2027-01-01T02:47:52.255Z"
+  },
+  "giao-su-tri-theo-duoi-anh-kho-qua": {
+    "slug": "giao-su-tri-theo-duoi-anh-kho-qua",
+    "stt": "10",
+    "ten_truyen": "Giáo Sư Trì, Theo Đuổi Anh Khó Quá",
+    "file": "novels/giao-su-tri-theo-duoi-anh-kho-qua.json",
+    "chapters": 39,
+    "updatedAt": "2027-01-01T02:48:32.583Z"
+  },
+  "thien-tai-tich-tru-be-con-chi-cau-song-sot": {
+    "slug": "thien-tai-tich-tru-be-con-chi-cau-song-sot",
+    "stt": "11",
+    "ten_truyen": "Thiên Tai Tích Trữ, Bé Con Chỉ Cầu Sống Sót",
+    "file": "novels/thien-tai-tich-tru-be-con-chi-cau-song-sot.json",
+    "chapters": 178,
+    "updatedAt": "2027-01-01T02:51:45.839Z"
+  },
+  "lang-gieng-ma-cu": {
+    "slug": "lang-gieng-ma-cu",
+    "stt": "12",
+    "ten_truyen": "Láng Giềng Mà Cư",
+    "file": "novels/lang-gieng-ma-cu.json",
+    "chapters": 2,
+    "updatedAt": "2027-01-01T02:51:47.971Z"
+  },
+  "co-y-du-do": {
+    "slug": "co-y-du-do",
+    "stt": "13",
+    "ten_truyen": "Cố Ý Dụ Dỗ",
+    "file": "novels/co-y-du-do.json",
+    "chapters": 2,
+    "updatedAt": "2027-01-01T02:51:50.049Z"
+  },
+  "trang-sang-ben-song": {
+    "slug": "trang-sang-ben-song",
+    "stt": "14",
+    "ten_truyen": "Trăng Sáng Bên Song",
+    "file": "novels/trang-sang-ben-song.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T02:52:04.325Z"
+  },
+  "mat-ho-khi-chieu-buong": {
+    "slug": "mat-ho-khi-chieu-buong",
+    "stt": "15",
+    "ten_truyen": "Mặt Hồ Khi Chiều Buông",
+    "file": "novels/mat-ho-khi-chieu-buong.json",
+    "chapters": 6,
+    "updatedAt": "2027-01-01T02:52:10.776Z"
+  },
+  "than-tuong-quoc-dan": {
+    "slug": "than-tuong-quoc-dan",
+    "stt": "16",
+    "ten_truyen": "Thần Tượng Quốc Dân",
+    "file": "novels/than-tuong-quoc-dan.json",
+    "chapters": 4,
+    "updatedAt": "2027-01-01T02:52:15.037Z"
+  },
+  "sau-khi-song-nho-nha-hao-mon-toi-duoc-anh-trai-cung-nhu-bao-boi": {
+    "slug": "sau-khi-song-nho-nha-hao-mon-toi-duoc-anh-trai-cung-nhu-bao-boi",
+    "stt": "17",
+    "ten_truyen": "Sau Khi Sống Nhờ Nhà Hào Môn, Tôi Được Anh Trai Cưng Như Bảo Bối",
+    "file": "novels/sau-khi-song-nho-nha-hao-mon-toi-duoc-anh-trai-cung-nhu-bao-boi.json",
+    "chapters": 82,
+    "updatedAt": "2027-01-01T02:53:38.503Z"
+  },
+  "be-chip-duoc-dat-o-dau-qua-tim-quyen-than": {
+    "slug": "be-chip-duoc-dat-o-dau-qua-tim-quyen-than",
+    "stt": "18",
+    "ten_truyen": "Bé Chíp Được Đặt Ở Đầu Quả Tim Quyền Thần",
+    "file": "novels/be-chip-duoc-dat-o-dau-qua-tim-quyen-than.json",
+    "chapters": 117,
+    "updatedAt": "2027-01-01T02:55:59.776Z"
+  },
+  "diem-linh-chua-to": {
+    "slug": "diem-linh-chua-to",
+    "stt": "19",
+    "ten_truyen": "Điềm Linh Chưa Tỏ",
+    "file": "novels/diem-linh-chua-to.json",
+    "chapters": 29,
+    "updatedAt": "2027-01-01T02:56:30.777Z"
+  },
+  "anh-de-the-than-sau-khi-trong-sinh-tu-tay-xe-nat-kich-ban-nguoc-van": {
+    "slug": "anh-de-the-than-sau-khi-trong-sinh-tu-tay-xe-nat-kich-ban-nguoc-van",
+    "stt": "20",
+    "ten_truyen": "Ảnh Đế Thế Thân Sau Khi Trọng Sinh, Tự Tay Xé Nát Kịch Bản Ngược Văn",
+    "file": "novels/anh-de-the-than-sau-khi-trong-sinh-tu-tay-xe-nat-kich-ban-nguoc-van.json",
+    "chapters": 87,
+    "updatedAt": "2027-01-01T02:58:06.267Z"
+  },
+  "bat-ten-tho-phi-ve-lam-vuong-phi": {
+    "slug": "bat-ten-tho-phi-ve-lam-vuong-phi",
+    "stt": "21",
+    "ten_truyen": "Bắt Tên Thổ Phỉ Về Làm Vương Phi",
+    "file": "novels/bat-ten-tho-phi-ve-lam-vuong-phi.json",
+    "chapters": 25,
+    "updatedAt": "2027-01-01T02:58:32.330Z"
+  },
+  "me-cung-vo-han": {
+    "slug": "me-cung-vo-han",
+    "stt": "22",
+    "ten_truyen": "Mê Cung Vô Hạn",
+    "file": "novels/me-cung-vo-han.json",
+    "chapters": 108,
+    "updatedAt": "2027-01-01T03:00:30.459Z"
+  },
+  "loi-nguoc-dong-song-tim-nguoi-trong-mong": {
+    "slug": "loi-nguoc-dong-song-tim-nguoi-trong-mong",
+    "stt": "23",
+    "ten_truyen": "Lội Ngược Dòng Sóng, Tìm Người Trong Mộng",
+    "file": "novels/loi-nguoc-dong-song-tim-nguoi-trong-mong.json",
+    "chapters": 8,
+    "updatedAt": "2027-01-01T03:00:39.711Z"
+  },
+  "nguoi-ca-chuyen-lam-bao-cat-xa-gian-la-mot-ke-luy-tinh": {
+    "slug": "nguoi-ca-chuyen-lam-bao-cat-xa-gian-la-mot-ke-luy-tinh",
+    "stt": "24",
+    "ten_truyen": "Người Cá Chuyên Làm Bao Cát Xả Giận Là Một Kẻ Lụy Tình",
+    "file": "novels/nguoi-ca-chuyen-lam-bao-cat-xa-gian-la-mot-ke-luy-tinh.json",
+    "chapters": 14,
+    "updatedAt": "2027-01-01T03:00:54.510Z"
+  },
+  "nguoi-con-trai-trong-mo": {
+    "slug": "nguoi-con-trai-trong-mo",
+    "stt": "25",
+    "ten_truyen": "Người Con Trai Trong Mơ",
+    "file": "novels/nguoi-con-trai-trong-mo.json",
     "chapters": 9,
-    "updatedAt": "2026-12-31T21:37:29.727Z"
+    "updatedAt": "2027-01-01T03:01:04.032Z"
   },
-  "461": {
-    "file": "novels/461.json",
+  "ban-cung-khoa": {
+    "slug": "ban-cung-khoa",
+    "stt": "26",
+    "ten_truyen": "Bạn Cùng Khóa",
+    "file": "novels/ban-cung-khoa.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T03:01:18.676Z"
+  },
+  "phu-thuy-thu-13-nhan-hoa-lac-tan": {
+    "slug": "phu-thuy-thu-13-nhan-hoa-lac-tan",
+    "stt": "27",
+    "ten_truyen": "Phù Thủy Thứ 13 - Nhàn Hoa Lạc Tận",
+    "file": "novels/phu-thuy-thu-13-nhan-hoa-lac-tan.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T03:01:30.759Z"
+  },
+  "email-mat-hieu-luc": {
+    "slug": "email-mat-hieu-luc",
+    "stt": "29",
+    "ten_truyen": "Email Mất Hiệu Lực",
+    "file": "novels/email-mat-hieu-luc.json",
+    "chapters": 25,
+    "updatedAt": "2027-01-01T03:01:56.618Z"
+  },
+  "sau-khi-bi-dang-len-lam-lo-dinh-cho-tien-ton": {
+    "slug": "sau-khi-bi-dang-len-lam-lo-dinh-cho-tien-ton",
+    "stt": "30",
+    "ten_truyen": "Sau Khi Bị Dâng Lên Làm Lô Đỉnh Cho Tiên Tôn",
+    "file": "novels/sau-khi-bi-dang-len-lam-lo-dinh-cho-tien-ton.json",
+    "chapters": 65,
+    "updatedAt": "2027-01-01T03:03:07.585Z"
+  },
+  "phu-lang-dem-nao-cung-bi-quan-lay": {
+    "slug": "phu-lang-dem-nao-cung-bi-quan-lay",
+    "stt": "31",
+    "ten_truyen": "Phu Lang Đêm Nào Cũng Bị Quấn Lấy",
+    "file": "novels/phu-lang-dem-nao-cung-bi-quan-lay.json",
+    "chapters": 5,
+    "updatedAt": "2027-01-01T03:03:14.231Z"
+  },
+  "sau-khi-thu-phao-hoi-nhin-thay-dong-binh-luan": {
+    "slug": "sau-khi-thu-phao-hoi-nhin-thay-dong-binh-luan",
+    "stt": "32",
+    "ten_truyen": "Sau Khi Thụ Pháo Hôi Nhìn Thấy Dòng Bình Luận",
+    "file": "novels/sau-khi-thu-phao-hoi-nhin-thay-dong-binh-luan.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T03:03:29.120Z"
+  },
+  "nam-chat-lay-em": {
+    "slug": "nam-chat-lay-em",
+    "stt": "33",
+    "ten_truyen": "Nắm Chặt Lấy Em",
+    "file": "novels/nam-chat-lay-em.json",
+    "chapters": 44,
+    "updatedAt": "2027-01-01T03:04:18.323Z"
+  },
+  "an-cam-sau-khi-te-chong-chung-dao": {
+    "slug": "an-cam-sau-khi-te-chong-chung-dao",
+    "stt": "34",
+    "ten_truyen": "Ăn Cám Sau Khi Tế Chồng Chứng Đạo",
+    "file": "novels/an-cam-sau-khi-te-chong-chung-dao.json",
+    "chapters": 92,
+    "updatedAt": "2027-01-01T03:06:02.697Z"
+  },
+  "mo-xuan-tuc-su": {
+    "slug": "mo-xuan-tuc-su",
+    "stt": "35",
+    "ten_truyen": "Mộ Xuân Tức Sự",
+    "file": "novels/mo-xuan-tuc-su.json",
+    "chapters": 32,
+    "updatedAt": "2027-01-01T03:06:37.866Z"
+  },
+  "thue-ban-trai-axb": {
+    "slug": "thue-ban-trai-axb",
+    "stt": "36",
+    "ten_truyen": "Thuê Bạn Trai (AxB)",
+    "file": "novels/thue-ban-trai-axb.json",
+    "chapters": 4,
+    "updatedAt": "2027-01-01T03:06:42.668Z"
+  },
+  "la-beta-dung-can": {
+    "slug": "la-beta-dung-can",
+    "stt": "37",
+    "ten_truyen": "Là Beta, Đừng Cắn",
+    "file": "novels/la-beta-dung-can.json",
+    "chapters": 45,
+    "updatedAt": "2027-01-01T03:07:31.442Z"
+  },
+  "xuyen-khong-xong-tui-lam-nguoi-ban-bac-si-cua-tong-tai-ba-dao-trong-tieu-thuyet-mary-sue": {
+    "slug": "xuyen-khong-xong-tui-lam-nguoi-ban-bac-si-cua-tong-tai-ba-dao-trong-tieu-thuyet-mary-sue",
+    "stt": "38",
+    "ten_truyen": "Xuyên Không Xong Tui Làm Người Bạn Bác Sĩ Của Tổng Tài Bá Đạo Trong Tiểu Thuyết Mary Sue",
+    "file": "novels/xuyen-khong-xong-tui-lam-nguoi-ban-bac-si-cua-tong-tai-ba-dao-trong-tieu-thuyet-mary-sue.json",
+    "chapters": 4,
+    "updatedAt": "2027-01-01T03:07:35.897Z"
+  },
+  "doi-tuong-lien-hon-nay-khong-on-lam": {
+    "slug": "doi-tuong-lien-hon-nay-khong-on-lam",
+    "stt": "39",
+    "ten_truyen": "Đối Tượng Liên Hôn Này Không Ổn Lắm!",
+    "file": "novels/doi-tuong-lien-hon-nay-khong-on-lam.json",
+    "chapters": 48,
+    "updatedAt": "2027-01-01T03:08:29.826Z"
+  },
+  "nuong-tu-ta-la-thien-tien": {
+    "slug": "nuong-tu-ta-la-thien-tien",
+    "stt": "40",
+    "ten_truyen": "Nương Tử Ta Là Thiên Tiên",
+    "file": "novels/nuong-tu-ta-la-thien-tien.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T03:08:41.268Z"
+  },
+  "sau-khi-trung-so-toi-va-nguoi-trong-long-tien-vao-gioi-giai-tri": {
+    "slug": "sau-khi-trung-so-toi-va-nguoi-trong-long-tien-vao-gioi-giai-tri",
+    "stt": "41",
+    "ten_truyen": "Sau Khi Trúng Số, Tôi Và Người Trong Lòng Tiến Vào Giới Giải Trí",
+    "file": "novels/sau-khi-trung-so-toi-va-nguoi-trong-long-tien-vao-gioi-giai-tri.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T03:09:21.067Z"
+  },
+  "huyen-dieu-na-kha-lo-lo": {
+    "slug": "huyen-dieu-na-kha-lo-lo",
+    "stt": "42",
+    "ten_truyen": "Huyền Điểu - Na Khả Lộ Lộ",
+    "file": "novels/huyen-dieu-na-kha-lo-lo.json",
+    "chapters": 105,
+    "updatedAt": "2027-01-01T03:11:15.973Z"
+  },
+  "tong-mon-tu-tien-xuyen-lam-trung-toc": {
+    "slug": "tong-mon-tu-tien-xuyen-lam-trung-toc",
+    "stt": "43",
+    "ten_truyen": "Tông Môn Tu Tiên Xuyên Lầm Trùng Tộc",
+    "file": "novels/tong-mon-tu-tien-xuyen-lam-trung-toc.json",
+    "chapters": 161,
+    "updatedAt": "2027-01-01T03:14:16.367Z"
+  },
+  "ta-la-linh-sung-ho-ly-cua-my-nhan-su-ton": {
+    "slug": "ta-la-linh-sung-ho-ly-cua-my-nhan-su-ton",
+    "stt": "45",
+    "ten_truyen": "Ta Là Linh Sủng Hồ Ly Của Mỹ Nhân Sư Tôn",
+    "file": "novels/ta-la-linh-sung-ho-ly-cua-my-nhan-su-ton.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T03:14:30.930Z"
+  },
+  "tieu-lua-dao-dang-yeu-cua-vuong-gia": {
+    "slug": "tieu-lua-dao-dang-yeu-cua-vuong-gia",
+    "stt": "46",
+    "ten_truyen": "Tiểu Lừa Đảo Đáng Yêu Của Vương Gia",
+    "file": "novels/tieu-lua-dao-dang-yeu-cua-vuong-gia.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T03:14:44.903Z"
+  },
+  "giao-nhan-giang-bay-my-nhan-dien-cuong-san-chi-huy-truong": {
+    "slug": "giao-nhan-giang-bay-my-nhan-dien-cuong-san-chi-huy-truong",
+    "stt": "47",
+    "ten_truyen": "Giao Nhân Giăng Bẫy: Mỹ Nhân Điên Cuồng Săn Chỉ Huy Trưởng",
+    "file": "novels/giao-nhan-giang-bay-my-nhan-dien-cuong-san-chi-huy-truong.json",
+    "chapters": 196,
+    "updatedAt": "2027-01-01T03:18:22.988Z"
+  },
+  "bao-boi-xinh-dep-mang-thai-roi": {
+    "slug": "bao-boi-xinh-dep-mang-thai-roi",
+    "stt": "48",
+    "ten_truyen": "Bảo Bối Xinh Đẹp Mang Thai Rồi!",
+    "file": "novels/bao-boi-xinh-dep-mang-thai-roi.json",
+    "chapters": 5,
+    "updatedAt": "2027-01-01T03:18:28.507Z"
+  },
+  "sau-khi-nhan-vat-chinh-tieu-thuyet-xam-nhap-vao-hien-thuc": {
+    "slug": "sau-khi-nhan-vat-chinh-tieu-thuyet-xam-nhap-vao-hien-thuc",
+    "stt": "49",
+    "ten_truyen": "Sau Khi Nhân Vật Chính Tiểu Thuyết Xâm Nhập Vào Hiện Thực",
+    "file": "novels/sau-khi-nhan-vat-chinh-tieu-thuyet-xam-nhap-vao-hien-thuc.json",
+    "chapters": 58,
+    "updatedAt": "2027-01-01T03:19:38.084Z"
+  },
+  "canh-bao-mua-lon-thap-nhi-tam": {
+    "slug": "canh-bao-mua-lon-thap-nhi-tam",
+    "stt": "50",
+    "ten_truyen": "Cảnh Báo Mưa Lớn - Thập Nhị Tam",
+    "file": "novels/canh-bao-mua-lon-thap-nhi-tam.json",
+    "chapters": 4,
+    "updatedAt": "2027-01-01T03:19:42.957Z"
+  },
+  "sau-mat-the-toi-trieu-hoi-ca-nam-chinh": {
+    "slug": "sau-mat-the-toi-trieu-hoi-ca-nam-chinh",
+    "stt": "51",
+    "ten_truyen": "Sau Mạt Thế, Tôi Triệu Hồi Cả Nam Chính",
+    "file": "novels/sau-mat-the-toi-trieu-hoi-ca-nam-chinh.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T03:19:52.373Z"
+  },
+  "underground-idol-minh-theo-doi-lai-bien-thanh-em-trai-thi-phai-lam-sao": {
+    "slug": "underground-idol-minh-theo-doi-lai-bien-thanh-em-trai-thi-phai-lam-sao",
+    "stt": "52",
+    "ten_truyen": "Underground Idol Mình Theo Dõi Lại Biến Thành Em Trai Thì Phải Làm Sao",
+    "file": "novels/underground-idol-minh-theo-doi-lai-bien-thanh-em-trai-thi-phai-lam-sao.json",
+    "chapters": 29,
+    "updatedAt": "2027-01-01T03:20:23.381Z"
+  },
+  "canh-dep-ngay-sau-ha-khuyet": {
+    "slug": "canh-dep-ngay-sau-ha-khuyet",
+    "stt": "53",
+    "ten_truyen": "Cảnh Đẹp Ngày Sau - Hà Khuyết",
+    "file": "novels/canh-dep-ngay-sau-ha-khuyet.json",
+    "chapters": 56,
+    "updatedAt": "2027-01-01T03:21:24.789Z"
+  },
+  "tieu-ho-ly-mang-thai-trung-rong-roi-bo-tron": {
+    "slug": "tieu-ho-ly-mang-thai-trung-rong-roi-bo-tron",
+    "stt": "54",
+    "ten_truyen": "Tiểu Hồ Ly Mang Thai Trứng Rồng Rồi Bỏ Trốn",
+    "file": "novels/tieu-ho-ly-mang-thai-trung-rong-roi-bo-tron.json",
+    "chapters": 93,
+    "updatedAt": "2027-01-01T03:23:11.019Z"
+  },
+  "thieu-nien-cho-than-mach-mach-dien": {
+    "slug": "thieu-nien-cho-than-mach-mach-dien",
+    "stt": "55",
+    "ten_truyen": "Thiếu Niên Chờ Thần - Mạch Mạch Điền",
+    "file": "novels/thieu-nien-cho-than-mach-mach-dien.json",
+    "chapters": 38,
+    "updatedAt": "2027-01-01T03:23:53.047Z"
+  },
+  "em-la-ngoi-sao-cua-anh": {
+    "slug": "em-la-ngoi-sao-cua-anh",
+    "stt": "56",
+    "ten_truyen": "Em Là Ngôi Sao Của Anh!",
+    "file": "novels/em-la-ngoi-sao-cua-anh.json",
+    "chapters": 5,
+    "updatedAt": "2027-01-01T03:23:59.065Z"
+  },
+  "det-vang-tren-gam-tuu-thon-bac-hai": {
+    "slug": "det-vang-tren-gam-tuu-thon-bac-hai",
+    "stt": "57",
+    "ten_truyen": "Dệt Vàng Trên Gấm - Tửu Thôn Bắc Hải",
+    "file": "novels/det-vang-tren-gam-tuu-thon-bac-hai.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T03:24:59.173Z"
+  },
+  "phu-than-cua-ke-huy-diet": {
+    "slug": "phu-than-cua-ke-huy-diet",
+    "stt": "58",
+    "ten_truyen": "Phụ Thần Của Kẻ Hủy Diệt",
+    "file": "novels/phu-than-cua-ke-huy-diet.json",
+    "chapters": 146,
+    "updatedAt": "2027-01-01T03:27:41.622Z"
+  },
+  "thien-tai-tan-the-u-toi-tich-tru-day-khong-gian": {
+    "slug": "thien-tai-tan-the-u-toi-tich-tru-day-khong-gian",
+    "stt": "59",
+    "ten_truyen": "Thiên Tai Tận Thế Ư? Tôi Tích Trữ Đầy Không Gian",
+    "file": "novels/thien-tai-tan-the-u-toi-tich-tru-day-khong-gian.json",
+    "chapters": 130,
+    "updatedAt": "2027-01-01T03:30:10.134Z"
+  },
+  "dien-ha-xin-ta-dung-ngum": {
+    "slug": "dien-ha-xin-ta-dung-ngum",
+    "stt": "60",
+    "ten_truyen": "Điện Hạ Xin Ta Đừng Ngủm",
+    "file": "novels/dien-ha-xin-ta-dung-ngum.json",
+    "chapters": 72,
+    "updatedAt": "2027-01-01T03:31:27.995Z"
+  },
+  "toi-khong-them-thich-anh-dau": {
+    "slug": "toi-khong-them-thich-anh-dau",
+    "stt": "61",
+    "ten_truyen": "Tôi Không Thèm Thích Anh Đâu!",
+    "file": "novels/toi-khong-them-thich-anh-dau.json",
+    "chapters": 56,
+    "updatedAt": "2027-01-01T03:32:31.147Z"
+  },
+  "tinh-yeu-khong-danh-phan-yeu-diem-di": {
+    "slug": "tinh-yeu-khong-danh-phan-yeu-diem-di",
+    "stt": "62",
+    "ten_truyen": "Tình Yêu Không Danh Phận - Yêu Điềm Di",
+    "file": "novels/tinh-yeu-khong-danh-phan-yeu-diem-di.json",
+    "chapters": 49,
+    "updatedAt": "2027-01-01T03:33:33.300Z"
+  },
+  "nguy-trang-thanh-omega-bi-ban-cho-chi-huy-truong-alpha-dien-cuong": {
+    "slug": "nguy-trang-thanh-omega-bi-ban-cho-chi-huy-truong-alpha-dien-cuong",
+    "stt": "63",
+    "ten_truyen": "Ngụy Trang Thành Omega Bị Bán Cho Chỉ Huy Trưởng Alpha Điên Cuồng",
+    "file": "novels/nguy-trang-thanh-omega-bi-ban-cho-chi-huy-truong-alpha-dien-cuong.json",
+    "chapters": 92,
+    "updatedAt": "2027-01-01T03:35:20.514Z"
+  },
+  "moi-lan-tinh-day-deu-o-hien-truong-vu-an": {
+    "slug": "moi-lan-tinh-day-deu-o-hien-truong-vu-an",
+    "stt": "64",
+    "ten_truyen": "Mỗi Lần Tỉnh Dậy Đều Ở Hiện Trường Vụ Án",
+    "file": "novels/moi-lan-tinh-day-deu-o-hien-truong-vu-an.json",
+    "chapters": 349,
+    "updatedAt": "2027-01-01T03:42:12.452Z"
+  },
+  "bo-cuu-phu-kin-trien-doi": {
+    "slug": "bo-cuu-phu-kin-trien-doi",
+    "stt": "65",
+    "ten_truyen": "Bò Cừu Phủ Kín Triền Đồi",
+    "file": "novels/bo-cuu-phu-kin-trien-doi.json",
+    "chapters": 50,
+    "updatedAt": "2027-01-01T03:43:18.253Z"
+  },
+  "gia-vo-lam-a-tung-tu-tra": {
+    "slug": "gia-vo-lam-a-tung-tu-tra",
+    "stt": "66",
+    "ten_truyen": "Giả Vờ Làm A - Tùng Tử Trà",
+    "file": "novels/gia-vo-lam-a-tung-tu-tra.json",
     "chapters": 70,
-    "updatedAt": "2026-12-31T21:38:35.710Z"
+    "updatedAt": "2027-01-01T03:44:46.590Z"
+  },
+  "meo-nho-cung-co-the-lam-ba-xa": {
+    "slug": "meo-nho-cung-co-the-lam-ba-xa",
+    "stt": "67",
+    "ten_truyen": "Mèo Nhỏ Cũng Có Thể Làm Bà Xã",
+    "file": "novels/meo-nho-cung-co-the-lam-ba-xa.json",
+    "chapters": 67,
+    "updatedAt": "2027-01-01T03:46:14.786Z"
+  },
+  "phu-bac-yeu-ngao-mieu": {
+    "slug": "phu-bac-yeu-ngao-mieu",
+    "stt": "68",
+    "ten_truyen": "Phụ Bạc - Yêu Ngao Miêu",
+    "file": "novels/phu-bac-yeu-ngao-mieu.json",
+    "chapters": 67,
+    "updatedAt": "2027-01-01T03:47:46.904Z"
+  },
+  "hinh-phat-ngoai-du-tinh-dat-ba-lap": {
+    "slug": "hinh-phat-ngoai-du-tinh-dat-ba-lap",
+    "stt": "69",
+    "ten_truyen": "Hình Phạt Ngoài Dự Tính - Đát Ba Lạp",
+    "file": "novels/hinh-phat-ngoai-du-tinh-dat-ba-lap.json",
+    "chapters": 89,
+    "updatedAt": "2027-01-01T03:49:44.973Z"
+  },
+  "giam-doc-thoat-ngheo-vo-veo-veo-thoat-than": {
+    "slug": "giam-doc-thoat-ngheo-vo-veo-veo-thoat-than",
+    "stt": "70",
+    "ten_truyen": "Giám Đốc Thoát Nghèo, Vợ Vèo Vèo Thoát Thân",
+    "file": "novels/giam-doc-thoat-ngheo-vo-veo-veo-thoat-than.json",
+    "chapters": 98,
+    "updatedAt": "2027-01-01T03:51:35.832Z"
+  },
+  "be-zombie-dang-yeu-cua-dai-lao-thoi-mat-the": {
+    "slug": "be-zombie-dang-yeu-cua-dai-lao-thoi-mat-the",
+    "stt": "71",
+    "ten_truyen": "Bé Zombie Đáng Yêu Của Đại Lão Thời Mạt Thế",
+    "file": "novels/be-zombie-dang-yeu-cua-dai-lao-thoi-mat-the.json",
+    "chapters": 92,
+    "updatedAt": "2027-01-01T03:53:20.601Z"
+  },
+  "thua-ngai-em-muon-tang-ngai-mot-nhanh-co-non": {
+    "slug": "thua-ngai-em-muon-tang-ngai-mot-nhanh-co-non",
+    "stt": "72",
+    "ten_truyen": "Thưa Ngài, Em Muốn Tặng Ngài Một Nhành Cỏ Non",
+    "file": "novels/thua-ngai-em-muon-tang-ngai-mot-nhanh-co-non.json",
+    "chapters": 31,
+    "updatedAt": "2027-01-01T03:54:03.704Z"
+  },
+  "xuan-ve-trong-mong-lam-du-san": {
+    "slug": "xuan-ve-trong-mong-lam-du-san",
+    "stt": "73",
+    "ten_truyen": "Xuân Về Trong Mộng - Lâm Dữ San",
+    "file": "novels/xuan-ve-trong-mong-lam-du-san.json",
+    "chapters": 57,
+    "updatedAt": "2027-01-01T03:55:10.875Z"
+  },
+  "phim-cam-mac-phien-blanche": {
+    "slug": "phim-cam-mac-phien-blanche",
+    "stt": "74",
+    "ten_truyen": "Phim Câm (Mặc Phiến) - Blanche",
+    "file": "novels/phim-cam-mac-phien-blanche.json",
+    "chapters": 96,
+    "updatedAt": "2027-01-01T03:56:57.054Z"
+  },
+  "nghiet-duyen-troi-dinh-na-kha-lo-lo": {
+    "slug": "nghiet-duyen-troi-dinh-na-kha-lo-lo",
+    "stt": "75",
+    "ten_truyen": "Nghiệt Duyên Trời Định - Na Khả Lộ Lộ",
+    "file": "novels/nghiet-duyen-troi-dinh-na-kha-lo-lo.json",
+    "chapters": 53,
+    "updatedAt": "2027-01-01T03:58:01.559Z"
+  },
+  "phao-hoi-xinh-dep-sau-khi-be-cong-hoi-truong-thang-nam": {
+    "slug": "phao-hoi-xinh-dep-sau-khi-be-cong-hoi-truong-thang-nam",
+    "stt": "76",
+    "ten_truyen": "Pháo Hôi Xinh Đẹp Sau Khi Bẻ Cong Hội Trưởng Thẳng Nam",
+    "file": "novels/phao-hoi-xinh-dep-sau-khi-be-cong-hoi-truong-thang-nam.json",
+    "chapters": 130,
+    "updatedAt": "2027-01-01T04:00:27.610Z"
+  },
+  "happy-ending-voi-anh-cong-co-chap-luon-thien-vi-toi": {
+    "slug": "happy-ending-voi-anh-cong-co-chap-luon-thien-vi-toi",
+    "stt": "77",
+    "ten_truyen": "Happy Ending Với Anh Công Cố Chấp Luôn Thiên Vị Tôi",
+    "file": "novels/happy-ending-voi-anh-cong-co-chap-luon-thien-vi-toi.json",
+    "chapters": 30,
+    "updatedAt": "2027-01-01T04:00:58.912Z"
+  },
+  "quai-vat-cung-phai-ket-hon-sao": {
+    "slug": "quai-vat-cung-phai-ket-hon-sao",
+    "stt": "78",
+    "ten_truyen": "Quái Vật Cũng Phải Kết Hôn Sao?",
+    "file": "novels/quai-vat-cung-phai-ket-hon-sao.json",
+    "chapters": 128,
+    "updatedAt": "2027-01-01T04:05:07.145Z"
+  },
+  "vo-xinh-dep-la-dai-boss-the-gioi-vo-han": {
+    "slug": "vo-xinh-dep-la-dai-boss-the-gioi-vo-han",
+    "stt": "79",
+    "ten_truyen": "Vợ Xinh Đẹp Là Đại Boss Thế Giới Vô Hạn",
+    "file": "novels/vo-xinh-dep-la-dai-boss-the-gioi-vo-han.json",
+    "chapters": 40,
+    "updatedAt": "2027-01-01T04:06:19.623Z"
+  },
+  "thu-nhan-chi-ham-cong-dich-xuan-thien": {
+    "slug": "thu-nhan-chi-ham-cong-dich-xuan-thien",
+    "stt": "81",
+    "ten_truyen": "Thú Nhân Chi Hàm Công Đích Xuân Thiên",
+    "file": "novels/thu-nhan-chi-ham-cong-dich-xuan-thien.json",
+    "chapters": 79,
+    "updatedAt": "2027-01-01T04:08:12.771Z"
+  },
+  "lo-hanh-phan-van": {
+    "slug": "lo-hanh-phan-van",
+    "stt": "82",
+    "ten_truyen": "Lộ Hành Phân Vân",
+    "file": "novels/lo-hanh-phan-van.json",
+    "chapters": 55,
+    "updatedAt": "2027-01-01T04:09:33.212Z"
+  },
+  "tu-nhan-hoa-vien": {
+    "slug": "tu-nhan-hoa-vien",
+    "stt": "83",
+    "ten_truyen": "Tư Nhân Hoa Viên",
+    "file": "novels/tu-nhan-hoa-vien.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T04:09:49.097Z"
+  },
+  "tu-mot-tin-tim-ban-tram-nam-tro-thanh-vo-nguoi": {
+    "slug": "tu-mot-tin-tim-ban-tram-nam-tro-thanh-vo-nguoi",
+    "stt": "84",
+    "ten_truyen": "Từ Một Tin ‘Tìm Bạn Trăm Năm’ Trở Thành ‘Vợ’ Người",
+    "file": "novels/tu-mot-tin-tim-ban-tram-nam-tro-thanh-vo-nguoi.json",
+    "chapters": 94,
+    "updatedAt": "2027-01-01T04:12:06.389Z"
+  },
+  "nam-thu-7-cua-hai-vo-chong": {
+    "slug": "nam-thu-7-cua-hai-vo-chong",
+    "stt": "85",
+    "ten_truyen": "Năm thứ 7 Của Hai Vợ Chồng",
+    "file": "novels/nam-thu-7-cua-hai-vo-chong.json",
+    "chapters": 29,
+    "updatedAt": "2027-01-01T04:12:48.747Z"
+  },
+  "nam-vu": {
+    "slug": "nam-vu",
+    "stt": "86",
+    "ten_truyen": "Nam Vu",
+    "file": "novels/nam-vu.json",
+    "chapters": 76,
+    "updatedAt": "2027-01-01T04:14:43.156Z"
+  },
+  "dao-hoa-chi-mong": {
+    "slug": "dao-hoa-chi-mong",
+    "stt": "87",
+    "ten_truyen": "Đào Hoa Chi Mộng",
+    "file": "novels/dao-hoa-chi-mong.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T04:14:53.922Z"
+  },
+  "thay-the-pham": {
+    "slug": "thay-the-pham",
+    "stt": "88",
+    "ten_truyen": "Thay Thế Phẩm",
+    "file": "novels/thay-the-pham.json",
+    "chapters": 31,
+    "updatedAt": "2027-01-01T04:15:41.378Z"
+  },
+  "vu-dong-bach-lien-dinh": {
+    "slug": "vu-dong-bach-lien-dinh",
+    "stt": "89",
+    "ten_truyen": "Vũ Động Bách Liên Đình",
+    "file": "novels/vu-dong-bach-lien-dinh.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T04:15:59.490Z"
+  },
+  "khi-ca-chon-gap-ca-chua": {
+    "slug": "khi-ca-chon-gap-ca-chua",
+    "stt": "90",
+    "ten_truyen": "Khi Cà Chớn Gặp Cà Chua",
+    "file": "novels/khi-ca-chon-gap-ca-chua.json",
+    "chapters": 34,
+    "updatedAt": "2027-01-01T04:16:46.598Z"
+  },
+  "jq-phat-sinh-giua-tieu-hoang-de-va-hoang-thuc-cua-han": {
+    "slug": "jq-phat-sinh-giua-tieu-hoang-de-va-hoang-thuc-cua-han",
+    "stt": "91",
+    "ten_truyen": "JQ Phát Sinh Giữa Tiểu Hoàng Đế và Hoàng Thúc Của Hắn",
+    "file": "novels/jq-phat-sinh-giua-tieu-hoang-de-va-hoang-thuc-cua-han.json",
+    "chapters": 33,
+    "updatedAt": "2027-01-01T04:17:37.029Z"
+  },
+  "tinh-nhan-de-de": {
+    "slug": "tinh-nhan-de-de",
+    "stt": "92",
+    "ten_truyen": "Tình Nhân Đệ Đệ",
+    "file": "novels/tinh-nhan-de-de.json",
+    "chapters": 25,
+    "updatedAt": "2027-01-01T04:18:16.451Z"
+  },
+  "ngoai-truyen-ve-k-o-va-my-mi-ca": {
+    "slug": "ngoai-truyen-ve-k-o-va-my-mi-ca",
+    "stt": "93",
+    "ten_truyen": "Ngoại Truyện Về K.O Và Mỹ Mi Ca",
+    "file": "novels/ngoai-truyen-ve-k-o-va-my-mi-ca.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T04:18:29.465Z"
+  },
+  "tinh-thuy-hong-lien": {
+    "slug": "tinh-thuy-hong-lien",
+    "stt": "94",
+    "ten_truyen": "Tịnh Thủy Hồng Liên",
+    "file": "novels/tinh-thuy-hong-lien.json",
+    "chapters": 3,
+    "updatedAt": "2027-01-01T04:18:39.508Z"
+  },
+  "tam-cho-dai-ca": {
+    "slug": "tam-cho-dai-ca",
+    "stt": "95",
+    "ten_truyen": "Tắm Cho Đại Ca",
+    "file": "novels/tam-cho-dai-ca.json",
+    "chapters": 103,
+    "updatedAt": "2027-01-01T04:21:24.962Z"
+  },
+  "chat-tu-dien-ha": {
+    "slug": "chat-tu-dien-ha",
+    "stt": "96",
+    "ten_truyen": "Chất Tử Điện Hạ",
+    "file": "novels/chat-tu-dien-ha.json",
+    "chapters": 4,
+    "updatedAt": "2027-01-01T04:21:33.455Z"
+  },
+  "trong-sinh-chi-thu-hon": {
+    "slug": "trong-sinh-chi-thu-hon",
+    "stt": "97",
+    "ten_truyen": "Trọng Sinh Chi Thú Hồn",
+    "file": "novels/trong-sinh-chi-thu-hon.json",
+    "chapters": 122,
+    "updatedAt": "2027-01-01T04:24:40.827Z"
+  },
+  "chuyen-ma-quai-o-benh-vien-dong-hoa": {
+    "slug": "chuyen-ma-quai-o-benh-vien-dong-hoa",
+    "stt": "98",
+    "ten_truyen": "Chuyện Ma Quái Ở Bệnh Viện Đồng Hoa",
+    "file": "novels/chuyen-ma-quai-o-benh-vien-dong-hoa.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T04:26:21.299Z"
+  },
+  "quy-hanh-thien-ha": {
+    "slug": "quy-hanh-thien-ha",
+    "stt": "99",
+    "ten_truyen": "Quỷ Hành Thiên Hạ",
+    "file": "novels/quy-hanh-thien-ha.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T04:27:23.730Z"
+  },
+  "long-do-an": {
+    "slug": "long-do-an",
+    "stt": "101",
+    "ten_truyen": "Long Đồ Án",
+    "file": "novels/long-do-an.json",
+    "chapters": 20,
+    "updatedAt": "2027-01-01T04:28:36.816Z"
+  },
+  "luu-manh-hoang-phi": {
+    "slug": "luu-manh-hoang-phi",
+    "stt": "102",
+    "ten_truyen": "Lưu Manh Hoàng Phi",
+    "file": "novels/luu-manh-hoang-phi.json",
+    "chapters": 3,
+    "updatedAt": "2027-01-01T04:28:41.634Z"
+  },
+  "du-long-tuy-nguyet": {
+    "slug": "du-long-tuy-nguyet",
+    "stt": "103",
+    "ten_truyen": "Du Long Tùy Nguyệt",
+    "file": "novels/du-long-tuy-nguyet.json",
+    "chapters": 4,
+    "updatedAt": "2027-01-01T04:28:48.290Z"
+  },
+  "vuong-nghich-thien-ha-chi-sung-de-de-dang-yeu": {
+    "slug": "vuong-nghich-thien-ha-chi-sung-de-de-dang-yeu",
+    "stt": "104",
+    "ten_truyen": "Vương Nghịch Thiên Hạ: Chỉ Sủng Đệ Đệ Đáng Yêu",
+    "file": "novels/vuong-nghich-thien-ha-chi-sung-de-de-dang-yeu.json",
+    "chapters": 22,
+    "updatedAt": "2027-01-01T04:29:14.215Z"
+  },
+  "cuoc-song-dai-hoc-xui-xeo": {
+    "slug": "cuoc-song-dai-hoc-xui-xeo",
+    "stt": "105",
+    "ten_truyen": "Cuộc Sống Đại Học Xui Xẻo",
+    "file": "novels/cuoc-song-dai-hoc-xui-xeo.json",
+    "chapters": 17,
+    "updatedAt": "2027-01-01T04:29:35.366Z"
+  },
+  "ac-ma-chi-danh-hinh-bong-ac-ma-chan-dung-ac-ma": {
+    "slug": "ac-ma-chi-danh-hinh-bong-ac-ma-chan-dung-ac-ma",
+    "stt": "106",
+    "ten_truyen": "Ác Ma Chi Danh: Hình Bóng Ác Ma (Chân Dung Ác Ma)",
+    "file": "novels/ac-ma-chi-danh-hinh-bong-ac-ma-chan-dung-ac-ma.json",
+    "chapters": 61,
+    "updatedAt": "2027-01-01T04:30:43.708Z"
+  },
+  "co-mo-co-mot-o-xa": {
+    "slug": "co-mo-co-mot-o-xa",
+    "stt": "107",
+    "ten_truyen": "Cổ Mộ Có Một Ổ Xà",
+    "file": "novels/co-mo-co-mot-o-xa.json",
+    "chapters": 118,
+    "updatedAt": "2027-01-01T04:33:06.677Z"
+  },
+  "ha-guc-te-tuong": {
+    "slug": "ha-guc-te-tuong",
+    "stt": "108",
+    "ten_truyen": "Hạ Gục Tể Tướng",
+    "file": "novels/ha-guc-te-tuong.json",
+    "chapters": 6,
+    "updatedAt": "2027-01-01T04:33:15.862Z"
+  },
+  "goc-khuat": {
+    "slug": "goc-khuat",
+    "stt": "109",
+    "ten_truyen": "Góc Khuất",
+    "file": "novels/goc-khuat.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T04:33:30.258Z"
+  },
+  "thien-su-chap-vi": {
+    "slug": "thien-su-chap-vi",
+    "stt": "110",
+    "ten_truyen": "Thiên Sư Chấp Vị",
+    "file": "novels/thien-su-chap-vi.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T04:33:47.660Z"
+  },
+  "tu-binh": {
+    "slug": "tu-binh",
+    "stt": "111",
+    "ten_truyen": "Tù Binh",
+    "file": "novels/tu-binh.json",
+    "chapters": 55,
+    "updatedAt": "2027-01-01T04:35:09.065Z"
+  },
+  "mat-the-trong-sinh-chi-vat-hy-sinh-phan-kich": {
+    "slug": "mat-the-trong-sinh-chi-vat-hy-sinh-phan-kich",
+    "stt": "112",
+    "ten_truyen": "Mạt Thế Trọng Sinh Chi Vật Hy Sinh Phản Kích",
+    "file": "novels/mat-the-trong-sinh-chi-vat-hy-sinh-phan-kich.json",
+    "chapters": 283,
+    "updatedAt": "2027-01-01T04:44:17.607Z"
+  },
+  "tiem-quan-tai-so-7": {
+    "slug": "tiem-quan-tai-so-7",
+    "stt": "113",
+    "ten_truyen": "Tiệm Quan Tài Số 7",
+    "file": "novels/tiem-quan-tai-so-7.json",
+    "chapters": 89,
+    "updatedAt": "2027-01-01T04:47:15.919Z"
+  },
+  "the-vi-thuong": {
+    "slug": "the-vi-thuong",
+    "stt": "114",
+    "ten_truyen": "Thê Vi Thượng",
+    "file": "novels/the-vi-thuong.json",
+    "chapters": 108,
+    "updatedAt": "2027-01-01T04:49:51.153Z"
+  },
+  "lieu-duong-vien-truc-ba-gian": {
+    "slug": "lieu-duong-vien-truc-ba-gian",
+    "stt": "115",
+    "ten_truyen": "Liệu Dưỡng Viện Trực Bá Gian",
+    "file": "novels/lieu-duong-vien-truc-ba-gian.json",
+    "chapters": 59,
+    "updatedAt": "2027-01-01T04:51:24.700Z"
+  },
+  "giang-son-khong-yeu-yeu-thai-giam": {
+    "slug": "giang-son-khong-yeu-yeu-thai-giam",
+    "stt": "116",
+    "ten_truyen": "Giang Sơn Không Yêu, Yêu \"Thái Giám\"",
+    "file": "novels/giang-son-khong-yeu-yeu-thai-giam.json",
+    "chapters": 40,
+    "updatedAt": "2027-01-01T04:52:20.865Z"
+  },
+  "ba-tram-sau-lam-kim-dieu-nhat": {
+    "slug": "ba-tram-sau-lam-kim-dieu-nhat",
+    "stt": "117",
+    "ten_truyen": "Ba Trăm Sáu Lăm Kim Diệu Nhật",
+    "file": "novels/ba-tram-sau-lam-kim-dieu-nhat.json",
+    "chapters": 69,
+    "updatedAt": "2027-01-01T04:53:52.655Z"
+  },
+  "quan-vi-ha": {
+    "slug": "quan-vi-ha",
+    "stt": "118",
+    "ten_truyen": "Quân Vi Hạ",
+    "file": "novels/quan-vi-ha.json",
+    "chapters": 102,
+    "updatedAt": "2027-01-01T04:56:25.290Z"
+  },
+  "niem-mo": {
+    "slug": "niem-mo",
+    "stt": "119",
+    "ten_truyen": "Niệm Mộ",
+    "file": "novels/niem-mo.json",
+    "chapters": 3,
+    "updatedAt": "2027-01-01T04:56:29.872Z"
+  },
+  "cuc-cung-a-goi-ba-di": {
+    "slug": "cuc-cung-a-goi-ba-di",
+    "stt": "120",
+    "ten_truyen": "Cục Cưng À, Gọi Ba Đi",
+    "file": "novels/cuc-cung-a-goi-ba-di.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T04:57:14.309Z"
+  },
+  "hoan-nghenh-den-nha-trach-nam": {
+    "slug": "hoan-nghenh-den-nha-trach-nam",
+    "stt": "121",
+    "ten_truyen": "Hoan Nghênh Đến Nhà Trạch Nam",
+    "file": "novels/hoan-nghenh-den-nha-trach-nam.json",
+    "chapters": 37,
+    "updatedAt": "2027-01-01T04:58:20.927Z"
+  },
+  "toa-ung": {
+    "slug": "toa-ung",
+    "stt": "122",
+    "ten_truyen": "Tỏa Ưng",
+    "file": "novels/toa-ung.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T04:58:30.909Z"
+  },
+  "giang-ho-bien-dia-thi-ki-ba": {
+    "slug": "giang-ho-bien-dia-thi-ki-ba",
+    "stt": "123",
+    "ten_truyen": "Giang Hồ Biến Địa Thị Kì Ba",
+    "file": "novels/giang-ho-bien-dia-thi-ki-ba.json",
+    "chapters": 171,
+    "updatedAt": "2027-01-01T05:03:14.395Z"
+  },
+  "hoang-quan": {
+    "slug": "hoang-quan",
+    "stt": "124",
+    "ten_truyen": "Hoàng Quân",
+    "file": "novels/hoang-quan.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T05:03:32.261Z"
+  },
+  "cua-hang-di-thu-so-138": {
+    "slug": "cua-hang-di-thu-so-138",
+    "stt": "125",
+    "ten_truyen": "Cửa Hàng Dị Thú Số 138",
+    "file": "novels/cua-hang-di-thu-so-138.json",
+    "chapters": 177,
+    "updatedAt": "2027-01-01T05:08:21.856Z"
+  },
+  "an-chuong-cua-vuong-tu": {
+    "slug": "an-chuong-cua-vuong-tu",
+    "stt": "126",
+    "ten_truyen": "Ấn Chương Của Vương Tử",
+    "file": "novels/an-chuong-cua-vuong-tu.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T05:08:43.992Z"
+  },
+  "chuc-mung-sinh-nhat": {
+    "slug": "chuc-mung-sinh-nhat",
+    "stt": "127",
+    "ten_truyen": "Chúc Mừng Sinh Nhật",
+    "file": "novels/chuc-mung-sinh-nhat.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T05:09:14.933Z"
+  },
+  "ai-nha-bao-boi": {
+    "slug": "ai-nha-bao-boi",
+    "stt": "128",
+    "ten_truyen": "Ai Nha, Bảo Bối!!!",
+    "file": "novels/ai-nha-bao-boi.json",
+    "chapters": 104,
+    "updatedAt": "2027-01-01T05:12:20.552Z"
+  },
+  "thien-hai-nguyen-duong": {
+    "slug": "thien-hai-nguyen-duong",
+    "stt": "129",
+    "ten_truyen": "Thiên Hải Nguyên Đường",
+    "file": "novels/thien-hai-nguyen-duong.json",
+    "chapters": 1,
+    "updatedAt": "2027-01-01T05:12:23.444Z"
+  },
+  "the-gioi-co-chut-ngot": {
+    "slug": "the-gioi-co-chut-ngot",
+    "stt": "130",
+    "ten_truyen": "Thế Giới Có Chút Ngọt",
+    "file": "novels/the-gioi-co-chut-ngot.json",
+    "chapters": 86,
+    "updatedAt": "2027-01-01T05:15:39.704Z"
+  },
+  "ke-hoach-xuyen-khong-cua-vat-hi-sinh-cai-tao-nhan-vat-phan-dien": {
+    "slug": "ke-hoach-xuyen-khong-cua-vat-hi-sinh-cai-tao-nhan-vat-phan-dien",
+    "stt": "131",
+    "ten_truyen": "Kế Hoạch Xuyên Không Của Vật Hi Sinh: Cải Tạo Nhân Vật Phản Diện",
+    "file": "novels/ke-hoach-xuyen-khong-cua-vat-hi-sinh-cai-tao-nhan-vat-phan-dien.json",
+    "chapters": 5,
+    "updatedAt": "2027-01-01T05:15:55.946Z"
+  },
+  "yeu-nham-bien-thai-nam-nhan": {
+    "slug": "yeu-nham-bien-thai-nam-nhan",
+    "stt": "132",
+    "ten_truyen": "Yêu Nhầm Biến Thái Nam Nhân",
+    "file": "novels/yeu-nham-bien-thai-nam-nhan.json",
+    "chapters": 24,
+    "updatedAt": "2027-01-01T05:17:03.771Z"
+  },
+  "a-lao-dai": {
+    "slug": "a-lao-dai",
+    "stt": "133",
+    "ten_truyen": "A ∑(°△°) Lão Đại",
+    "file": "novels/a-lao-dai.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T05:17:21.809Z"
+  },
+  "ten-cua-ta-rat-hai-hoa": {
+    "slug": "ten-cua-ta-rat-hai-hoa",
+    "stt": "134",
+    "ten_truyen": "Tên Của Ta Rất Hài Hòa",
+    "file": "novels/ten-cua-ta-rat-hai-hoa.json",
+    "chapters": 33,
+    "updatedAt": "2027-01-01T05:18:08.672Z"
+  },
+  "ong-chu-toi-mot-ban-ca-kho-tau-ne": {
+    "slug": "ong-chu-toi-mot-ban-ca-kho-tau-ne",
+    "stt": "135",
+    "ten_truyen": "Ông Chủ, Tới Một Bàn Cá Kho Tàu Nè",
+    "file": "novels/ong-chu-toi-mot-ban-ca-kho-tau-ne.json",
+    "chapters": 37,
+    "updatedAt": "2027-01-01T05:19:18.399Z"
+  },
+  "kinh-thue": {
+    "slug": "kinh-thue",
+    "stt": "136",
+    "ten_truyen": "Kinh Thuế",
+    "file": "novels/kinh-thue.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T05:20:48.246Z"
+  },
+  "tieu-long-nu-bat-nu": {
+    "slug": "tieu-long-nu-bat-nu",
+    "stt": "137",
+    "ten_truyen": "Tiểu Long Nữ Bất Nữ",
+    "file": "novels/tieu-long-nu-bat-nu.json",
+    "chapters": 104,
+    "updatedAt": "2027-01-01T05:24:18.367Z"
+  },
+  "ngoi-sao-lon-qua-cam-nho": {
+    "slug": "ngoi-sao-lon-qua-cam-nho",
+    "stt": "138",
+    "ten_truyen": "Ngôi Sao Lớn Quả Cam Nhỏ",
+    "file": "novels/ngoi-sao-lon-qua-cam-nho.json",
+    "chapters": 28,
+    "updatedAt": "2027-01-01T05:25:05.556Z"
+  },
+  "chuc-nu-bi-ham-hai": {
+    "slug": "chuc-nu-bi-ham-hai",
+    "stt": "139",
+    "ten_truyen": "\"Chức Nữ\" Bị hãm Hại",
+    "file": "novels/chuc-nu-bi-ham-hai.json",
+    "chapters": 8,
+    "updatedAt": "2027-01-01T05:25:18.094Z"
+  },
+  "rang-buoc": {
+    "slug": "rang-buoc",
+    "stt": "140",
+    "ten_truyen": "Ràng Buộc",
+    "file": "novels/rang-buoc.json",
+    "chapters": 28,
+    "updatedAt": "2027-01-01T05:25:56.406Z"
+  },
+  "tim-kiem-thien-duong": {
+    "slug": "tim-kiem-thien-duong",
+    "stt": "141",
+    "ten_truyen": "Tìm Kiếm Thiên Đường",
+    "file": "novels/tim-kiem-thien-duong.json",
+    "chapters": 17,
+    "updatedAt": "2027-01-01T05:26:24.951Z"
+  },
+  "ac-ba-tinh-nhan": {
+    "slug": "ac-ba-tinh-nhan",
+    "stt": "142",
+    "ten_truyen": "Ác Bà Tình Nhân",
+    "file": "novels/ac-ba-tinh-nhan.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T05:26:43.260Z"
+  },
+  "trung-sinh-chi-sung-nhi-nhap-hoai": {
+    "slug": "trung-sinh-chi-sung-nhi-nhap-hoai",
+    "stt": "143",
+    "ten_truyen": "Trùng Sinh Chi Sủng Nhĩ Nhập Hoài",
+    "file": "novels/trung-sinh-chi-sung-nhi-nhap-hoai.json",
+    "chapters": 74,
+    "updatedAt": "2027-01-01T05:28:46.741Z"
+  },
+  "quy-gia": {
+    "slug": "quy-gia",
+    "stt": "144",
+    "ten_truyen": "Quỷ Giá",
+    "file": "novels/quy-gia.json",
+    "chapters": 17,
+    "updatedAt": "2027-01-01T05:29:12.896Z"
+  },
+  "nu-te-nan-duong": {
+    "slug": "nu-te-nan-duong",
+    "stt": "145",
+    "ten_truyen": "Nữ Tế Nan Đương",
+    "file": "novels/nu-te-nan-duong.json",
+    "chapters": 73,
+    "updatedAt": "2027-01-01T05:31:26.360Z"
+  },
+  "tuyet-doi-khe-hop": {
+    "slug": "tuyet-doi-khe-hop",
+    "stt": "146",
+    "ten_truyen": "Tuyệt Đối Khế Hợp",
+    "file": "novels/tuyet-doi-khe-hop.json",
+    "chapters": 65,
+    "updatedAt": "2027-01-01T05:33:42.029Z"
+  },
+  "thuan-linh-thoi-dai": {
+    "slug": "thuan-linh-thoi-dai",
+    "stt": "147",
+    "ten_truyen": "Thuần Linh Thời Đại",
+    "file": "novels/thuan-linh-thoi-dai.json",
+    "chapters": 21,
+    "updatedAt": "2027-01-01T05:34:19.337Z"
+  },
+  "xuyen-viet-chi-quy-do": {
+    "slug": "xuyen-viet-chi-quy-do",
+    "stt": "148",
+    "ten_truyen": "Xuyên Việt Chi Quy Đồ",
+    "file": "novels/xuyen-viet-chi-quy-do.json",
+    "chapters": 125,
+    "updatedAt": "2027-01-01T05:39:44.565Z"
+  },
+  "hoang-de-nan-vi": {
+    "slug": "hoang-de-nan-vi",
+    "stt": "149",
+    "ten_truyen": "Hoàng Đế Nan Vi",
+    "file": "novels/hoang-de-nan-vi.json",
+    "chapters": 233,
+    "updatedAt": "2027-01-01T05:50:30.360Z"
+  },
+  "phuong-phi-ly": {
+    "slug": "phuong-phi-ly",
+    "stt": "150",
+    "ten_truyen": "Phượng Phi Ly",
+    "file": "novels/phuong-phi-ly.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T05:50:50.912Z"
+  },
+  "phu-than-dich-dai-thu": {
+    "slug": "phu-than-dich-dai-thu",
+    "stt": "151",
+    "ten_truyen": "Phụ Thân Đích Đại Thụ",
+    "file": "novels/phu-than-dich-dai-thu.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T05:52:49.891Z"
+  },
+  "vinh-kho-hoa-nien": {
+    "slug": "vinh-kho-hoa-nien",
+    "stt": "152",
+    "ten_truyen": "Vinh Khô Hoa Niên",
+    "file": "novels/vinh-kho-hoa-nien.json",
+    "chapters": 42,
+    "updatedAt": "2027-01-01T05:54:22.006Z"
+  },
+  "van-cuoc": {
+    "slug": "van-cuoc",
+    "stt": "153",
+    "ten_truyen": "Ván Cược",
+    "file": "novels/van-cuoc.json",
+    "chapters": 29,
+    "updatedAt": "2027-01-01T05:55:15.801Z"
+  },
+  "sach-dan-tinh-anh": {
+    "slug": "sach-dan-tinh-anh",
+    "stt": "154",
+    "ten_truyen": "Sách Đạn Tinh Anh",
+    "file": "novels/sach-dan-tinh-anh.json",
+    "chapters": 69,
+    "updatedAt": "2027-01-01T05:57:07.882Z"
+  },
+  "hao-moc-vong-thien": {
+    "slug": "hao-moc-vong-thien",
+    "stt": "155",
+    "ten_truyen": "Hảo Mộc Vọng Thiên",
+    "file": "novels/hao-moc-vong-thien.json",
+    "chapters": 102,
+    "updatedAt": "2027-01-01T06:01:31.823Z"
+  },
+  "vo-thanh-tham-xu": {
+    "slug": "vo-thanh-tham-xu",
+    "stt": "156",
+    "ten_truyen": "Vô Thanh Thâm Xử",
+    "file": "novels/vo-thanh-tham-xu.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T06:02:19.313Z"
+  },
+  "quy-thuyet": {
+    "slug": "quy-thuyet",
+    "stt": "157",
+    "ten_truyen": "Quỷ Thuyết",
+    "file": "novels/quy-thuyet.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T06:03:02.072Z"
+  },
+  "xui-xeo-chia-tay-di": {
+    "slug": "xui-xeo-chia-tay-di",
+    "stt": "158",
+    "ten_truyen": "Xui Xẻo, Chia Tay Đi",
+    "file": "novels/xui-xeo-chia-tay-di.json",
+    "chapters": 54,
+    "updatedAt": "2027-01-01T06:04:25.646Z"
+  },
+  "keo-bac-ha": {
+    "slug": "keo-bac-ha",
+    "stt": "159",
+    "ten_truyen": "Kẹo Bạc Hà",
+    "file": "novels/keo-bac-ha.json",
+    "chapters": 22,
+    "updatedAt": "2027-01-01T06:05:03.424Z"
+  },
+  "dich-tu-nan-vi": {
+    "slug": "dich-tu-nan-vi",
+    "stt": "160",
+    "ten_truyen": "Đích Tử Nan Vi",
+    "file": "novels/dich-tu-nan-vi.json",
+    "chapters": 199,
+    "updatedAt": "2027-01-01T06:11:00.715Z"
+  },
+  "bac-si-tam-ly-to-duy": {
+    "slug": "bac-si-tam-ly-to-duy",
+    "stt": "161",
+    "ten_truyen": "Bác Sĩ Tâm Lý Tô Duy",
+    "file": "novels/bac-si-tam-ly-to-duy.json",
+    "chapters": 46,
+    "updatedAt": "2027-01-01T06:12:27.421Z"
+  },
+  "hiep-dinh-30-ngay-lam-gay": {
+    "slug": "hiep-dinh-30-ngay-lam-gay",
+    "stt": "162",
+    "ten_truyen": "Hiệp Định 30 Ngày Làm Gay",
+    "file": "novels/hiep-dinh-30-ngay-lam-gay.json",
+    "chapters": 58,
+    "updatedAt": "2027-01-01T06:13:53.960Z"
+  },
+  "don-gian-yeu-han": {
+    "slug": "don-gian-yeu-han",
+    "stt": "163",
+    "ten_truyen": "Đơn Giản Yêu Hận",
+    "file": "novels/don-gian-yeu-han.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T06:14:07.577Z"
+  },
+  "dai-tru-khong-gian-thuong-dai-hoc": {
+    "slug": "dai-tru-khong-gian-thuong-dai-hoc",
+    "stt": "164",
+    "ten_truyen": "Đái Trứ Không Gian Thượng Đại Học",
+    "file": "novels/dai-tru-khong-gian-thuong-dai-hoc.json",
+    "chapters": 106,
+    "updatedAt": "2027-01-01T06:17:56.070Z"
+  },
+  "tri-ai": {
+    "slug": "tri-ai",
+    "stt": "165",
+    "ten_truyen": "Trì Ái",
+    "file": "novels/tri-ai.json",
+    "chapters": 20,
+    "updatedAt": "2027-01-01T06:18:25.189Z"
+  },
+  "ao-giac": {
+    "slug": "ao-giac",
+    "stt": "166",
+    "ten_truyen": "Ảo Giác",
+    "file": "novels/ao-giac.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T06:18:45.064Z"
+  },
+  "thien-van-online": {
+    "slug": "thien-van-online",
+    "stt": "167",
+    "ten_truyen": "Thiên Vận Online",
+    "file": "novels/thien-van-online.json",
+    "chapters": 64,
+    "updatedAt": "2027-01-01T06:22:08.715Z"
+  },
+  "thap-den-ngam-luoi-dao": {
+    "slug": "thap-den-ngam-luoi-dao",
+    "stt": "168",
+    "ten_truyen": "Thắp Đèn Ngắm Lưỡi Dao",
+    "file": "novels/thap-den-ngam-luoi-dao.json",
+    "chapters": 61,
+    "updatedAt": "2027-01-01T06:23:47.890Z"
+  },
+  "thu-tien-la-benh-tri-duoc": {
+    "slug": "thu-tien-la-benh-tri-duoc",
+    "stt": "169",
+    "ten_truyen": "Thủ Tiện Là Bệnh, Trị Được!",
+    "file": "novels/thu-tien-la-benh-tri-duoc.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T06:24:23.627Z"
+  },
+  "ai-tai-hoa-huong-phieu-tan-thi": {
+    "slug": "ai-tai-hoa-huong-phieu-tan-thi",
+    "stt": "170",
+    "ten_truyen": "Ái Tại Hoa Hương Phiêu Tán Thì",
+    "file": "novels/ai-tai-hoa-huong-phieu-tan-thi.json",
+    "chapters": 21,
+    "updatedAt": "2027-01-01T06:24:54.544Z"
+  },
+  "cam-cung": {
+    "slug": "cam-cung",
+    "stt": "171",
+    "ten_truyen": "Cấm Cung",
+    "file": "novels/cam-cung.json",
+    "chapters": 26,
+    "updatedAt": "2027-01-01T06:25:32.493Z"
+  },
+  "phu-sinh-mong-chi-thuong-hai": {
+    "slug": "phu-sinh-mong-chi-thuong-hai",
+    "stt": "172",
+    "ten_truyen": "Phù Sinh Mộng Chi Thương Hải",
+    "file": "novels/phu-sinh-mong-chi-thuong-hai.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T06:25:46.322Z"
+  },
+  "cau-la-nam-to-van-yeu": {
+    "slug": "cau-la-nam-to-van-yeu",
+    "stt": "173",
+    "ten_truyen": "Cậu Là Nam Tớ Vẫn Yêu",
+    "file": "novels/cau-la-nam-to-van-yeu.json",
+    "chapters": 116,
+    "updatedAt": "2027-01-01T06:28:53.358Z"
+  },
+  "trong-sinh-chi-tieu-gia-bat-ty-hau": {
+    "slug": "trong-sinh-chi-tieu-gia-bat-ty-hau",
+    "stt": "174",
+    "ten_truyen": "Trọng Sinh Chi Tiểu Gia Bất Tý Hậu",
+    "file": "novels/trong-sinh-chi-tieu-gia-bat-ty-hau.json",
+    "chapters": 79,
+    "updatedAt": "2027-01-01T06:30:58.622Z"
+  },
+  "cho-toi-mot-bat-chao": {
+    "slug": "cho-toi-mot-bat-chao",
+    "stt": "175",
+    "ten_truyen": "Cho Tôi Một Bát Cháo",
+    "file": "novels/cho-toi-mot-bat-chao.json",
+    "chapters": 65,
+    "updatedAt": "2027-01-01T06:32:51.035Z"
+  },
+  "sau-con-mua-thay-cau-vong": {
+    "slug": "sau-con-mua-thay-cau-vong",
+    "stt": "176",
+    "ten_truyen": "Sau Cơn Mưa Thấy Cầu Vồng",
+    "file": "novels/sau-con-mua-thay-cau-vong.json",
+    "chapters": 24,
+    "updatedAt": "2027-01-01T06:33:45.150Z"
+  },
+  "mat-the-trong-sinh-chi-tieu-nhan-vat": {
+    "slug": "mat-the-trong-sinh-chi-tieu-nhan-vat",
+    "stt": "177",
+    "ten_truyen": "Mạt Thế Trọng Sinh Chi Tiểu Nhân Vật",
+    "file": "novels/mat-the-trong-sinh-chi-tieu-nhan-vat.json",
+    "chapters": 93,
+    "updatedAt": "2027-01-01T06:36:02.717Z"
+  },
+  "anh-yeu-em": {
+    "slug": "anh-yeu-em",
+    "stt": "178",
+    "ten_truyen": "Anh Yêu Em",
+    "file": "novels/anh-yeu-em.json",
+    "chapters": 40,
+    "updatedAt": "2027-01-01T06:37:01.288Z"
+  },
+  "co-do-khuynh-han": {
+    "slug": "co-do-khuynh-han",
+    "stt": "179",
+    "ten_truyen": "Cố Đô Khuynh Hàn",
+    "file": "novels/co-do-khuynh-han.json",
+    "chapters": 3,
+    "updatedAt": "2027-01-01T06:37:05.518Z"
+  },
+  "di-tim-cung-dien-cat-vang-mong-ao": {
+    "slug": "di-tim-cung-dien-cat-vang-mong-ao",
+    "stt": "180",
+    "ten_truyen": "Đi Tìm Cung Điện Cát Vàng Mộng Ảo",
+    "file": "novels/di-tim-cung-dien-cat-vang-mong-ao.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T06:37:28.872Z"
+  },
+  "tro-ly-nu-vuong-la-cua-tong-giam-doc-cong-ty-ben-canh": {
+    "slug": "tro-ly-nu-vuong-la-cua-tong-giam-doc-cong-ty-ben-canh",
+    "stt": "181",
+    "ten_truyen": "Trợ Lý Nữ Vương Là Của Tổng Giám Đốc Công Ty Bên Cạnh",
+    "file": "novels/tro-ly-nu-vuong-la-cua-tong-giam-doc-cong-ty-ben-canh.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T06:37:38.730Z"
+  },
+  "co-mo-ky-duyen": {
+    "slug": "co-mo-ky-duyen",
+    "stt": "182",
+    "ten_truyen": "Cổ Mộ Kỳ Duyên",
+    "file": "novels/co-mo-ky-duyen.json",
+    "chapters": 41,
+    "updatedAt": "2027-01-01T06:38:41.636Z"
+  },
+  "romeo-vs-romeo": {
+    "slug": "romeo-vs-romeo",
+    "stt": "183",
+    "ten_truyen": "Romeo Vs Romeo",
+    "file": "novels/romeo-vs-romeo.json",
+    "chapters": 18,
+    "updatedAt": "2027-01-01T06:39:16.211Z"
+  },
+  "diem-vuong": {
+    "slug": "diem-vuong",
+    "stt": "184",
+    "ten_truyen": "Diêm Vương",
+    "file": "novels/diem-vuong.json",
+    "chapters": 147,
+    "updatedAt": "2027-01-01T06:42:34.707Z"
+  },
+  "vu-dieu-bay-lop-mang-che": {
+    "slug": "vu-dieu-bay-lop-mang-che",
+    "stt": "185",
+    "ten_truyen": "Vũ Điệu Bảy Lớp Mạng Che",
+    "file": "novels/vu-dieu-bay-lop-mang-che.json",
+    "chapters": 23,
+    "updatedAt": "2027-01-01T06:43:02.078Z"
+  },
+  "hang-ma-thap": {
+    "slug": "hang-ma-thap",
+    "stt": "186",
+    "ten_truyen": "Hàng Ma Tháp",
+    "file": "novels/hang-ma-thap.json",
+    "chapters": 20,
+    "updatedAt": "2027-01-01T06:43:25.498Z"
+  },
+  "ai-la-ai-dich-thuong": {
+    "slug": "ai-la-ai-dich-thuong",
+    "stt": "187",
+    "ten_truyen": "Ai Là Ai Đích Thương",
+    "file": "novels/ai-la-ai-dich-thuong.json",
+    "chapters": 47,
+    "updatedAt": "2027-01-01T06:44:29.424Z"
+  },
+  "ho-moi": {
+    "slug": "ho-moi",
+    "stt": "188",
+    "ten_truyen": "Hổ Môi",
+    "file": "novels/ho-moi.json",
+    "chapters": 5,
+    "updatedAt": "2027-01-01T06:45:04.202Z"
+  },
+  "thap-tam-phan-tu-than": {
+    "slug": "thap-tam-phan-tu-than",
+    "stt": "189",
+    "ten_truyen": "Thập Tam Phân Tử Thần",
+    "file": "novels/thap-tam-phan-tu-than.json",
+    "chapters": 20,
+    "updatedAt": "2027-01-01T06:46:02.008Z"
+  },
+  "yeu-em-duoi-anh-mat-troi": {
+    "slug": "yeu-em-duoi-anh-mat-troi",
+    "stt": "190",
+    "ten_truyen": "Yêu Em Dưới Ánh Mặt Trời",
+    "file": "novels/yeu-em-duoi-anh-mat-troi.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T06:47:28.940Z"
+  },
+  "xuat-gia-nam-nhan": {
+    "slug": "xuat-gia-nam-nhan",
+    "stt": "191",
+    "ten_truyen": "Xuất Giá Nam Nhân",
+    "file": "novels/xuat-gia-nam-nhan.json",
+    "chapters": 25,
+    "updatedAt": "2027-01-01T06:48:15.127Z"
+  },
+  "vu-em-rong-nha-bac-si-ha": {
+    "slug": "vu-em-rong-nha-bac-si-ha",
+    "stt": "192",
+    "ten_truyen": "Vú Em Rồng Nhà Bác Sĩ Hạ",
+    "file": "novels/vu-em-rong-nha-bac-si-ha.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T06:48:40.759Z"
+  },
+  "tieu-my-nhan-kho-nuoi": {
+    "slug": "tieu-my-nhan-kho-nuoi",
+    "stt": "193",
+    "ten_truyen": "Tiểu Mỹ Nhân Khó Nuôi",
+    "file": "novels/tieu-my-nhan-kho-nuoi.json",
+    "chapters": 24,
+    "updatedAt": "2027-01-01T06:49:16.313Z"
+  },
+  "thanh-pho-vo-tan": {
+    "slug": "thanh-pho-vo-tan",
+    "stt": "194",
+    "ten_truyen": "Thành Phố Vô Tận",
+    "file": "novels/thanh-pho-vo-tan.json",
+    "chapters": 69,
+    "updatedAt": "2027-01-01T06:51:16.477Z"
+  },
+  "meo-con-thich-an-ca-lon": {
+    "slug": "meo-con-thich-an-ca-lon",
+    "stt": "195",
+    "ten_truyen": "Mèo Con Thích Ăn Cá Lớn",
+    "file": "novels/meo-con-thich-an-ca-lon.json",
+    "chapters": 3,
+    "updatedAt": "2027-01-01T06:51:22.580Z"
+  },
+  "khoi-dau-cua-hanh-phuc": {
+    "slug": "khoi-dau-cua-hanh-phuc",
+    "stt": "196",
+    "ten_truyen": "Khởi Đầu Của Hạnh Phúc",
+    "file": "novels/khoi-dau-cua-hanh-phuc.json",
+    "chapters": 14,
+    "updatedAt": "2027-01-01T06:51:57.205Z"
+  },
+  "hanh-phuc-giua-nhung-ke-tay": {
+    "slug": "hanh-phuc-giua-nhung-ke-tay",
+    "stt": "197",
+    "ten_truyen": "Hạnh Phúc Giữa Những Kẽ Tay",
+    "file": "novels/hanh-phuc-giua-nhung-ke-tay.json",
+    "chapters": 8,
+    "updatedAt": "2027-01-01T06:52:20.223Z"
+  },
+  "dao-hoa": {
+    "slug": "dao-hoa",
+    "stt": "198",
+    "ten_truyen": "Đào Hoa",
+    "file": "novels/dao-hoa.json",
+    "chapters": 94,
+    "updatedAt": "2027-01-01T06:56:36.610Z"
+  },
+  "tan-tro": {
+    "slug": "tan-tro",
+    "stt": "199",
+    "ten_truyen": "Tàn Tro",
+    "file": "novels/tan-tro.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T06:57:09.715Z"
+  },
+  "khi-cong-tu-gap-thieu-gia": {
+    "slug": "khi-cong-tu-gap-thieu-gia",
+    "stt": "200",
+    "ten_truyen": "Khi Công Tử Gặp Thiếu Gia",
+    "file": "novels/khi-cong-tu-gap-thieu-gia.json",
+    "chapters": 34,
+    "updatedAt": "2027-01-01T06:58:54.460Z"
+  },
+  "gap-dai-than-ngay-luc-khong-mang-giay-ve-sinh": {
+    "slug": "gap-dai-than-ngay-luc-khong-mang-giay-ve-sinh",
+    "stt": "201",
+    "ten_truyen": "Gặp Đại Thần Ngay Lúc Không Mang Giấy Vệ Sinh",
+    "file": "novels/gap-dai-than-ngay-luc-khong-mang-giay-ve-sinh.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T06:59:22.218Z"
+  },
+  "thang-may": {
+    "slug": "thang-may",
+    "stt": "202",
+    "ten_truyen": "Thang Máy",
+    "file": "novels/thang-may.json",
+    "chapters": 14,
+    "updatedAt": "2027-01-01T06:59:54.166Z"
+  },
+  "neu-nhu-yeu": {
+    "slug": "neu-nhu-yeu",
+    "stt": "203",
+    "ten_truyen": "Nếu Như Yêu",
+    "file": "novels/neu-nhu-yeu.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T07:00:25.045Z"
+  },
+  "sung-nhi-bat-cu-cung-chieu-nguoi-khong-du": {
+    "slug": "sung-nhi-bat-cu-cung-chieu-nguoi-khong-du",
+    "stt": "204",
+    "ten_truyen": "Sủng Nhĩ Bát Cú (Cưng Chiều Ngươi Không Đủ)",
+    "file": "novels/sung-nhi-bat-cu-cung-chieu-nguoi-khong-du.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T07:02:34.420Z"
+  },
+  "lao-tu-muon-tu-chuc": {
+    "slug": "lao-tu-muon-tu-chuc",
+    "stt": "205",
+    "ten_truyen": "Lão Tử Muốn Từ Chức",
+    "file": "novels/lao-tu-muon-tu-chuc.json",
+    "chapters": 17,
+    "updatedAt": "2027-01-01T07:03:20.464Z"
+  },
+  "hu-moc-sung-dong-luong": {
+    "slug": "hu-moc-sung-dong-luong",
+    "stt": "206",
+    "ten_truyen": "Hủ Mộc Sung Đống Lương",
+    "file": "novels/hu-moc-sung-dong-luong.json",
+    "chapters": 90,
+    "updatedAt": "2027-01-01T07:07:13.171Z"
+  },
+  "sau-khi-gap-mat": {
+    "slug": "sau-khi-gap-mat",
+    "stt": "207",
+    "ten_truyen": "Sau Khi Gặp Mặt",
+    "file": "novels/sau-khi-gap-mat.json",
+    "chapters": 46,
+    "updatedAt": "2027-01-01T07:09:11.161Z"
+  },
+  "than-tien-yeu-quy-he-liet": {
+    "slug": "than-tien-yeu-quy-he-liet",
+    "stt": "208",
+    "ten_truyen": "Thần Tiên Yêu Quỷ Hệ Liệt",
+    "file": "novels/than-tien-yeu-quy-he-liet.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T07:09:49.798Z"
+  },
+  "cau-dap-thanh-gian": {
+    "slug": "cau-dap-thanh-gian",
+    "stt": "209",
+    "ten_truyen": "Câu Đáp Thành Gian",
+    "file": "novels/cau-dap-thanh-gian.json",
+    "chapters": 19,
+    "updatedAt": "2027-01-01T07:10:39.882Z"
+  },
+  "co-mot-ten-mat-than-khep-kin-yeu-em": {
+    "slug": "co-mot-ten-mat-than-khep-kin-yeu-em",
+    "stt": "210",
+    "ten_truyen": "Có Một Tên Mặt Than Khép Kín Yêu Em",
+    "file": "novels/co-mot-ten-mat-than-khep-kin-yeu-em.json",
+    "chapters": 17,
+    "updatedAt": "2027-01-01T07:11:35.217Z"
+  },
+  "tien-the-kim-sinh-he-liet": {
+    "slug": "tien-the-kim-sinh-he-liet",
+    "stt": "211",
+    "ten_truyen": "Tiền Thế Kim Sinh Hệ Liệt",
+    "file": "novels/tien-the-kim-sinh-he-liet.json",
+    "chapters": 31,
+    "updatedAt": "2027-01-01T07:12:33.432Z"
+  },
+  "suu-hoang": {
+    "slug": "suu-hoang",
+    "stt": "212",
+    "ten_truyen": "Sửu Hoàng",
+    "file": "novels/suu-hoang.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T07:14:00.630Z"
+  },
+  "hao-nhan-nan-vi": {
+    "slug": "hao-nhan-nan-vi",
+    "stt": "213",
+    "ten_truyen": "Hảo Nhân Nan Vi",
+    "file": "novels/hao-nhan-nan-vi.json",
+    "chapters": 22,
+    "updatedAt": "2027-01-01T07:14:57.274Z"
+  },
+  "nay-nhung-phong-hoa-tuyet-nguyet": {
+    "slug": "nay-nhung-phong-hoa-tuyet-nguyet",
+    "stt": "214",
+    "ten_truyen": "Này Những Phong Hoa Tuyết Nguyệt",
+    "file": "novels/nay-nhung-phong-hoa-tuyet-nguyet.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T07:15:29.622Z"
+  },
+  "diep-gia": {
+    "slug": "diep-gia",
+    "stt": "215",
+    "ten_truyen": "Diệp Gia",
+    "file": "novels/diep-gia.json",
+    "chapters": 19,
+    "updatedAt": "2027-01-01T07:16:14.818Z"
+  },
+  "hac-sac-cam-doan-he-liet": {
+    "slug": "hac-sac-cam-doan-he-liet",
+    "stt": "216",
+    "ten_truyen": "Hắc Sắc Cấm Đoạn Hệ Liệt",
+    "file": "novels/hac-sac-cam-doan-he-liet.json",
+    "chapters": 5,
+    "updatedAt": "2027-01-01T07:16:27.741Z"
+  },
+  "cau-chuyen-cua-tieu-ngan-va-tieu-lam": {
+    "slug": "cau-chuyen-cua-tieu-ngan-va-tieu-lam",
+    "stt": "217",
+    "ten_truyen": "Câu Chuyện Của Tiểu Ngân Và Tiểu Lam",
+    "file": "novels/cau-chuyen-cua-tieu-ngan-va-tieu-lam.json",
+    "chapters": 17,
+    "updatedAt": "2027-01-01T07:17:02.246Z"
+  },
+  "nhan-do-thuy-nhu-tinh": {
+    "slug": "nhan-do-thuy-nhu-tinh",
+    "stt": "218",
+    "ten_truyen": "Nhan Độ Thủy Nhu Tinh",
+    "file": "novels/nhan-do-thuy-nhu-tinh.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T07:17:30.308Z"
+  },
+  "yeu-em-59-mieu": {
+    "slug": "yeu-em-59-mieu",
+    "stt": "219",
+    "ten_truyen": "Yêu Em 59 Miễu",
+    "file": "novels/yeu-em-59-mieu.json",
+    "chapters": 69,
+    "updatedAt": "2027-01-01T07:20:36.071Z"
+  },
+  "lang-nha": {
+    "slug": "lang-nha",
+    "stt": "220",
+    "ten_truyen": "Lang Nha",
+    "file": "novels/lang-nha.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T07:20:56.395Z"
+  },
+  "the-gioi-chi-gia": {
+    "slug": "the-gioi-chi-gia",
+    "stt": "221",
+    "ten_truyen": "Thế Giới Chi Giá",
+    "file": "novels/the-gioi-chi-gia.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T07:22:10.812Z"
+  },
+  "tieu-de-de-cua-hoang-de": {
+    "slug": "tieu-de-de-cua-hoang-de",
+    "stt": "222",
+    "ten_truyen": "Tiểu \"Đệ Đệ\" Của Hoàng Đế",
+    "file": "novels/tieu-de-de-cua-hoang-de.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T07:23:42.707Z"
+  },
+  "tieu-quy-mo-chien-tranh": {
+    "slug": "tieu-quy-mo-chien-tranh",
+    "stt": "223",
+    "ten_truyen": "Tiểu Quy Mô Chiến Tranh",
+    "file": "novels/tieu-quy-mo-chien-tranh.json",
+    "chapters": 22,
+    "updatedAt": "2027-01-01T07:24:35.977Z"
+  },
+  "tinh-yeu-vuon-truong-cua-to-kim-lam": {
+    "slug": "tinh-yeu-vuon-truong-cua-to-kim-lam",
+    "stt": "224",
+    "ten_truyen": "Tình Yêu Vườn Trường Của Tô Kim Lâm",
+    "file": "novels/tinh-yeu-vuon-truong-cua-to-kim-lam.json",
+    "chapters": 19,
+    "updatedAt": "2027-01-01T07:25:16.830Z"
+  },
+  "dung-noi-hoang-de-vo-tinh": {
+    "slug": "dung-noi-hoang-de-vo-tinh",
+    "stt": "225",
+    "ten_truyen": "Đừng Nói Hoàng Đế Vô Tình",
+    "file": "novels/dung-noi-hoang-de-vo-tinh.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T07:25:39.937Z"
+  },
+  "quan-ca-phe-xy": {
+    "slug": "quan-ca-phe-xy",
+    "stt": "226",
+    "ten_truyen": "Quán Cà Phê XY",
+    "file": "novels/quan-ca-phe-xy.json",
+    "chapters": 24,
+    "updatedAt": "2027-01-01T07:26:41.639Z"
+  },
+  "mua-he-cua-diep-xuyen": {
+    "slug": "mua-he-cua-diep-xuyen",
+    "stt": "227",
+    "ten_truyen": "Mùa Hè Của Diệp Xuyên",
+    "file": "novels/mua-he-cua-diep-xuyen.json",
+    "chapters": 85,
+    "updatedAt": "2027-01-01T07:30:49.653Z"
+  },
+  "diem-luyen-tan-dong": {
+    "slug": "diem-luyen-tan-dong",
+    "stt": "228",
+    "ten_truyen": "Diễm Luyến Tàn Đồng",
+    "file": "novels/diem-luyen-tan-dong.json",
+    "chapters": 44,
+    "updatedAt": "2027-01-01T07:34:22.345Z"
+  },
+  "dan-vu-thuong-than": {
+    "slug": "dan-vu-thuong-than",
+    "stt": "229",
+    "ten_truyen": "Đan Vu Thưởng Thân",
+    "file": "novels/dan-vu-thuong-than.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T07:34:45.637Z"
+  },
+  "dap-tuyet-tam-mai": {
+    "slug": "dap-tuyet-tam-mai",
+    "stt": "230",
+    "ten_truyen": "Đạp Tuyết Tầm Mai",
+    "file": "novels/dap-tuyet-tam-mai.json",
+    "chapters": 14,
+    "updatedAt": "2027-01-01T07:36:08.404Z"
+  },
+  "ach-ba": {
+    "slug": "ach-ba",
+    "stt": "231",
+    "ten_truyen": "Ách Ba",
+    "file": "novels/ach-ba.json",
+    "chapters": 19,
+    "updatedAt": "2027-01-01T07:36:48.319Z"
+  },
+  "boi-gia": {
+    "slug": "boi-gia",
+    "stt": "232",
+    "ten_truyen": "Bồi Giá",
+    "file": "novels/boi-gia.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T07:38:09.363Z"
+  },
+  "kim-nhat-kim-sinh": {
+    "slug": "kim-nhat-kim-sinh",
+    "stt": "233",
+    "ten_truyen": "Kim Nhật Kim Sinh",
+    "file": "novels/kim-nhat-kim-sinh.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T07:38:51.228Z"
+  },
+  "la-bai-cuoi-cung": {
+    "slug": "la-bai-cuoi-cung",
+    "stt": "234",
+    "ten_truyen": "Lá Bài Cuối Cùng",
+    "file": "novels/la-bai-cuoi-cung.json",
+    "chapters": 111,
+    "updatedAt": "2027-01-01T07:41:50.957Z"
+  },
+  "nhap-hi": {
+    "slug": "nhap-hi",
+    "stt": "235",
+    "ten_truyen": "Nhập Hí",
+    "file": "novels/nhap-hi.json",
+    "chapters": 81,
+    "updatedAt": "2027-01-01T07:43:45.394Z"
+  },
+  "ho-gia": {
+    "slug": "ho-gia",
+    "stt": "236",
+    "ten_truyen": "Hồ Giá",
+    "file": "novels/ho-gia.json",
+    "chapters": 87,
+    "updatedAt": "2027-01-01T07:45:39.913Z"
+  },
+  "15p-7h-6sm-dich-co-su-dai-tap": {
+    "slug": "15p-7h-6sm-dich-co-su-dai-tap",
+    "stt": "237",
+    "ten_truyen": "15P, 7H, 6SM Đích Cố Sự Đại Tập",
+    "file": "novels/15p-7h-6sm-dich-co-su-dai-tap.json",
+    "chapters": 3,
+    "updatedAt": "2027-01-01T07:45:45.031Z"
+  },
+  "tien-gioi-tau-tu-pham": {
+    "slug": "tien-gioi-tau-tu-pham",
+    "stt": "238",
+    "ten_truyen": "Tiên Giới Tẩu Tư Phạm",
+    "file": "novels/tien-gioi-tau-tu-pham.json",
+    "chapters": 119,
+    "updatedAt": "2027-01-01T07:48:28.684Z"
+  },
+  "trong-sinh-chi-dai-gioi": {
+    "slug": "trong-sinh-chi-dai-gioi",
+    "stt": "239",
+    "ten_truyen": "Trọng Sinh Chi Đại Giới",
+    "file": "novels/trong-sinh-chi-dai-gioi.json",
+    "chapters": 87,
+    "updatedAt": "2027-01-01T07:50:17.177Z"
+  },
+  "em-khong-biet": {
+    "slug": "em-khong-biet",
+    "stt": "240",
+    "ten_truyen": "Em Không Biết",
+    "file": "novels/em-khong-biet.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T07:50:28.288Z"
+  },
+  "toan-thu-do-de-quoc-deu-biet-tuong-quan-muon-ly-hon": {
+    "slug": "toan-thu-do-de-quoc-deu-biet-tuong-quan-muon-ly-hon",
+    "stt": "241",
+    "ten_truyen": "Toàn Thủ Đô Đế Quốc Đều Biết Tướng Quân Muốn Ly Hôn",
+    "file": "novels/toan-thu-do-de-quoc-deu-biet-tuong-quan-muon-ly-hon.json",
+    "chapters": 84,
+    "updatedAt": "2027-01-01T07:52:10.065Z"
+  },
+  "ngo-ma": {
+    "slug": "ngo-ma",
+    "stt": "242",
+    "ten_truyen": "Ngộ Ma",
+    "file": "novels/ngo-ma.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T07:52:48.090Z"
+  },
+  "nhat-the-chi-nay-mot-lan-luyen-ai": {
+    "slug": "nhat-the-chi-nay-mot-lan-luyen-ai",
+    "stt": "243",
+    "ten_truyen": "Nhất Thế Chỉ Này Một Lần Luyến Ái",
+    "file": "novels/nhat-the-chi-nay-mot-lan-luyen-ai.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T07:53:05.570Z"
+  },
+  "thien-hang-yeu-nghiet": {
+    "slug": "thien-hang-yeu-nghiet",
+    "stt": "244",
+    "ten_truyen": "Thiên Hàng Yêu Nghiệt",
+    "file": "novels/thien-hang-yeu-nghiet.json",
+    "chapters": 58,
+    "updatedAt": "2027-01-01T07:54:09.188Z"
+  },
+  "tinh-phi-dac-di": {
+    "slug": "tinh-phi-dac-di",
+    "stt": "245",
+    "ten_truyen": "Tình Phi Đắc Dĩ",
+    "file": "novels/tinh-phi-dac-di.json",
+    "chapters": 110,
+    "updatedAt": "2027-01-01T07:56:15.092Z"
+  },
+  "thau-tam-tieu-xa-tien": {
+    "slug": "thau-tam-tieu-xa-tien",
+    "stt": "246",
+    "ten_truyen": "Thâu Tâm Tiểu Xà Tiên",
+    "file": "novels/thau-tam-tieu-xa-tien.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T07:56:27.757Z"
+  },
+  "tinh-linh-tren-vai-da-thu": {
+    "slug": "tinh-linh-tren-vai-da-thu",
+    "stt": "247",
+    "ten_truyen": "Tinh Linh Trên Vai Dã Thú",
+    "file": "novels/tinh-linh-tren-vai-da-thu.json",
+    "chapters": 63,
+    "updatedAt": "2027-01-01T07:57:40.043Z"
+  },
+  "tu-tieu-tam-bien-tieu-thu": {
+    "slug": "tu-tieu-tam-bien-tieu-thu",
+    "stt": "248",
+    "ten_truyen": "Từ Tiểu Tam Biến Tiểu Thụ",
+    "file": "novels/tu-tieu-tam-bien-tieu-thu.json",
+    "chapters": 63,
+    "updatedAt": "2027-01-01T08:00:02.203Z"
+  },
+  "vong-du-chi-gia-huu-quai-sung": {
+    "slug": "vong-du-chi-gia-huu-quai-sung",
+    "stt": "249",
+    "ten_truyen": "Võng Du Chi Gia Hữu Quai Sủng",
+    "file": "novels/vong-du-chi-gia-huu-quai-sung.json",
+    "chapters": 80,
+    "updatedAt": "2027-01-01T08:03:27.714Z"
+  },
+  "xuyen-viet-thanh-than-dieu": {
+    "slug": "xuyen-viet-thanh-than-dieu",
+    "stt": "250",
+    "ten_truyen": "Xuyên Việt Thành Thần Điêu",
+    "file": "novels/xuyen-viet-thanh-than-dieu.json",
+    "chapters": 63,
+    "updatedAt": "2027-01-01T08:05:19.789Z"
+  },
+  "hy-lap-dong-kinh-than-thoai": {
+    "slug": "hy-lap-dong-kinh-than-thoai",
+    "stt": "251",
+    "ten_truyen": "Hy Lạp Động Kinh Thần Thoại",
+    "file": "novels/hy-lap-dong-kinh-than-thoai.json",
+    "chapters": 85,
+    "updatedAt": "2027-01-01T08:08:34.981Z"
+  },
+  "tai-the-vi-xa": {
+    "slug": "tai-the-vi-xa",
+    "stt": "252",
+    "ten_truyen": "Tái Thế Vi Xà",
+    "file": "novels/tai-the-vi-xa.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T08:09:11.627Z"
+  },
+  "meo-tinh-nha-ta": {
+    "slug": "meo-tinh-nha-ta",
+    "stt": "253",
+    "ten_truyen": "Mèo Tinh Nhà Ta",
+    "file": "novels/meo-tinh-nha-ta.json",
+    "chapters": 60,
+    "updatedAt": "2027-01-01T08:11:24.879Z"
+  },
+  "cat-mong-tay-cho-cu-meo": {
+    "slug": "cat-mong-tay-cho-cu-meo",
+    "stt": "254",
+    "ten_truyen": "Cắt Móng Tay Cho Cú Mèo",
+    "file": "novels/cat-mong-tay-cho-cu-meo.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T08:11:39.707Z"
+  },
+  "dai-minh-tinh-va-tho-san-anh": {
+    "slug": "dai-minh-tinh-va-tho-san-anh",
+    "stt": "255",
+    "ten_truyen": "Đại Minh Tinh Và Thợ Săn Ảnh",
+    "file": "novels/dai-minh-tinh-va-tho-san-anh.json",
+    "chapters": 31,
+    "updatedAt": "2027-01-01T08:12:16.151Z"
+  },
+  "so-tieu": {
+    "slug": "so-tieu",
+    "stt": "256",
+    "ten_truyen": "Sở Tiêu",
+    "file": "novels/so-tieu.json",
+    "chapters": 20,
+    "updatedAt": "2027-01-01T08:12:40.079Z"
+  },
+  "the-than-tinh-lang": {
+    "slug": "the-than-tinh-lang",
+    "stt": "257",
+    "ten_truyen": "Thế Thân Tình Lang",
+    "file": "novels/the-than-tinh-lang.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T08:12:52.757Z"
+  },
+  "thien-kim-bat-hoan": {
+    "slug": "thien-kim-bat-hoan",
+    "stt": "258",
+    "ten_truyen": "Thiên Kim Bất Hoán",
+    "file": "novels/thien-kim-bat-hoan.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T08:13:07.262Z"
+  },
+  "tinh-me-phap-lan-tay": {
+    "slug": "tinh-me-phap-lan-tay",
+    "stt": "259",
+    "ten_truyen": "Tình Mê Pháp Lan Tây",
+    "file": "novels/tinh-me-phap-lan-tay.json",
+    "chapters": 116,
+    "updatedAt": "2027-01-01T08:15:14.977Z"
+  },
+  "tinh-an-online": {
+    "slug": "tinh-an-online",
+    "stt": "260",
+    "ten_truyen": "Tinh Ấn Online",
+    "file": "novels/tinh-an-online.json",
+    "chapters": 23,
+    "updatedAt": "2027-01-01T08:15:44.878Z"
+  },
+  "y-sinh-the-gia": {
+    "slug": "y-sinh-the-gia",
+    "stt": "261",
+    "ten_truyen": "Y Sinh Thế Gia",
+    "file": "novels/y-sinh-the-gia.json",
+    "chapters": 78,
+    "updatedAt": "2027-01-01T08:17:17.425Z"
+  },
+  "trung-sinh-chi-cuu-trien": {
+    "slug": "trung-sinh-chi-cuu-trien",
+    "stt": "262",
+    "ten_truyen": "Trùng Sinh Chi Cưu Triền",
+    "file": "novels/trung-sinh-chi-cuu-trien.json",
+    "chapters": 68,
+    "updatedAt": "2027-01-01T08:18:36.512Z"
+  },
+  "xuyen-viet-cu-nhan-quoc-do": {
+    "slug": "xuyen-viet-cu-nhan-quoc-do",
+    "stt": "263",
+    "ten_truyen": "Xuyên Việt Cự Nhân Quốc Độ",
+    "file": "novels/xuyen-viet-cu-nhan-quoc-do.json",
+    "chapters": 28,
+    "updatedAt": "2027-01-01T08:19:09.640Z"
+  },
+  "vong-bay-nguoi": {
+    "slug": "vong-bay-nguoi",
+    "stt": "264",
+    "ten_truyen": "Vòng Bảy Người",
+    "file": "novels/vong-bay-nguoi.json",
+    "chapters": 56,
+    "updatedAt": "2027-01-01T08:20:16.461Z"
+  },
+  "tra-cong-hoan-luong-ky": {
+    "slug": "tra-cong-hoan-luong-ky",
+    "stt": "265",
+    "ten_truyen": "Tra Công Hoàn Lương Ký",
+    "file": "novels/tra-cong-hoan-luong-ky.json",
+    "chapters": 53,
+    "updatedAt": "2027-01-01T08:21:18.926Z"
+  },
+  "thien-nien-le": {
+    "slug": "thien-nien-le",
+    "stt": "266",
+    "ten_truyen": "Thiên Niên Lệ",
+    "file": "novels/thien-nien-le.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T08:21:31.644Z"
+  },
+  "tong-giam-doc-va-anh-chang-mo-khoa": {
+    "slug": "tong-giam-doc-va-anh-chang-mo-khoa",
+    "stt": "267",
+    "ten_truyen": "Tổng Giám Đốc Và Anh Chàng Mở Khóa",
+    "file": "novels/tong-giam-doc-va-anh-chang-mo-khoa.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T08:21:43.511Z"
+  },
+  "nuoi-anh-la-hoa": {
+    "slug": "nuoi-anh-la-hoa",
+    "stt": "268",
+    "ten_truyen": "Nuôi Anh Là Họa",
+    "file": "novels/nuoi-anh-la-hoa.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T08:21:54.991Z"
+  },
+  "phu-quang": {
+    "slug": "phu-quang",
+    "stt": "269",
+    "ten_truyen": "Phù Quang",
+    "file": "novels/phu-quang.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T08:22:06.798Z"
+  },
+  "si-tam-tuyet-doi": {
+    "slug": "si-tam-tuyet-doi",
+    "stt": "270",
+    "ten_truyen": "Si Tâm Tuyệt Đối",
+    "file": "novels/si-tam-tuyet-doi.json",
+    "chapters": 24,
+    "updatedAt": "2027-01-01T08:22:38.815Z"
+  },
+  "thai-tu-dien-khung-u-am-va-be-thu-dong-mem-mai": {
+    "slug": "thai-tu-dien-khung-u-am-va-be-thu-dong-mem-mai",
+    "stt": "271",
+    "ten_truyen": "Thái Tử Điên Khùng U Ám Và Bé Thư Đồng Mềm Mại",
+    "file": "novels/thai-tu-dien-khung-u-am-va-be-thu-dong-mem-mai.json",
+    "chapters": 48,
+    "updatedAt": "2027-01-01T08:23:30.722Z"
+  },
+  "nhan-vat-qua-duong-lai-bi-them-dien-bien-roi": {
+    "slug": "nhan-vat-qua-duong-lai-bi-them-dien-bien-roi",
+    "stt": "272",
+    "ten_truyen": "Nhân Vật Qua Đường Lại Bị Thêm Diễn Biến Rồi",
+    "file": "novels/nhan-vat-qua-duong-lai-bi-them-dien-bien-roi.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T08:23:45.520Z"
+  },
+  "yeu-tham-tinh-dich-nhi-nguyet-truc": {
+    "slug": "yeu-tham-tinh-dich-nhi-nguyet-truc",
+    "stt": "273",
+    "ten_truyen": "Yêu Thầm Tình Địch - Nhị Nguyệt Trúc",
+    "file": "novels/yeu-tham-tinh-dich-nhi-nguyet-truc.json",
+    "chapters": 82,
+    "updatedAt": "2027-01-01T08:25:18.604Z"
+  },
+  "mang-theo-nam-than-xuyen-ve-thap-nien-60": {
+    "slug": "mang-theo-nam-than-xuyen-ve-thap-nien-60",
+    "stt": "274",
+    "ten_truyen": "Mang Theo Nam Thần Xuyên Về Thập Niên 60",
+    "file": "novels/mang-theo-nam-than-xuyen-ve-thap-nien-60.json",
+    "chapters": 231,
+    "updatedAt": "2027-01-01T08:29:43.360Z"
+  },
+  "tro-ve-20-nam-truoc-nhan-nuoi-chinh-minh": {
+    "slug": "tro-ve-20-nam-truoc-nhan-nuoi-chinh-minh",
+    "stt": "275",
+    "ten_truyen": "Trở Về 20 Năm Trước Nhận Nuôi Chính Mình",
+    "file": "novels/tro-ve-20-nam-truoc-nhan-nuoi-chinh-minh.json",
+    "chapters": 102,
+    "updatedAt": "2027-01-01T08:31:44.099Z"
+  },
+  "mang-thai-voi-tu-lenh-cap-s": {
+    "slug": "mang-thai-voi-tu-lenh-cap-s",
+    "stt": "276",
+    "ten_truyen": "Mang Thai Với Tư Lệnh Cấp S",
+    "file": "novels/mang-thai-voi-tu-lenh-cap-s.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T08:32:00.757Z"
+  },
+  "hoc-than-tau-hai-online-nuoi-chet-toi": {
+    "slug": "hoc-than-tau-hai-online-nuoi-chet-toi",
+    "stt": "277",
+    "ten_truyen": "Học Thần Tấu Hài, Online Nuôi Chết Tôi",
+    "file": "novels/hoc-than-tau-hai-online-nuoi-chet-toi.json",
+    "chapters": 73,
+    "updatedAt": "2027-01-01T08:33:29.345Z"
+  },
+  "trai-tim-chung-so-ho-khau": {
+    "slug": "trai-tim-chung-so-ho-khau",
+    "stt": "278",
+    "ten_truyen": "Trái Tim Chung Sổ Hộ Khẩu",
+    "file": "novels/trai-tim-chung-so-ho-khau.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T08:33:42.000Z"
+  },
+  "tro-ve-khoanh-khac-bao-quan-cuong-doat": {
+    "slug": "tro-ve-khoanh-khac-bao-quan-cuong-doat",
+    "stt": "279",
+    "ten_truyen": "Trở Về Khoảnh Khắc Bạo Quân Cưỡng Đoạt",
+    "file": "novels/tro-ve-khoanh-khac-bao-quan-cuong-doat.json",
+    "chapters": 84,
+    "updatedAt": "2027-01-01T08:35:17.623Z"
+  },
+  "ca-nha-phao-hoi-di-theo-tieng-long-an-dua": {
+    "slug": "ca-nha-phao-hoi-di-theo-tieng-long-an-dua",
+    "stt": "280",
+    "ten_truyen": "Cả Nhà Pháo Hôi Đi Theo Tiếng Lòng Ăn Dưa",
+    "file": "novels/ca-nha-phao-hoi-di-theo-tieng-long-an-dua.json",
+    "chapters": 115,
+    "updatedAt": "2027-01-01T08:37:30.143Z"
+  },
+  "no-tinh-khong-tra": {
+    "slug": "no-tinh-khong-tra",
+    "stt": "281",
+    "ten_truyen": "Nợ Tình Không Trả",
+    "file": "novels/no-tinh-khong-tra.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T08:37:39.359Z"
+  },
+  "chuyen-thuyen-cua-chung-ta": {
+    "slug": "chuyen-thuyen-cua-chung-ta",
+    "stt": "282",
+    "ten_truyen": "Chuyện Thuyền Của Chúng Ta",
+    "file": "novels/chuyen-thuyen-cua-chung-ta.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T08:37:51.627Z"
+  },
+  "van-phong-ly-hon-yeu-quai": {
+    "slug": "van-phong-ly-hon-yeu-quai",
+    "stt": "283",
+    "ten_truyen": "Văn Phòng Ly Hôn Yêu Quái",
+    "file": "novels/van-phong-ly-hon-yeu-quai.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T08:38:49.963Z"
+  },
+  "thiet-lap-phan-dien-kho-ma-khong-sup-do": {
+    "slug": "thiet-lap-phan-dien-kho-ma-khong-sup-do",
+    "stt": "284",
+    "ten_truyen": "Thiết Lập Phản Diện Khó Mà Không Sụp Đổ",
+    "file": "novels/thiet-lap-phan-dien-kho-ma-khong-sup-do.json",
+    "chapters": 178,
+    "updatedAt": "2027-01-01T08:42:22.458Z"
+  },
+  "sau-khi-gia-chet-thoat-than-ta-lai-tro-ve-roi": {
+    "slug": "sau-khi-gia-chet-thoat-than-ta-lai-tro-ve-roi",
+    "stt": "285",
+    "ten_truyen": "Sau Khi Giả Chết Thoát Thân, Ta Lại Trở Về Rồi",
+    "file": "novels/sau-khi-gia-chet-thoat-than-ta-lai-tro-ve-roi.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T08:42:36.829Z"
+  },
+  "xuyen-thu-chi-ba-ai-nam-phoi": {
+    "slug": "xuyen-thu-chi-ba-ai-nam-phoi",
+    "stt": "286",
+    "ten_truyen": "Xuyên Thư Chi Bá Ái Nam Phối",
+    "file": "novels/xuyen-thu-chi-ba-ai-nam-phoi.json",
+    "chapters": 899,
+    "updatedAt": "2027-01-01T09:00:33.175Z"
+  },
+  "thua-tuong-da-mo-uoc-tram-tu-lau": {
+    "slug": "thua-tuong-da-mo-uoc-tram-tu-lau",
+    "stt": "287",
+    "ten_truyen": "Thừa Tướng Đã Mơ Ước Trẫm Từ Lâu",
+    "file": "novels/thua-tuong-da-mo-uoc-tram-tu-lau.json",
+    "chapters": 77,
+    "updatedAt": "2027-01-01T09:02:03.560Z"
+  },
+  "lua-sa-bat-nhuong-tran": {
+    "slug": "lua-sa-bat-nhuong-tran",
+    "stt": "288",
+    "ten_truyen": "Lửa Sa - Bất Nhượng Trần",
+    "file": "novels/lua-sa-bat-nhuong-tran.json",
+    "chapters": 133,
+    "updatedAt": "2027-01-01T09:04:31.474Z"
+  },
+  "sau-khi-ga-thay-cho-thuong-tuong-alpha-dang-hon-me": {
+    "slug": "sau-khi-ga-thay-cho-thuong-tuong-alpha-dang-hon-me",
+    "stt": "289",
+    "ten_truyen": "Sau Khi Gả Thay Cho Thượng Tướng Alpha Đang Hôn Mê",
+    "file": "novels/sau-khi-ga-thay-cho-thuong-tuong-alpha-dang-hon-me.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T09:04:47.129Z"
+  },
+  "thieu-gia-benh-tat-van-nguoi-ghet-khong-tranh-nua": {
+    "slug": "thieu-gia-benh-tat-van-nguoi-ghet-khong-tranh-nua",
+    "stt": "290",
+    "ten_truyen": "Thiếu Gia Bệnh Tật Vạn Người Ghét Không Tranh Nữa",
+    "file": "novels/thieu-gia-benh-tat-van-nguoi-ghet-khong-tranh-nua.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T09:05:03.846Z"
+  },
+  "khoai-xuyen-chi-cu-to-phao-hoi": {
+    "slug": "khoai-xuyen-chi-cu-to-phao-hoi",
+    "stt": "291",
+    "ten_truyen": "Khoái Xuyên Chi Cự Tố Pháo Hôi",
+    "file": "novels/khoai-xuyen-chi-cu-to-phao-hoi.json",
+    "chapters": 808,
+    "updatedAt": "2027-01-01T09:20:45.569Z"
+  },
+  "kiem-tu-xuyen-thanh-cau-am-dang-thuong-nha-hao-mon": {
+    "slug": "kiem-tu-xuyen-thanh-cau-am-dang-thuong-nha-hao-mon",
+    "stt": "292",
+    "ten_truyen": "Kiếm Tu Xuyên Thành Cậu Ấm Đáng Thương Nhà Hào Môn",
+    "file": "novels/kiem-tu-xuyen-thanh-cau-am-dang-thuong-nha-hao-mon.json",
+    "chapters": 101,
+    "updatedAt": "2027-01-01T09:23:34.030Z"
+  },
+  "hong-tran-nhat-sa-dieu-xuan-phong-dao": {
+    "slug": "hong-tran-nhat-sa-dieu-xuan-phong-dao",
+    "stt": "293",
+    "ten_truyen": "Hồng Trần Nhất Sa Điêu - Xuân Phong Dao",
+    "file": "novels/hong-tran-nhat-sa-dieu-xuan-phong-dao.json",
+    "chapters": 141,
+    "updatedAt": "2027-01-01T09:26:22.353Z"
+  },
+  "duoi-bao-tuyet-ro-rang-la-cai-bay-du-ke-dien": {
+    "slug": "duoi-bao-tuyet-ro-rang-la-cai-bay-du-ke-dien",
+    "stt": "294",
+    "ten_truyen": "Đuôi Báo Tuyết? Rõ Ràng Là Cái Bẫy Dụ Kẻ Điên",
+    "file": "novels/duoi-bao-tuyet-ro-rang-la-cai-bay-du-ke-dien.json",
+    "chapters": 330,
+    "updatedAt": "2027-01-01T09:37:39.218Z"
+  },
+  "nam-phu-sau-nang-tinh-cam-giac-ngo": {
+    "slug": "nam-phu-sau-nang-tinh-cam-giac-ngo",
+    "stt": "295",
+    "ten_truyen": "Nam Phụ Sâu Nặng Tình Cảm Giác Ngộ",
+    "file": "novels/nam-phu-sau-nang-tinh-cam-giac-ngo.json",
+    "chapters": 40,
+    "updatedAt": "2027-01-01T09:38:24.707Z"
+  },
+  "xuyen-vao-di-anh-nguoi-chong-da-mat-cua-omega-o-goa": {
+    "slug": "xuyen-vao-di-anh-nguoi-chong-da-mat-cua-omega-o-goa",
+    "stt": "296",
+    "ten_truyen": "Xuyên Vào Di Ảnh Người Chồng Đã Mất Của Omega Ở Goá",
+    "file": "novels/xuyen-vao-di-anh-nguoi-chong-da-mat-cua-omega-o-goa.json",
+    "chapters": 90,
+    "updatedAt": "2027-01-01T09:41:37.157Z"
+  },
+  "ke-bi-van-nguoi-ghet-sao-lai-thanh-van-nguoi-me-roi": {
+    "slug": "ke-bi-van-nguoi-ghet-sao-lai-thanh-van-nguoi-me-roi",
+    "stt": "297",
+    "ten_truyen": "Kẻ Bị Vạn Người Ghét Sao Lại Thành Vạn Người Mê Rồi?",
+    "file": "novels/ke-bi-van-nguoi-ghet-sao-lai-thanh-van-nguoi-me-roi.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T09:42:39.787Z"
+  },
+  "vo-dich-chue-te-suong-ai": {
+    "slug": "vo-dich-chue-te-suong-ai",
+    "stt": "298",
+    "ten_truyen": "Vô Địch Chuế Tế - Sướng Ái",
+    "file": "novels/vo-dich-chue-te-suong-ai.json",
+    "chapters": 871,
+    "updatedAt": "2027-01-01T10:12:11.652Z"
+  },
+  "lop-du-phong-sa-dieu-online-doi-menh": {
+    "slug": "lop-du-phong-sa-dieu-online-doi-menh",
+    "stt": "299",
+    "ten_truyen": "Lốp Dự Phòng Sa Điêu, Online Đổi Mệnh",
+    "file": "novels/lop-du-phong-sa-dieu-online-doi-menh.json",
+    "chapters": 84,
+    "updatedAt": "2027-01-01T10:15:54.631Z"
+  },
+  "nguoi-toi-yeu-la-trai-thang": {
+    "slug": "nguoi-toi-yeu-la-trai-thang",
+    "stt": "300",
+    "ten_truyen": "Người Tôi Yêu Là Trai Thẳng",
+    "file": "novels/nguoi-toi-yeu-la-trai-thang.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T10:16:18.301Z"
+  },
+  "thieu-nien-tram-lang-uy-lo": {
+    "slug": "thieu-nien-tram-lang-uy-lo",
+    "stt": "301",
+    "ten_truyen": "Thiếu Niên Trầm Lặng - Úy Lộ",
+    "file": "novels/thieu-nien-tram-lang-uy-lo.json",
+    "chapters": 61,
+    "updatedAt": "2027-01-01T10:19:57.844Z"
+  },
+  "chang-ten-truong-an-ta-ten-co-ly": {
+    "slug": "chang-ten-truong-an-ta-ten-co-ly",
+    "stt": "302",
+    "ten_truyen": "Chàng Tên Trường An, Ta Tên Cố Lý",
+    "file": "novels/chang-ten-truong-an-ta-ten-co-ly.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T10:20:18.072Z"
+  },
+  "hoa-ai": {
+    "slug": "hoa-ai",
+    "stt": "303",
+    "ten_truyen": "Họa Ái",
+    "file": "novels/hoa-ai.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T10:20:41.421Z"
+  },
+  "ta-la-bach-nguyet-quang-tro-ve-tu-coi-chet": {
+    "slug": "ta-la-bach-nguyet-quang-tro-ve-tu-coi-chet",
+    "stt": "304",
+    "ten_truyen": "Ta Là Bạch Nguyệt Quang Trở Về Từ Cõi Chết",
+    "file": "novels/ta-la-bach-nguyet-quang-tro-ve-tu-coi-chet.json",
+    "chapters": 55,
+    "updatedAt": "2027-01-01T10:22:07.565Z"
+  },
+  "hien-truong-lat-xe-sau-hon-nhan-cua-bach-nguyet-quang": {
+    "slug": "hien-truong-lat-xe-sau-hon-nhan-cua-bach-nguyet-quang",
+    "stt": "305",
+    "ten_truyen": "Hiện Trường Lật Xe Sau Hôn Nhân Của Bạch Nguyệt Quang",
+    "file": "novels/hien-truong-lat-xe-sau-hon-nhan-cua-bach-nguyet-quang.json",
+    "chapters": 40,
+    "updatedAt": "2027-01-01T10:23:09.711Z"
+  },
+  "chu-soi-nho-trong-gioi-esports": {
+    "slug": "chu-soi-nho-trong-gioi-esports",
+    "stt": "306",
+    "ten_truyen": "Chú Sói Nhỏ Trong Giới Esports",
+    "file": "novels/chu-soi-nho-trong-gioi-esports.json",
+    "chapters": 62,
+    "updatedAt": "2027-01-01T10:24:48.680Z"
+  },
+  "sau-khi-tinh-ngo-tieu-ca-nhi-bi-dem-ra-so-sanh-chon-song-an-phan": {
+    "slug": "sau-khi-tinh-ngo-tieu-ca-nhi-bi-dem-ra-so-sanh-chon-song-an-phan",
+    "stt": "307",
+    "ten_truyen": "Sau Khi Tỉnh Ngộ, Tiểu Ca Nhi Bị Đem Ra So Sánh Chọn Sống An Phận",
+    "file": "novels/sau-khi-tinh-ngo-tieu-ca-nhi-bi-dem-ra-so-sanh-chon-song-an-phan.json",
+    "chapters": 159,
+    "updatedAt": "2027-01-01T10:29:21.908Z"
+  },
+  "sau-khi-toi-bo-di-kim-chu-phat-dien-roi": {
+    "slug": "sau-khi-toi-bo-di-kim-chu-phat-dien-roi",
+    "stt": "308",
+    "ten_truyen": "Sau Khi Tôi Bỏ Đi, Kim Chủ Phát Điên Rồi!",
+    "file": "novels/sau-khi-toi-bo-di-kim-chu-phat-dien-roi.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T10:29:38.365Z"
+  },
+  "he-thong-phat-song-truc-tiep-mat-the": {
+    "slug": "he-thong-phat-song-truc-tiep-mat-the",
+    "stt": "309",
+    "ten_truyen": "Hệ Thống Phát Sóng Trực Tiếp Mạt Thế",
+    "file": "novels/he-thong-phat-song-truc-tiep-mat-the.json",
+    "chapters": 279,
+    "updatedAt": "2027-01-01T10:39:46.739Z"
+  },
+  "thieu-gia-gia-sau-khi-long-nhu-tro-nguoi": {
+    "slug": "thieu-gia-gia-sau-khi-long-nhu-tro-nguoi",
+    "stt": "310",
+    "ten_truyen": "Thiếu Gia Giả Sau Khi Lòng Như Tro Nguội",
+    "file": "novels/thieu-gia-gia-sau-khi-long-nhu-tro-nguoi.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T10:40:31.339Z"
+  },
+  "nhoc-con-xuyen-ra-khoi-sach-tim-ba": {
+    "slug": "nhoc-con-xuyen-ra-khoi-sach-tim-ba",
+    "stt": "311",
+    "ten_truyen": "Nhóc Con Xuyên Ra Khỏi Sách Tìm Ba",
+    "file": "novels/nhoc-con-xuyen-ra-khoi-sach-tim-ba.json",
+    "chapters": 83,
+    "updatedAt": "2027-01-01T10:45:29.357Z"
+  },
+  "tui-khoc-la-xao-do": {
+    "slug": "tui-khoc-la-xao-do",
+    "stt": "312",
+    "ten_truyen": "Tui Khóc, Là Xạo Đó",
+    "file": "novels/tui-khoc-la-xao-do.json",
+    "chapters": 99,
+    "updatedAt": "2027-01-01T10:50:56.525Z"
+  },
+  "sau-khi-mat-tri-nho-toi-nhan-nham-chong": {
+    "slug": "sau-khi-mat-tri-nho-toi-nhan-nham-chong",
+    "stt": "313",
+    "ten_truyen": "Sau Khi Mất Trí Nhớ, Tôi Nhận Nhầm Chồng",
+    "file": "novels/sau-khi-mat-tri-nho-toi-nhan-nham-chong.json",
+    "chapters": 67,
+    "updatedAt": "2027-01-01T10:52:18.083Z"
+  },
+  "tiem-tap-hoa-ngay-tan-the-cua-tieu-au-hoang": {
+    "slug": "tiem-tap-hoa-ngay-tan-the-cua-tieu-au-hoang",
+    "stt": "314",
+    "ten_truyen": "Tiệm Tạp Hóa Ngày Tận Thế Của Tiểu Âu Hoàng",
+    "file": "novels/tiem-tap-hoa-ngay-tan-the-cua-tieu-au-hoang.json",
+    "chapters": 357,
+    "updatedAt": "2027-01-01T11:12:22.394Z"
+  },
+  "xuyen-thu-cung-nam-nhi-my-cuong-tham-he": {
+    "slug": "xuyen-thu-cung-nam-nhi-my-cuong-tham-he",
+    "stt": "315",
+    "ten_truyen": "Xuyên Thư Cùng Nam Nhị Mỹ Cường Thảm HE",
+    "file": "novels/xuyen-thu-cung-nam-nhi-my-cuong-tham-he.json",
+    "chapters": 180,
+    "updatedAt": "2027-01-01T11:25:17.137Z"
+  },
+  "manh-vo-thien-ha-thanh-hoan": {
+    "slug": "manh-vo-thien-ha-thanh-hoan",
+    "stt": "316",
+    "ten_truyen": "Mảnh Vỡ Thiên Hà - Thanh Hoan",
+    "file": "novels/manh-vo-thien-ha-thanh-hoan.json",
+    "chapters": 8,
+    "updatedAt": "2027-01-01T11:25:44.609Z"
+  },
+  "kho-tru-nhu-quy": {
+    "slug": "kho-tru-nhu-quy",
+    "stt": "317",
+    "ten_truyen": "Khổ Trú - Nhứ Quỷ",
+    "file": "novels/kho-tru-nhu-quy.json",
+    "chapters": 3,
+    "updatedAt": "2027-01-01T11:25:58.638Z"
+  },
+  "sau-khi-xuyen-thanh-thieu-gia-gia-cua-ac-long-toi-tro-thanh-van-nguoi-me": {
+    "slug": "sau-khi-xuyen-thanh-thieu-gia-gia-cua-ac-long-toi-tro-thanh-van-nguoi-me",
+    "stt": "318",
+    "ten_truyen": "Sau Khi Xuyên Thành Thiếu Gia Giả Của Ác Long, Tôi Trở Thành Vạn Người Mê",
+    "file": "novels/sau-khi-xuyen-thanh-thieu-gia-gia-cua-ac-long-toi-tro-thanh-van-nguoi-me.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T11:26:34.455Z"
+  },
+  "sau-khi-vo-tinh-hon-nham-toi-nay-sinh-kha-nang-cong-cam-voi-ke-thu": {
+    "slug": "sau-khi-vo-tinh-hon-nham-toi-nay-sinh-kha-nang-cong-cam-voi-ke-thu",
+    "stt": "319",
+    "ten_truyen": "Sau Khi Vô Tình Hôn Nhầm, Tôi Nảy Sinh Khả Năng Cộng Cảm Với Kẻ Thù",
+    "file": "novels/sau-khi-vo-tinh-hon-nham-toi-nay-sinh-kha-nang-cong-cam-voi-ke-thu.json",
+    "chapters": 105,
+    "updatedAt": "2027-01-01T11:29:39.609Z"
+  },
+  "cong-da-dien-tu-lau-ai-cap-cap-dich-tieu-dao": {
+    "slug": "cong-da-dien-tu-lau-ai-cap-cap-dich-tieu-dao",
+    "stt": "320",
+    "ten_truyen": "Công Đã Điên Từ Lâu - Ái Cáp Cáp Đích Tiểu Đao",
+    "file": "novels/cong-da-dien-tu-lau-ai-cap-cap-dich-tieu-dao.json",
+    "chapters": 92,
+    "updatedAt": "2027-01-01T11:31:23.626Z"
+  },
+  "sau-khi-xuyen-thanh-phan-dien-toi-va-anh-de-dien-gia-thanh-that": {
+    "slug": "sau-khi-xuyen-thanh-phan-dien-toi-va-anh-de-dien-gia-thanh-that",
+    "stt": "321",
+    "ten_truyen": "Sau Khi Xuyên Thành Phản Diện, Tôi Và Ảnh Đế Diễn Giả Thành Thật",
+    "file": "novels/sau-khi-xuyen-thanh-phan-dien-toi-va-anh-de-dien-gia-thanh-that.json",
+    "chapters": 54,
+    "updatedAt": "2027-01-01T11:32:23.171Z"
+  },
+  "enigma-nhat-quyet-muon-hai-hoa-hong": {
+    "slug": "enigma-nhat-quyet-muon-hai-hoa-hong",
+    "stt": "322",
+    "ten_truyen": "Enigma Nhất Quyết Muốn Hái Hoa Hồng",
+    "file": "novels/enigma-nhat-quyet-muon-hai-hoa-hong.json",
+    "chapters": 244,
+    "updatedAt": "2027-01-01T11:36:54.752Z"
+  },
+  "dung-dong-vao-ban-cung-ban-cua-toi": {
+    "slug": "dung-dong-vao-ban-cung-ban-cua-toi",
+    "stt": "323",
+    "ten_truyen": "Đừng Động Vào Bạn Cùng Bàn Của Tôi",
+    "file": "novels/dung-dong-vao-ban-cung-ban-cua-toi.json",
+    "chapters": 80,
+    "updatedAt": "2027-01-01T11:38:31.474Z"
+  },
+  "ai-dang-ham-hai-cau-thieu-gia-gia-ngoc-nghech": {
+    "slug": "ai-dang-ham-hai-cau-thieu-gia-gia-ngoc-nghech",
+    "stt": "324",
+    "ten_truyen": "Ai Đang Hãm Hại Cậu Thiếu Gia Giả Ngốc Nghếch",
+    "file": "novels/ai-dang-ham-hai-cau-thieu-gia-gia-ngoc-nghech.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T11:38:44.032Z"
+  },
+  "vi-than-chon-ai-nguoi-do-moi-la-hoang-de": {
+    "slug": "vi-than-chon-ai-nguoi-do-moi-la-hoang-de",
+    "stt": "325",
+    "ten_truyen": "Vi Thần Chọn Ai, Người Đó Mới Là Hoàng Đế",
+    "file": "novels/vi-than-chon-ai-nguoi-do-moi-la-hoang-de.json",
+    "chapters": 161,
+    "updatedAt": "2027-01-01T11:41:56.202Z"
+  },
+  "sau-khi-toi-chet-truc-ma-tro-thanh-daddy": {
+    "slug": "sau-khi-toi-chet-truc-ma-tro-thanh-daddy",
+    "stt": "326",
+    "ten_truyen": "Sau Khi Tôi Chết, Trúc Mã Trở Thành Daddy",
+    "file": "novels/sau-khi-toi-chet-truc-ma-tro-thanh-daddy.json",
+    "chapters": 76,
+    "updatedAt": "2027-01-01T11:43:24.318Z"
+  },
+  "sau-khi-ke-luu-manh-xuyen-vao-tieu-thuyet-dam-my": {
+    "slug": "sau-khi-ke-luu-manh-xuyen-vao-tieu-thuyet-dam-my",
+    "stt": "327",
+    "ten_truyen": "Sau Khi Kẻ Lưu Manh Xuyên Vào Tiểu Thuyết Đam Mỹ",
+    "file": "novels/sau-khi-ke-luu-manh-xuyen-vao-tieu-thuyet-dam-my.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T11:43:36.139Z"
+  },
+  "nam-thu-nam-cong-luoc-nam-phu-tham-tinh": {
+    "slug": "nam-thu-nam-cong-luoc-nam-phu-tham-tinh",
+    "stt": "328",
+    "ten_truyen": "Năm Thứ Năm Công Lược Nam Phụ Thâm Tình",
+    "file": "novels/nam-thu-nam-cong-luoc-nam-phu-tham-tinh.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T11:43:43.868Z"
+  },
+  "anh-chang-xa-hoi-den-song-o-nha-ben": {
+    "slug": "anh-chang-xa-hoi-den-song-o-nha-ben",
+    "stt": "329",
+    "ten_truyen": "Anh Chàng Xã Hội Đen Sống Ở Nhà Bên",
+    "file": "novels/anh-chang-xa-hoi-den-song-o-nha-ben.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T11:44:00.558Z"
+  },
+  "tieu-khach-diem-cua-phu-lang-phan-2": {
+    "slug": "tieu-khach-diem-cua-phu-lang-phan-2",
+    "stt": "330",
+    "ten_truyen": "Tiểu Khách Điếm Của Phu Lang (Phần 2)",
+    "file": "novels/tieu-khach-diem-cua-phu-lang-phan-2.json",
+    "chapters": 40,
+    "updatedAt": "2027-01-01T11:44:46.058Z"
+  },
+  "tieu-khach-diem-cua-phu-lang-phan-1": {
+    "slug": "tieu-khach-diem-cua-phu-lang-phan-1",
+    "stt": "331",
+    "ten_truyen": "Tiểu Khách Điếm Của Phu Lang (Phần 1)",
+    "file": "novels/tieu-khach-diem-cua-phu-lang-phan-1.json",
+    "chapters": 39,
+    "updatedAt": "2027-01-01T11:45:29.208Z"
+  },
+  "nguoi-cam-xinh-dep-cung-co-the-duoc-cung-chieu-sao": {
+    "slug": "nguoi-cam-xinh-dep-cung-co-the-duoc-cung-chieu-sao",
+    "stt": "332",
+    "ten_truyen": "Người Câm Xinh Đẹp Cũng Có Thể Được Cưng Chiều Sao",
+    "file": "novels/nguoi-cam-xinh-dep-cung-co-the-duoc-cung-chieu-sao.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T11:45:39.154Z"
+  },
+  "ban-banh-nhat-dao-tu-xuan": {
+    "slug": "ban-banh-nhat-dao-tu-xuan",
+    "stt": "333",
+    "ten_truyen": "Bán Bánh - Nhất Đao Tú Xuân",
+    "file": "novels/ban-banh-nhat-dao-tu-xuan.json",
+    "chapters": 55,
+    "updatedAt": "2027-01-01T11:46:43.481Z"
+  },
+  "khi-ke-bi-van-nguoi-ghet-lo-than-phan-yeu-qua-mang": {
+    "slug": "khi-ke-bi-van-nguoi-ghet-lo-than-phan-yeu-qua-mang",
+    "stt": "334",
+    "ten_truyen": "Khi Kẻ Bị Vạn Người Ghét Lộ Thân Phận Yêu Qua Mạng",
+    "file": "novels/khi-ke-bi-van-nguoi-ghet-lo-than-phan-yeu-qua-mang.json",
+    "chapters": 8,
+    "updatedAt": "2027-01-01T11:46:52.475Z"
+  },
+  "gia-alpha-ga-cho-enigma-den-khi-anh-sang-mat-toi-bien-mat": {
+    "slug": "gia-alpha-ga-cho-enigma-den-khi-anh-sang-mat-toi-bien-mat",
+    "stt": "335",
+    "ten_truyen": "Giả Alpha Gả Cho Enigma, Đến Khi Anh Sáng Mắt Tôi Biến Mất",
+    "file": "novels/gia-alpha-ga-cho-enigma-den-khi-anh-sang-mat-toi-bien-mat.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T11:47:07.640Z"
+  },
+  "mua-he-cua-oc-sen": {
+    "slug": "mua-he-cua-oc-sen",
+    "stt": "336",
+    "ten_truyen": "Mùa Hè Của Ốc Sên",
+    "file": "novels/mua-he-cua-oc-sen.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T11:47:24.632Z"
+  },
+  "khi-can-ba-gap-can-ba": {
+    "slug": "khi-can-ba-gap-can-ba",
+    "stt": "337",
+    "ten_truyen": "Khi Cặn Bã Gặp Cặn Bã",
+    "file": "novels/khi-can-ba-gap-can-ba.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T11:47:40.007Z"
+  },
+  "dai-doi-trong-an-van-khoi-nam-son": {
+    "slug": "dai-doi-trong-an-van-khoi-nam-son",
+    "stt": "338",
+    "ten_truyen": "Đại Đội Trọng Án - Vân Khởi Nam Sơn",
+    "file": "novels/dai-doi-trong-an-van-khoi-nam-son.json",
+    "chapters": 80,
+    "updatedAt": "2027-01-01T11:49:12.065Z"
+  },
+  "sau-khi-ket-hon-theo-hop-dong-toi-duoc-tong-tai-cung-chieu": {
+    "slug": "sau-khi-ket-hon-theo-hop-dong-toi-duoc-tong-tai-cung-chieu",
+    "stt": "339",
+    "ten_truyen": "Sau Khi Kết Hôn Theo Hợp Đồng, Tôi Được Tổng Tài Cưng Chiều",
+    "file": "novels/sau-khi-ket-hon-theo-hop-dong-toi-duoc-tong-tai-cung-chieu.json",
+    "chapters": 32,
+    "updatedAt": "2027-01-01T11:49:53.549Z"
+  },
+  "sau-khi-cong-luoc-ba-lan-that-bai-toi-buong-xuoi-cho-chet": {
+    "slug": "sau-khi-cong-luoc-ba-lan-that-bai-toi-buong-xuoi-cho-chet",
+    "stt": "340",
+    "ten_truyen": "Sau Khi Công Lược Ba Lần Thất Bại, Tôi Buông Xuôi Chờ Chết",
+    "file": "novels/sau-khi-cong-luoc-ba-lan-that-bai-toi-buong-xuoi-cho-chet.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T11:50:05.056Z"
+  },
+  "xuyen-thanh-nam-the-ga-thay-cho-phan-dien-am-u": {
+    "slug": "xuyen-thanh-nam-the-ga-thay-cho-phan-dien-am-u",
+    "stt": "341",
+    "ten_truyen": "Xuyên Thành Nam Thê Gả Thay Cho Phản Diện Âm U",
+    "file": "novels/xuyen-thanh-nam-the-ga-thay-cho-phan-dien-am-u.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T11:50:19.741Z"
+  },
+  "sau-khi-ba-nho-cua-vai-ac-co-chap-thuc-tinh": {
+    "slug": "sau-khi-ba-nho-cua-vai-ac-co-chap-thuc-tinh",
+    "stt": "342",
+    "ten_truyen": "Sau Khi Ba Nhỏ Của Vai Ác Cố Chấp Thức Tỉnh",
+    "file": "novels/sau-khi-ba-nho-cua-vai-ac-co-chap-thuc-tinh.json",
+    "chapters": 117,
+    "updatedAt": "2027-01-01T11:52:48.544Z"
+  },
+  "khi-ke-chan-doi-xuyen-thanh-omega-van-nguoi-ghet": {
+    "slug": "khi-ke-chan-doi-xuyen-thanh-omega-van-nguoi-ghet",
+    "stt": "343",
+    "ten_truyen": "Khi Kẻ Chán Đời Xuyên Thành Omega Vạn Người Ghét",
+    "file": "novels/khi-ke-chan-doi-xuyen-thanh-omega-van-nguoi-ghet.json",
+    "chapters": 13,
+    "updatedAt": "2027-01-01T11:53:02.519Z"
+  },
+  "meo-say-ho-diep-dan-lo-tinh": {
+    "slug": "meo-say-ho-diep-dan-lo-tinh",
+    "stt": "344",
+    "ten_truyen": "Mèo Say Hồ Điệp - Dẫn Lộ Tinh",
+    "file": "novels/meo-say-ho-diep-dan-lo-tinh.json",
+    "chapters": 76,
+    "updatedAt": "2027-01-01T11:54:28.652Z"
+  },
+  "vi-ngot-bac-ha-mat-ong": {
+    "slug": "vi-ngot-bac-ha-mat-ong",
+    "stt": "345",
+    "ten_truyen": "Vị Ngọt Bạc Hà Mật Ong",
+    "file": "novels/vi-ngot-bac-ha-mat-ong.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T11:54:40.475Z"
+  },
+  "be-con-omega-duy-nhat-cua-gia-dinh-phan-dien-toan-alpha": {
+    "slug": "be-con-omega-duy-nhat-cua-gia-dinh-phan-dien-toan-alpha",
+    "stt": "346",
+    "ten_truyen": "Bé Con Omega Duy Nhất Của Gia Đình Phản Diện Toàn Alpha",
+    "file": "novels/be-con-omega-duy-nhat-cua-gia-dinh-phan-dien-toan-alpha.json",
+    "chapters": 249,
+    "updatedAt": "2027-01-01T11:59:36.437Z"
+  },
+  "len-thuyen-sang-my-ket-hon-de-doi-doi": {
+    "slug": "len-thuyen-sang-my-ket-hon-de-doi-doi",
+    "stt": "347",
+    "ten_truyen": "Lên Thuyền Sang Mỹ Kết Hôn Để Đổi Đời",
+    "file": "novels/len-thuyen-sang-my-ket-hon-de-doi-doi.json",
+    "chapters": 83,
+    "updatedAt": "2027-01-01T12:01:12.187Z"
+  },
+  "tai-sao-cau-lai-chi-la-mot-beta-co-chu": {
+    "slug": "tai-sao-cau-lai-chi-la-mot-beta-co-chu",
+    "stt": "348",
+    "ten_truyen": "Tại Sao Cậu Lại Chỉ Là Một Beta Cơ Chứ",
+    "file": "novels/tai-sao-cau-lai-chi-la-mot-beta-co-chu.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T12:01:32.578Z"
+  },
+  "lam-cha-me-that-kho": {
+    "slug": "lam-cha-me-that-kho",
+    "stt": "349",
+    "ten_truyen": "Làm Cha Mẹ Thật Khó",
+    "file": "novels/lam-cha-me-that-kho.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T12:01:41.545Z"
+  },
+  "tam-su-mua-giao-mua": {
+    "slug": "tam-su-mua-giao-mua",
+    "stt": "350",
+    "ten_truyen": "Tâm Sự Mùa Giao Mùa",
+    "file": "novels/tam-su-mua-giao-mua.json",
+    "chapters": 26,
+    "updatedAt": "2027-01-01T12:02:09.943Z"
+  },
+  "be-ha-nguyen-soai-lai-mang-bau-bo-tron-roi": {
+    "slug": "be-ha-nguyen-soai-lai-mang-bau-bo-tron-roi",
+    "stt": "351",
+    "ten_truyen": "Bệ Hạ, Nguyên Soái Lại Mang Bầu Bỏ Trốn Rồi!",
+    "file": "novels/be-ha-nguyen-soai-lai-mang-bau-bo-tron-roi.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T12:02:24.721Z"
+  },
+  "khi-tinh-yeu-phai-mo-uc-hoa": {
+    "slug": "khi-tinh-yeu-phai-mo-uc-hoa",
+    "stt": "352",
+    "ten_truyen": "Khi Tình Yêu Phai Mờ - Ức Hoa",
+    "file": "novels/khi-tinh-yeu-phai-mo-uc-hoa.json",
+    "chapters": 73,
+    "updatedAt": "2027-01-01T12:03:42.510Z"
+  },
+  "ca-man-di-show-hen-ho-chi-biet-nam-bep": {
+    "slug": "ca-man-di-show-hen-ho-chi-biet-nam-bep",
+    "stt": "353",
+    "ten_truyen": "Cá Mặn Đi Show Hẹn Hò Chỉ Biết Nằm Bẹp",
+    "file": "novels/ca-man-di-show-hen-ho-chi-biet-nam-bep.json",
+    "chapters": 114,
+    "updatedAt": "2027-01-01T12:05:51.458Z"
+  },
+  "trung-toc-khoi-phuc-my-thuc-o-thoi-dai-tinh-te": {
+    "slug": "trung-toc-khoi-phuc-my-thuc-o-thoi-dai-tinh-te",
+    "stt": "354",
+    "ten_truyen": "[Trùng Tộc] Khôi Phục Mỹ Thực Ở Thời Đại Tinh Tế",
+    "file": "novels/trung-toc-khoi-phuc-my-thuc-o-thoi-dai-tinh-te.json",
+    "chapters": 170,
+    "updatedAt": "2027-01-01T12:09:06.829Z"
+  },
+  "sau-khi-mang-thai-con-cua-long-ngao-thien-ta-gia-chet-bo-tron": {
+    "slug": "sau-khi-mang-thai-con-cua-long-ngao-thien-ta-gia-chet-bo-tron",
+    "stt": "355",
+    "ten_truyen": "Sau Khi Mang Thai Con của Long Ngạo Thiên, Ta Giả Chết Bỏ Trốn",
+    "file": "novels/sau-khi-mang-thai-con-cua-long-ngao-thien-ta-gia-chet-bo-tron.json",
+    "chapters": 78,
+    "updatedAt": "2027-01-01T12:10:36.486Z"
+  },
+  "trung-duc-tham-gia-show-hon-nhan-chiem-tron-spotlight": {
+    "slug": "trung-duc-tham-gia-show-hon-nhan-chiem-tron-spotlight",
+    "stt": "356",
+    "ten_truyen": "Trùng Đực Tham Gia Show Hôn Nhân Chiếm Trọn Spotlight",
+    "file": "novels/trung-duc-tham-gia-show-hon-nhan-chiem-tron-spotlight.json",
+    "chapters": 77,
+    "updatedAt": "2027-01-01T12:11:58.023Z"
+  },
+  "ca-man-dan-duong-doc-long-tram-trieu-giay": {
+    "slug": "ca-man-dan-duong-doc-long-tram-trieu-giay",
+    "stt": "357",
+    "ten_truyen": "Cá Mặn Dẫn Đường, Dốc Lòng Trăm Triệu Giây",
+    "file": "novels/ca-man-dan-duong-doc-long-tram-trieu-giay.json",
+    "chapters": 134,
+    "updatedAt": "2027-01-01T12:14:33.495Z"
+  },
+  "tuu-lau-nho-cua-phu-lang-goa-chong": {
+    "slug": "tuu-lau-nho-cua-phu-lang-goa-chong",
+    "stt": "358",
+    "ten_truyen": "Tửu Lầu Nhỏ Của Phu Lang Góa Chồng",
+    "file": "novels/tuu-lau-nho-cua-phu-lang-goa-chong.json",
+    "chapters": 139,
+    "updatedAt": "2027-01-01T12:17:20.807Z"
+  },
+  "phao-hoi-bi-ghet-bo-vua-buong-xuoi-ca-nha-lien-cuong-len": {
+    "slug": "phao-hoi-bi-ghet-bo-vua-buong-xuoi-ca-nha-lien-cuong-len",
+    "stt": "359",
+    "ten_truyen": "Pháo Hôi Bị Ghét Bỏ Vừa Buông Xuôi, Cả Nhà Liền Cuống Lên",
+    "file": "novels/phao-hoi-bi-ghet-bo-vua-buong-xuoi-ca-nha-lien-cuong-len.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T12:17:35.311Z"
+  },
+  "trung-toc-hay-song-that-tot": {
+    "slug": "trung-toc-hay-song-that-tot",
+    "stt": "360",
+    "ten_truyen": "Trùng Tộc: Hãy Sống Thật Tốt",
+    "file": "novels/trung-toc-hay-song-that-tot.json",
+    "chapters": 56,
+    "updatedAt": "2027-01-01T12:18:41.065Z"
+  },
+  "vo-toi-khong-the-nao-la-enigma-duoc": {
+    "slug": "vo-toi-khong-the-nao-la-enigma-duoc",
+    "stt": "361",
+    "ten_truyen": "Vợ Tôi Không Thể Nào Là Enigma Được",
+    "file": "novels/vo-toi-khong-the-nao-la-enigma-duoc.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T12:18:54.314Z"
+  },
+  "huu-thu-tuan-du": {
+    "slug": "huu-thu-tuan-du",
+    "stt": "362",
+    "ten_truyen": "Hưu Thư - Tuẫn Dữ",
+    "file": "novels/huu-thu-tuan-du.json",
+    "chapters": 1,
+    "updatedAt": "2027-01-01T12:18:55.643Z"
+  },
+  "beta-binh-thuong-ky-hop-dong-ket-hon-voi-enigma-co-chap": {
+    "slug": "beta-binh-thuong-ky-hop-dong-ket-hon-voi-enigma-co-chap",
+    "stt": "363",
+    "ten_truyen": "Beta Bình Thường Ký Hợp Đồng Kết Hôn Với Enigma Cố Chấp",
+    "file": "novels/beta-binh-thuong-ky-hop-dong-ket-hon-voi-enigma-co-chap.json",
+    "chapters": 45,
+    "updatedAt": "2027-01-01T12:19:48.804Z"
+  },
+  "alpha-cap-s-cung-muon-o-re": {
+    "slug": "alpha-cap-s-cung-muon-o-re",
+    "stt": "364",
+    "ten_truyen": "Alpha Cấp S Cũng Muốn Ở Rể",
+    "file": "novels/alpha-cap-s-cung-muon-o-re.json",
+    "chapters": 284,
+    "updatedAt": "2027-01-01T12:25:28.865Z"
+  },
+  "long-ngao-thien-su-de-la-ai-hinh-nguoi": {
+    "slug": "long-ngao-thien-su-de-la-ai-hinh-nguoi",
+    "stt": "365",
+    "ten_truyen": "Long Ngạo Thiên Sư Đệ Là AI Hình Người",
+    "file": "novels/long-ngao-thien-su-de-la-ai-hinh-nguoi.json",
+    "chapters": 59,
+    "updatedAt": "2027-01-01T12:26:42.183Z"
+  },
+  "nam-hoa-khoi-chi-muon-tich-tien-mua-dat": {
+    "slug": "nam-hoa-khoi-chi-muon-tich-tien-mua-dat",
+    "stt": "366",
+    "ten_truyen": "Nam Hoa Khôi Chỉ Muốn Tích Tiền Mua Đất",
+    "file": "novels/nam-hoa-khoi-chi-muon-tich-tien-mua-dat.json",
+    "chapters": 125,
+    "updatedAt": "2027-01-01T12:29:18.119Z"
+  },
+  "trung-cai-tu-tinh-te-xuyen-thanh-ca-nhi-nong-thon": {
+    "slug": "trung-cai-tu-tinh-te-xuyen-thanh-ca-nhi-nong-thon",
+    "stt": "367",
+    "ten_truyen": "Trùng Cái Từ Tinh Tế Xuyên Thành Ca Nhi Nông Thôn",
+    "file": "novels/trung-cai-tu-tinh-te-xuyen-thanh-ca-nhi-nong-thon.json",
+    "chapters": 141,
+    "updatedAt": "2027-01-01T12:32:14.239Z"
+  },
+  "tieu-phu-lang-cua-thu-sinh-chat-phac": {
+    "slug": "tieu-phu-lang-cua-thu-sinh-chat-phac",
+    "stt": "368",
+    "ten_truyen": "Tiểu Phu Lang Của Thư Sinh Chất Phác",
+    "file": "novels/tieu-phu-lang-cua-thu-sinh-chat-phac.json",
+    "chapters": 69,
+    "updatedAt": "2027-01-01T12:33:53.497Z"
+  },
+  "my-nhan-b-nhung-la-1-cua-cap-tren-a": {
+    "slug": "my-nhan-b-nhung-la-1-cua-cap-tren-a",
+    "stt": "369",
+    "ten_truyen": "Mỹ Nhân B, Nhưng Là 1 Của Cấp Trên A",
+    "file": "novels/my-nhan-b-nhung-la-1-cua-cap-tren-a.json",
+    "chapters": 85,
+    "updatedAt": "2027-01-01T12:35:56.267Z"
+  },
+  "ga-trai-tho-kech-mang-thai-con-cua-thieu-gia-lanh-lung": {
+    "slug": "ga-trai-tho-kech-mang-thai-con-cua-thieu-gia-lanh-lung",
+    "stt": "370",
+    "ten_truyen": "Gã Trai Thô Kệch Mang Thai Con Của Thiếu Gia Lạnh Lùng",
+    "file": "novels/ga-trai-tho-kech-mang-thai-con-cua-thieu-gia-lanh-lung.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T12:36:09.396Z"
+  },
+  "trai-thang-tot-thi-bi-vai-chinh-thu-coi-trong-roi": {
+    "slug": "trai-thang-tot-thi-bi-vai-chinh-thu-coi-trong-roi",
+    "stt": "371",
+    "ten_truyen": "Trai Thẳng Tốt Thí Bị Vai Chính Thụ Coi Trọng Rồi",
+    "file": "novels/trai-thang-tot-thi-bi-vai-chinh-thu-coi-trong-roi.json",
+    "chapters": 33,
+    "updatedAt": "2027-01-01T12:36:49.409Z"
+  },
+  "map-mo-vo-ngu": {
+    "slug": "map-mo-vo-ngu",
+    "stt": "372",
+    "ten_truyen": "Mập Mờ - Vô Ngu",
+    "file": "novels/map-mo-vo-ngu.json",
+    "chapters": 57,
+    "updatedAt": "2027-01-01T12:38:39.425Z"
+  },
+  "sau-khi-ke-ngoc-bi-truc-ma-ghet-bo": {
+    "slug": "sau-khi-ke-ngoc-bi-truc-ma-ghet-bo",
+    "stt": "373",
+    "ten_truyen": "Sau Khi Kẻ Ngốc Bị Trúc Mã Ghét Bỏ",
+    "file": "novels/sau-khi-ke-ngoc-bi-truc-ma-ghet-bo.json",
+    "chapters": 15,
+    "updatedAt": "2027-01-01T12:39:04.058Z"
+  },
+  "xuyen-thu-xong-toi-gia-gay-trong-truyen-ba-tong": {
+    "slug": "xuyen-thu-xong-toi-gia-gay-trong-truyen-ba-tong",
+    "stt": "374",
+    "ten_truyen": "Xuyên Thư Xong Tôi Giả Gay Trong Truyện \"Bá Tổng\"",
+    "file": "novels/xuyen-thu-xong-toi-gia-gay-trong-truyen-ba-tong.json",
+    "chapters": 117,
+    "updatedAt": "2027-01-01T12:44:37.259Z"
+  },
+  "sau-khi-o-gia-beta-bi-hotboy-truong-phat-hien": {
+    "slug": "sau-khi-o-gia-beta-bi-hotboy-truong-phat-hien",
+    "stt": "375",
+    "ten_truyen": "Sau Khi O Giả Beta Bị Hotboy Trường Phát Hiện",
+    "file": "novels/sau-khi-o-gia-beta-bi-hotboy-truong-phat-hien.json",
+    "chapters": 67,
+    "updatedAt": "2027-01-01T12:48:43.329Z"
+  },
+  "tu-than-luon-muon-giau-toi-di": {
+    "slug": "tu-than-luon-muon-giau-toi-di",
+    "stt": "376",
+    "ten_truyen": "Tử Thần Luôn Muốn Giấu Tôi Đi",
+    "file": "novels/tu-than-luon-muon-giau-toi-di.json",
+    "chapters": 64,
+    "updatedAt": "2027-01-01T12:50:45.752Z"
+  },
+  "alpha-cua-toi-khong-phai-la-nguoi": {
+    "slug": "alpha-cua-toi-khong-phai-la-nguoi",
+    "stt": "377",
+    "ten_truyen": "Alpha Của Tôi Không Phải Là Người",
+    "file": "novels/alpha-cua-toi-khong-phai-la-nguoi.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T12:51:00.882Z"
+  },
+  "sau-khi-ly-hon-vo-toi-mang-theo-con-bo-tron": {
+    "slug": "sau-khi-ly-hon-vo-toi-mang-theo-con-bo-tron",
+    "stt": "378",
+    "ten_truyen": "Sau Khi Ly Hôn Vợ Tôi Mang Theo Con Bỏ Trốn",
+    "file": "novels/sau-khi-ly-hon-vo-toi-mang-theo-con-bo-tron.json",
+    "chapters": 86,
+    "updatedAt": "2027-01-01T12:53:52.593Z"
+  },
+  "mang-thai-chay-tron-hoang-tu-quyet-truy-the": {
+    "slug": "mang-thai-chay-tron-hoang-tu-quyet-truy-the",
+    "stt": "379",
+    "ten_truyen": "Mang Thai Chạy Trốn, Hoàng Tử Quyết Truy Thê",
+    "file": "novels/mang-thai-chay-tron-hoang-tu-quyet-truy-the.json",
+    "chapters": 57,
+    "updatedAt": "2027-01-01T12:56:00.580Z"
+  },
+  "trieu-hoan-nguoi-choi-kien-thiet-dai-nguy": {
+    "slug": "trieu-hoan-nguoi-choi-kien-thiet-dai-nguy",
+    "stt": "380",
+    "ten_truyen": "Triệu Hoán Người Chơi, Kiến Thiết Đại Nguỵ",
+    "file": "novels/trieu-hoan-nguoi-choi-kien-thiet-dai-nguy.json",
+    "chapters": 244,
+    "updatedAt": "2027-01-01T13:06:37.620Z"
+  },
+  "cau-phau-thuat-tham-my-a": {
+    "slug": "cau-phau-thuat-tham-my-a",
+    "stt": "381",
+    "ten_truyen": "Cậu Phẫu Thuật Thẩm Mỹ À",
+    "file": "novels/cau-phau-thuat-tham-my-a.json",
+    "chapters": 52,
+    "updatedAt": "2027-01-01T13:08:42.770Z"
+  },
+  "tho-tan-tam-kien": {
+    "slug": "tho-tan-tam-kien",
+    "stt": "382",
+    "ten_truyen": "Thở - Tần Tam Kiến",
+    "file": "novels/tho-tan-tam-kien.json",
+    "chapters": 6,
+    "updatedAt": "2027-01-01T13:09:01.977Z"
+  },
+  "sau-khi-thu-nhan-van-nguoi-ghet-bo-nha-ra-di": {
+    "slug": "sau-khi-thu-nhan-van-nguoi-ghet-bo-nha-ra-di",
+    "stt": "383",
+    "ten_truyen": "Sau Khi Thú Nhân Vạn Người Ghét Bỏ Nhà Ra Đi",
+    "file": "novels/sau-khi-thu-nhan-van-nguoi-ghet-bo-nha-ra-di.json",
+    "chapters": 14,
+    "updatedAt": "2027-01-01T13:09:33.770Z"
+  },
+  "lao-cong-cua-ta-la-mot-ten-tra-xanh-xinh-dep": {
+    "slug": "lao-cong-cua-ta-la-mot-ten-tra-xanh-xinh-dep",
+    "stt": "384",
+    "ten_truyen": "Lão Công Của Ta Là Một Tên “Trà Xanh Xinh Đẹp”",
+    "file": "novels/lao-cong-cua-ta-la-mot-ten-tra-xanh-xinh-dep.json",
+    "chapters": 125,
+    "updatedAt": "2027-01-01T13:13:38.483Z"
+  },
+  "toi-pham-truy-na-toan-tinh-te-cu-nhien-la-trung-duc": {
+    "slug": "toi-pham-truy-na-toan-tinh-te-cu-nhien-la-trung-duc",
+    "stt": "385",
+    "ten_truyen": "Tội Phạm Truy Nã Toàn Tinh Tế Cư Nhiên Là Trùng Đực",
+    "file": "novels/toi-pham-truy-na-toan-tinh-te-cu-nhien-la-trung-duc.json",
+    "chapters": 80,
+    "updatedAt": "2027-01-01T13:16:17.337Z"
+  },
+  "quay-qua-vat-nho-truoc-cong-truong": {
+    "slug": "quay-qua-vat-nho-truoc-cong-truong",
+    "stt": "386",
+    "ten_truyen": "Quầy Quà Vặt Nhỏ Trước Cổng Trường",
+    "file": "novels/quay-qua-vat-nho-truoc-cong-truong.json",
+    "chapters": 95,
+    "updatedAt": "2027-01-01T13:19:10.095Z"
+  },
+  "huyen-lenh-lai-dang-ban-ron-xay-dung": {
+    "slug": "huyen-lenh-lai-dang-ban-ron-xay-dung",
+    "stt": "387",
+    "ten_truyen": "Huyện Lệnh Lại Đang Bận Rộn Xây Dựng",
+    "file": "novels/huyen-lenh-lai-dang-ban-ron-xay-dung.json",
+    "chapters": 62,
+    "updatedAt": "2027-01-01T13:24:40.878Z"
+  },
+  "say-bi-ti-khong-tinh-lam-khieu-da": {
+    "slug": "say-bi-ti-khong-tinh-lam-khieu-da",
+    "stt": "388",
+    "ten_truyen": "Say Bí Tỉ Không Tỉnh - Lâm Khiếu Dã",
+    "file": "novels/say-bi-ti-khong-tinh-lam-khieu-da.json",
+    "chapters": 78,
+    "updatedAt": "2027-01-01T13:28:52.862Z"
+  },
+  "bac-si-dong-y-nuoi-nhoc-con-trong-show-phat-song-truc-tiep-trung-toc-bien-hinh-ky": {
+    "slug": "bac-si-dong-y-nuoi-nhoc-con-trong-show-phat-song-truc-tiep-trung-toc-bien-hinh-ky",
+    "stt": "389",
+    "ten_truyen": "Bác Sĩ Đông Y Nuôi Nhóc Con Trong Show Phát Sóng Trực Tiếp “Trùng Tộc Biến Hình Ký”",
+    "file": "novels/bac-si-dong-y-nuoi-nhoc-con-trong-show-phat-song-truc-tiep-trung-toc-bien-hinh-ky.json",
+    "chapters": 118,
+    "updatedAt": "2027-01-01T13:32:17.914Z"
+  },
+  "nguoc-van-tra-cong-hoan-luong": {
+    "slug": "nguoc-van-tra-cong-hoan-luong",
+    "stt": "390",
+    "ten_truyen": "Ngược Văn Tra Công Hoàn Lương",
+    "file": "novels/nguoc-van-tra-cong-hoan-luong.json",
+    "chapters": 116,
+    "updatedAt": "2027-01-01T13:34:46.085Z"
+  },
+  "gieo-gio-gat-bao": {
+    "slug": "gieo-gio-gat-bao",
+    "stt": "391",
+    "ten_truyen": "Gieo Gió Gặt Bão",
+    "file": "novels/gieo-gio-gat-bao.json",
+    "chapters": 85,
+    "updatedAt": "2027-01-01T13:36:27.946Z"
+  },
+  "nang-tam": {
+    "slug": "nang-tam",
+    "stt": "392",
+    "ten_truyen": "Nâng Tầm",
+    "file": "novels/nang-tam.json",
+    "chapters": 63,
+    "updatedAt": "2027-01-01T13:37:44.802Z"
+  },
+  "cong-khong-noi-loi-cot-nha-thi-khong-phai-chong-tot": {
+    "slug": "cong-khong-noi-loi-cot-nha-thi-khong-phai-chong-tot",
+    "stt": "394",
+    "ten_truyen": "Công Không Nói Lời Cợt Nhả Thì Không Phải Chồng Tốt",
+    "file": "novels/cong-khong-noi-loi-cot-nha-thi-khong-phai-chong-tot.json",
+    "chapters": 74,
+    "updatedAt": "2027-01-01T13:39:36.961Z"
+  },
+  "sau-khi-thoa-thuan-ly-hon-voi-thuong-tuong-trung-toc": {
+    "slug": "sau-khi-thoa-thuan-ly-hon-voi-thuong-tuong-trung-toc",
+    "stt": "395",
+    "ten_truyen": "Sau Khi Thỏa Thuận Ly Hôn Với Thượng Tướng Trùng Tộc",
+    "file": "novels/sau-khi-thoa-thuan-ly-hon-voi-thuong-tuong-trung-toc.json",
+    "chapters": 192,
+    "updatedAt": "2027-01-01T13:46:17.692Z"
+  },
+  "cay-mac-co-cung-co-the-tro-thanh-dai-boss-phan-dien": {
+    "slug": "cay-mac-co-cung-co-the-tro-thanh-dai-boss-phan-dien",
+    "stt": "396",
+    "ten_truyen": "Cây Mắc Cỡ Cũng Có Thể Trở Thành Đại Boss Phản Diện!",
+    "file": "novels/cay-mac-co-cung-co-the-tro-thanh-dai-boss-phan-dien.json",
+    "chapters": 114,
+    "updatedAt": "2027-01-01T13:52:02.891Z"
+  },
+  "bach-ho-ac-doc-va-hac-bao-cam": {
+    "slug": "bach-ho-ac-doc-va-hac-bao-cam",
+    "stt": "397",
+    "ten_truyen": "Bạch Hồ Ác Độc Và Hắc Báo Câm",
+    "file": "novels/bach-ho-ac-doc-va-hac-bao-cam.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T13:52:16.809Z"
+  },
+  "sau-khi-ca-man-phat-len-lien-quy-an-dien-vien": {
+    "slug": "sau-khi-ca-man-phat-len-lien-quy-an-dien-vien",
+    "stt": "398",
+    "ten_truyen": "Sau Khi Cá Mặn Phất Lên Liền Quy Ẩn Điền Viên",
+    "file": "novels/sau-khi-ca-man-phat-len-lien-quy-an-dien-vien.json",
+    "chapters": 81,
+    "updatedAt": "2027-01-01T13:54:12.474Z"
+  },
+  "sau-khi-thieu-gia-gia-thuc-tinh-cung-vai-ac-cuoi-truoc-yeu-sau": {
+    "slug": "sau-khi-thieu-gia-gia-thuc-tinh-cung-vai-ac-cuoi-truoc-yeu-sau",
+    "stt": "399",
+    "ten_truyen": "Sau Khi Thiếu Gia Giả Thức Tỉnh Cùng Vai Ác Cưới Trước Yêu Sau",
+    "file": "novels/sau-khi-thieu-gia-gia-thuc-tinh-cung-vai-ac-cuoi-truoc-yeu-sau.json",
+    "chapters": 93,
+    "updatedAt": "2027-01-01T13:57:54.185Z"
+  },
+  "toi-di-tron-day-dung-tim-toi": {
+    "slug": "toi-di-tron-day-dung-tim-toi",
+    "stt": "400",
+    "ten_truyen": "Tôi Đi Trốn Đây, Đừng Tìm Tôi",
+    "file": "novels/toi-di-tron-day-dung-tim-toi.json",
+    "chapters": 35,
+    "updatedAt": "2027-01-01T13:59:56.975Z"
+  },
+  "sau-khi-beta-van-nguoi-che-song-lai": {
+    "slug": "sau-khi-beta-van-nguoi-che-song-lai",
+    "stt": "401",
+    "ten_truyen": "Sau Khi Beta Vạn Người Chê Sống Lại",
+    "file": "novels/sau-khi-beta-van-nguoi-che-song-lai.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T14:00:38.971Z"
+  },
+  "nho-anh": {
+    "slug": "nho-anh",
+    "stt": "402",
+    "ten_truyen": "Nhớ Anh",
+    "file": "novels/nho-anh.json",
+    "chapters": 36,
+    "updatedAt": "2027-01-01T14:02:15.153Z"
+  },
+  "my-nhan-om-yeu-duoc-dai-gia-hao-mon-nuong-chieu": {
+    "slug": "my-nhan-om-yeu-duoc-dai-gia-hao-mon-nuong-chieu",
+    "stt": "403",
+    "ten_truyen": "Mỹ Nhân Ốm Yếu Được Đại Gia Hào Môn Nuông Chiều",
+    "file": "novels/my-nhan-om-yeu-duoc-dai-gia-hao-mon-nuong-chieu.json",
+    "chapters": 125,
+    "updatedAt": "2027-01-01T14:06:42.507Z"
+  },
+  "doi-thu-mot-mat-mot-con-bien-thanh-bup-be-cua-toi": {
+    "slug": "doi-thu-mot-mat-mot-con-bien-thanh-bup-be-cua-toi",
+    "stt": "404",
+    "ten_truyen": "Đối Thủ Một Mất Một Còn Biến Thành Búp Bê Của Tôi",
+    "file": "novels/doi-thu-mot-mat-mot-con-bien-thanh-bup-be-cua-toi.json",
+    "chapters": 42,
+    "updatedAt": "2027-01-01T14:08:50.245Z"
+  },
+  "ai-la-bach-nguyet-quang": {
+    "slug": "ai-la-bach-nguyet-quang",
+    "stt": "405",
+    "ten_truyen": "Ai Là Bạch Nguyệt Quang",
+    "file": "novels/ai-la-bach-nguyet-quang.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T14:09:02.418Z"
+  },
+  "ngay-thang-ket-hon-voi-hinh-mau-ly-tuong": {
+    "slug": "ngay-thang-ket-hon-voi-hinh-mau-ly-tuong",
+    "stt": "406",
+    "ten_truyen": "Ngày Tháng Kết Hôn Với Hình Mẫu Lý Tưởng",
+    "file": "novels/ngay-thang-ket-hon-voi-hinh-mau-ly-tuong.json",
+    "chapters": 85,
+    "updatedAt": "2027-01-01T14:12:24.219Z"
+  },
+  "nguoi-con-muon-con-trai-khong": {
+    "slug": "nguoi-con-muon-con-trai-khong",
+    "stt": "407",
+    "ten_truyen": "Ngươi Còn Muốn Con Trai Không?",
+    "file": "novels/nguoi-con-muon-con-trai-khong.json",
+    "chapters": 121,
+    "updatedAt": "2027-01-01T14:16:24.712Z"
+  },
+  "day-thi-lan-hai": {
+    "slug": "day-thi-lan-hai",
+    "stt": "408",
+    "ten_truyen": "Dậy Thì Lần Hai",
+    "file": "novels/day-thi-lan-hai.json",
+    "chapters": 6,
+    "updatedAt": "2027-01-01T14:16:42.258Z"
+  },
+  "long-giam": {
+    "slug": "long-giam",
+    "stt": "409",
+    "ten_truyen": "Lồng Giam",
+    "file": "novels/long-giam.json",
+    "chapters": 89,
+    "updatedAt": "2027-01-01T14:22:34.168Z"
+  },
+  "ket-hon-theo-hop-dong-voi-dai-gia-hao-mon": {
+    "slug": "ket-hon-theo-hop-dong-voi-dai-gia-hao-mon",
+    "stt": "410",
+    "ten_truyen": "Kết Hôn Theo Hợp Đồng Với Đại Gia Hào Môn",
+    "file": "novels/ket-hon-theo-hop-dong-voi-dai-gia-hao-mon.json",
+    "chapters": 38,
+    "updatedAt": "2027-01-01T14:25:32.838Z"
+  },
+  "nghien-gia-doi": {
+    "slug": "nghien-gia-doi",
+    "stt": "411",
+    "ten_truyen": "Nghiện Giả Dối",
+    "file": "novels/nghien-gia-doi.json",
+    "chapters": 25,
+    "updatedAt": "2027-01-01T14:26:48.951Z"
+  },
+  "sau-khi-xuyen-sach-toi-voi-cha-cua-vai-ac-he-roi": {
+    "slug": "sau-khi-xuyen-sach-toi-voi-cha-cua-vai-ac-he-roi",
+    "stt": "412",
+    "ten_truyen": "Sau Khi Xuyên Sách, Tôi Với Cha Của Vai Ác HE Rồi",
+    "file": "novels/sau-khi-xuyen-sach-toi-voi-cha-cua-vai-ac-he-roi.json",
+    "chapters": 73,
+    "updatedAt": "2027-01-01T14:30:09.970Z"
+  },
+  "ong-trum-mang-thai-con-cua-bac-si-khuong": {
+    "slug": "ong-trum-mang-thai-con-cua-bac-si-khuong",
+    "stt": "413",
+    "ten_truyen": "Ông Trùm Mang Thai Con Của Bác Sĩ Khương",
+    "file": "novels/ong-trum-mang-thai-con-cua-bac-si-khuong.json",
+    "chapters": 46,
+    "updatedAt": "2027-01-01T14:32:57.306Z"
+  },
+  "sau-khi-linh-khi-phuc-hoi-hon-ma-thanh-mai-truc-ma-bo-ve-roi": {
+    "slug": "sau-khi-linh-khi-phuc-hoi-hon-ma-thanh-mai-truc-ma-bo-ve-roi",
+    "stt": "414",
+    "ten_truyen": "Sau Khi Linh Khí Phục Hồi, Hồn Ma Thanh Mai Trúc Mã Bò Về Rồi!",
+    "file": "novels/sau-khi-linh-khi-phuc-hoi-hon-ma-thanh-mai-truc-ma-bo-ve-roi.json",
+    "chapters": 36,
+    "updatedAt": "2027-01-01T14:34:49.279Z"
+  },
+  "oan-gia-cung-phong": {
+    "slug": "oan-gia-cung-phong",
+    "stt": "415",
+    "ten_truyen": "Oan Gia Cùng Phòng",
+    "file": "novels/oan-gia-cung-phong.json",
+    "chapters": 6,
+    "updatedAt": "2027-01-01T14:35:07.470Z"
+  },
+  "sau-tam-kinh-dinh-menh": {
+    "slug": "sau-tam-kinh-dinh-menh",
+    "stt": "416",
+    "ten_truyen": "Sau Tấm Kính Định Mệnh",
+    "file": "novels/sau-tam-kinh-dinh-menh.json",
+    "chapters": 8,
+    "updatedAt": "2027-01-01T14:35:48.378Z"
+  },
+  "be-con-cua-toi-dau-roi": {
+    "slug": "be-con-cua-toi-dau-roi",
+    "stt": "417",
+    "ten_truyen": "Bé Con Của Tôi Đâu Rồi",
+    "file": "novels/be-con-cua-toi-dau-roi.json",
+    "chapters": 4,
+    "updatedAt": "2027-01-01T14:35:57.161Z"
+  },
+  "song-lai-thanh-quyen-than": {
+    "slug": "song-lai-thanh-quyen-than",
+    "stt": "418",
+    "ten_truyen": "Sống Lại Thành Quyền Thần",
+    "file": "novels/song-lai-thanh-quyen-than.json",
+    "chapters": 87,
+    "updatedAt": "2027-01-01T14:39:47.786Z"
+  },
+  "cong-chinh-doi-ga-ngay-tai-cho": {
+    "slug": "cong-chinh-doi-ga-ngay-tai-cho",
+    "stt": "419",
+    "ten_truyen": "Công Chính Đòi Gả Ngay Tại Chỗ",
+    "file": "novels/cong-chinh-doi-ga-ngay-tai-cho.json",
+    "chapters": 47,
+    "updatedAt": "2027-01-01T14:41:43.178Z"
+  },
+  "sau-dem-khong-ve-nha-cung-trai-la": {
+    "slug": "sau-dem-khong-ve-nha-cung-trai-la",
+    "stt": "420",
+    "ten_truyen": "Sau Đêm Không Về Nhà Cùng Trai Lạ",
+    "file": "novels/sau-dem-khong-ve-nha-cung-trai-la.json",
+    "chapters": 64,
+    "updatedAt": "2027-01-01T14:44:58.230Z"
+  },
+  "toi-vi-tong-tai-ma-lo-lang-den-quan-ruot": {
+    "slug": "toi-vi-tong-tai-ma-lo-lang-den-quan-ruot",
+    "stt": "421",
+    "ten_truyen": "Tôi Vì Tổng Tài Mà Lo Lắng Đến Quặn Ruột",
+    "file": "novels/toi-vi-tong-tai-ma-lo-lang-den-quan-ruot.json",
+    "chapters": 66,
+    "updatedAt": "2027-01-01T14:47:29.931Z"
+  },
+  "thuyen-thu": {
+    "slug": "thuyen-thu",
+    "stt": "422",
+    "ten_truyen": "Thuyền Thu",
+    "file": "novels/thuyen-thu.json",
+    "chapters": 8,
+    "updatedAt": "2027-01-01T14:48:05.141Z"
+  },
+  "thuong-than-va-dang-xa-cung-nhau-nuoi-con": {
+    "slug": "thuong-than-va-dang-xa-cung-nhau-nuoi-con",
+    "stt": "423",
+    "ten_truyen": "Thượng Thần Và Đằng Xà Cùng Nhau Nuôi Con",
+    "file": "novels/thuong-than-va-dang-xa-cung-nhau-nuoi-con.json",
+    "chapters": 24,
+    "updatedAt": "2027-01-01T14:49:06.569Z"
+  },
+  "vo-nuoi-mang-than-phan-alpha-gia": {
+    "slug": "vo-nuoi-mang-than-phan-alpha-gia",
+    "stt": "424",
+    "ten_truyen": "Vợ Nuôi Mang Thân Phận Alpha Giả",
+    "file": "novels/vo-nuoi-mang-than-phan-alpha-gia.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T14:49:29.133Z"
+  },
+  "mang-theo-be-con-chay-nan": {
+    "slug": "mang-theo-be-con-chay-nan",
+    "stt": "425",
+    "ten_truyen": "Mang Theo Bé Con Chạy Nạn",
+    "file": "novels/mang-theo-be-con-chay-nan.json",
+    "chapters": 117,
+    "updatedAt": "2027-01-01T14:54:02.209Z"
+  },
+  "mot-doi-bi-anh-giu-lai": {
+    "slug": "mot-doi-bi-anh-giu-lai",
+    "stt": "426",
+    "ten_truyen": "Một Đời Bị Anh Giữ Lại",
+    "file": "novels/mot-doi-bi-anh-giu-lai.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T14:54:19.620Z"
+  },
+  "toi-vay-ma-lai-la-phao-hoi-sao": {
+    "slug": "toi-vay-ma-lai-la-phao-hoi-sao",
+    "stt": "427",
+    "ten_truyen": "Tôi Vậy Mà Lại Là Pháo Hôi Sao",
+    "file": "novels/toi-vay-ma-lai-la-phao-hoi-sao.json",
+    "chapters": 25,
+    "updatedAt": "2027-01-01T14:55:00.488Z"
+  },
+  "ngoi-vi-hoang-de-nhat-dinh-phai-la-cua-ta-sao": {
+    "slug": "ngoi-vi-hoang-de-nhat-dinh-phai-la-cua-ta-sao",
+    "stt": "428",
+    "ten_truyen": "Ngôi Vị Hoàng Đế Nhất Định Phải Là Của Ta Sao?",
+    "file": "novels/ngoi-vi-hoang-de-nhat-dinh-phai-la-cua-ta-sao.json",
+    "chapters": 85,
+    "updatedAt": "2027-01-01T14:57:46.562Z"
+  },
+  "cuu-nho-cuu-nho-may-gio-roi": {
+    "slug": "cuu-nho-cuu-nho-may-gio-roi",
+    "stt": "429",
+    "ten_truyen": "Cừu Nhỏ, Cừu Nhỏ, Mấy Giờ Rồi?",
+    "file": "novels/cuu-nho-cuu-nho-may-gio-roi.json",
+    "chapters": 62,
+    "updatedAt": "2027-01-01T14:59:42.431Z"
+  },
+  "tieu-thi-ve-luon-muon-om-con-bo-tron": {
+    "slug": "tieu-thi-ve-luon-muon-om-con-bo-tron",
+    "stt": "430",
+    "ten_truyen": "Tiểu Thị Vệ Luôn Muốn Ôm Con Bỏ Trốn",
+    "file": "novels/tieu-thi-ve-luon-muon-om-con-bo-tron.json",
+    "chapters": 7,
+    "updatedAt": "2027-01-01T14:59:58.267Z"
+  },
+  "ong-xa-tong-tai-cua-du-cong-mat-tri-nho-roi": {
+    "slug": "ong-xa-tong-tai-cua-du-cong-mat-tri-nho-roi",
+    "stt": "431",
+    "ten_truyen": "Ông Xã Tổng Tài Của Dụ Công Mất Trí Nhớ Rồi",
+    "file": "novels/ong-xa-tong-tai-cua-du-cong-mat-tri-nho-roi.json",
+    "chapters": 79,
+    "updatedAt": "2027-01-01T15:03:43.501Z"
+  },
+  "nhien-trieu": {
+    "slug": "nhien-trieu",
+    "stt": "432",
+    "ten_truyen": "Nhiên Triều",
+    "file": "novels/nhien-trieu.json",
+    "chapters": 86,
+    "updatedAt": "2027-01-01T15:06:33.252Z"
+  },
+  "xuyen-thu-chi-ba-ai-doc-the": {
+    "slug": "xuyen-thu-chi-ba-ai-doc-the",
+    "stt": "433",
+    "ten_truyen": "Xuyên Thư Chi Bá Ái Độc Thê",
+    "file": "novels/xuyen-thu-chi-ba-ai-doc-the.json",
+    "chapters": 670,
+    "updatedAt": "2027-01-01T15:31:24.803Z"
+  },
+  "meo-nha-toi-biet-lon-nhao-ra-sau": {
+    "slug": "meo-nha-toi-biet-lon-nhao-ra-sau",
+    "stt": "434",
+    "ten_truyen": "Mèo Nhà Tôi Biết Lộn Nhào Ra Sau",
+    "file": "novels/meo-nha-toi-biet-lon-nhao-ra-sau.json",
+    "chapters": 37,
+    "updatedAt": "2027-01-01T15:32:30.814Z"
+  },
+  "neon-nhat-mau": {
+    "slug": "neon-nhat-mau",
+    "stt": "435",
+    "ten_truyen": "Neon Nhạt Màu",
+    "file": "novels/neon-nhat-mau.json",
+    "chapters": 86,
+    "updatedAt": "2027-01-01T15:36:31.487Z"
+  },
+  "mua-axit": {
+    "slug": "mua-axit",
+    "stt": "436",
+    "ten_truyen": "Mưa Axit",
+    "file": "novels/mua-axit.json",
+    "chapters": 28,
+    "updatedAt": "2027-01-01T15:37:41.281Z"
+  },
+  "con-cat-vung-lay": {
+    "slug": "con-cat-vung-lay",
+    "stt": "437",
+    "ten_truyen": "Cồn Cát Vùng Lầy",
+    "file": "novels/con-cat-vung-lay.json",
+    "chapters": 68,
+    "updatedAt": "2027-01-01T15:42:04.129Z"
+  },
+  "vat-thay-the": {
+    "slug": "vat-thay-the",
+    "stt": "438",
+    "ten_truyen": "Vật Thay Thế",
+    "file": "novels/vat-thay-the.json",
+    "chapters": 71,
+    "updatedAt": "2027-01-01T15:46:01.549Z"
+  },
+  "vat-de-vo": {
+    "slug": "vat-de-vo",
+    "stt": "439",
+    "ten_truyen": "Vật Dễ Vỡ",
+    "file": "novels/vat-de-vo.json",
+    "chapters": 99,
+    "updatedAt": "2027-01-01T15:50:56.719Z"
+  },
+  "duong-ve": {
+    "slug": "duong-ve",
+    "stt": "440",
+    "ten_truyen": "Đường Về",
+    "file": "novels/duong-ve.json",
+    "chapters": 84,
+    "updatedAt": "2027-01-01T15:55:34.861Z"
+  },
+  "hoa-ra-toi-khong-mac-benh-tam-than": {
+    "slug": "hoa-ra-toi-khong-mac-benh-tam-than",
+    "stt": "441",
+    "ten_truyen": "Hóa Ra Tôi Không Mắc Bệnh Tâm Thần",
+    "file": "novels/hoa-ra-toi-khong-mac-benh-tam-than.json",
+    "chapters": 171,
+    "updatedAt": "2027-01-01T16:02:49.841Z"
+  },
+  "ca-man-am-ve-lam-cong-hang-ngay": {
+    "slug": "ca-man-am-ve-lam-cong-hang-ngay",
+    "stt": "442",
+    "ten_truyen": "Cá Mặn Ám Vệ Làm Công Hàng Ngày",
+    "file": "novels/ca-man-am-ve-lam-cong-hang-ngay.json",
+    "chapters": 200,
+    "updatedAt": "2027-01-01T16:10:32.322Z"
+  },
+  "alpha-tong-tai-khac-dau-ca-doi": {
+    "slug": "alpha-tong-tai-khac-dau-ca-doi",
+    "stt": "443",
+    "ten_truyen": "Alpha Tổng Tài Khắc Dấu Cả Đời",
+    "file": "novels/alpha-tong-tai-khac-dau-ca-doi.json",
+    "chapters": 10,
+    "updatedAt": "2027-01-01T16:10:55.569Z"
+  },
+  "dem-say-de-lai-mot-dau-vet": {
+    "slug": "dem-say-de-lai-mot-dau-vet",
+    "stt": "444",
+    "ten_truyen": "Đêm Say Để Lại Một Dấu Vết",
+    "file": "novels/dem-say-de-lai-mot-dau-vet.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T16:11:13.207Z"
+  },
+  "chien-tranh-voi-chinh-minh": {
+    "slug": "chien-tranh-voi-chinh-minh",
+    "stt": "445",
+    "ten_truyen": "Chiến Tranh Với Chính Mình",
+    "file": "novels/chien-tranh-voi-chinh-minh.json",
+    "chapters": 11,
+    "updatedAt": "2027-01-01T16:11:44.942Z"
+  },
+  "canh-chim-lu-hanh-mua-dong": {
+    "slug": "canh-chim-lu-hanh-mua-dong",
+    "stt": "446",
+    "ten_truyen": "Cánh Chim Lữ Hành Mùa Đông",
+    "file": "novels/canh-chim-lu-hanh-mua-dong.json",
+    "chapters": 56,
+    "updatedAt": "2027-01-01T16:13:53.083Z"
+  },
+  "nuong-chieu-tinh-xau": {
+    "slug": "nuong-chieu-tinh-xau",
+    "stt": "447",
+    "ten_truyen": "Nuông Chiều Tính Xấu",
+    "file": "novels/nuong-chieu-tinh-xau.json",
+    "chapters": 87,
+    "updatedAt": "2027-01-01T16:17:05.875Z"
+  },
+  "phao-hoi-phat-he-bi-ep-cuu-roi-phan-dien-dien-loan": {
+    "slug": "phao-hoi-phat-he-bi-ep-cuu-roi-phan-dien-dien-loan",
+    "stt": "448",
+    "ten_truyen": "Pháo Hôi Phật Hệ Bị Ép Cứu Rỗi Phản Diện Điên Loạn",
+    "file": "novels/phao-hoi-phat-he-bi-ep-cuu-roi-phan-dien-dien-loan.json",
+    "chapters": 89,
+    "updatedAt": "2027-01-01T16:21:49.898Z"
+  },
+  "dien-ha-than-mang-benh-tat-van-giau-phong-mang": {
+    "slug": "dien-ha-than-mang-benh-tat-van-giau-phong-mang",
+    "stt": "449",
+    "ten_truyen": "Điện Hạ Thân Mang Bệnh Tật Vẫn Giấu Phong Mang",
+    "file": "novels/dien-ha-than-mang-benh-tat-van-giau-phong-mang.json",
+    "chapters": 93,
+    "updatedAt": "2027-01-01T16:28:47.597Z"
+  },
+  "tieu-gia-cua-toi": {
+    "slug": "tieu-gia-cua-toi",
+    "stt": "450",
+    "ten_truyen": "Tiểu Gia Của Tôi",
+    "file": "novels/tieu-gia-cua-toi.json",
+    "chapters": 68,
+    "updatedAt": "2027-01-01T16:32:56.265Z"
+  },
+  "ket-cuc-khi-nhan-nham-phan-dien-dien-chap": {
+    "slug": "ket-cuc-khi-nhan-nham-phan-dien-dien-chap",
+    "stt": "451",
+    "ten_truyen": "Kết Cục Khi Nhận Nhầm Phản Diện Điên Chấp!",
+    "file": "novels/ket-cuc-khi-nhan-nham-phan-dien-dien-chap.json",
+    "chapters": 199,
+    "updatedAt": "2027-01-01T16:41:05.893Z"
+  },
+  "theo-duoi-dinh-cap-alpha-tu-bat-dau-den-bo-cuoc": {
+    "slug": "theo-duoi-dinh-cap-alpha-tu-bat-dau-den-bo-cuoc",
+    "stt": "452",
+    "ten_truyen": "Theo Đuổi Đỉnh Cấp Alpha Từ Bắt Đầu Đến Bỏ Cuộc",
+    "file": "novels/theo-duoi-dinh-cap-alpha-tu-bat-dau-den-bo-cuoc.json",
+    "chapters": 93,
+    "updatedAt": "2027-01-01T16:44:42.183Z"
+  },
+  "vai-ac-tan-tat-cung-nuoi-nhan-ngu-sao": {
+    "slug": "vai-ac-tan-tat-cung-nuoi-nhan-ngu-sao",
+    "stt": "453",
+    "ten_truyen": "Vai Ác Tàn Tật Cũng Nuôi Nhân Ngư Sao",
+    "file": "novels/vai-ac-tan-tat-cung-nuoi-nhan-ngu-sao.json",
+    "chapters": 49,
+    "updatedAt": "2027-01-01T16:46:40.493Z"
+  },
+  "tuyet-doi-khong-the-cham": {
+    "slug": "tuyet-doi-khong-the-cham",
+    "stt": "454",
+    "ten_truyen": "Tuyệt Đối Không Thể Chạm",
+    "file": "novels/tuyet-doi-khong-the-cham.json",
+    "chapters": 12,
+    "updatedAt": "2027-01-01T16:47:02.168Z"
+  },
+  "ban-trai-nguy-hiem-trong-the-gioi-quy-di": {
+    "slug": "ban-trai-nguy-hiem-trong-the-gioi-quy-di",
+    "stt": "455",
+    "ten_truyen": "Bạn Trai Nguy Hiểm Trong Thế Giới Quỷ Dị",
+    "file": "novels/ban-trai-nguy-hiem-trong-the-gioi-quy-di.json",
+    "chapters": 89,
+    "updatedAt": "2027-01-01T16:50:46.389Z"
+  },
+  "than-y-tinh-te": {
+    "slug": "than-y-tinh-te",
+    "stt": "456",
+    "ten_truyen": "Thần Y Tinh Tế",
+    "file": "novels/than-y-tinh-te.json",
+    "chapters": 199,
+    "updatedAt": "2027-01-01T16:55:22.498Z"
+  },
+  "sau-khi-xuyen-thanh-thieu-gia-gia-ca-nha-deu-trong-sinh": {
+    "slug": "sau-khi-xuyen-thanh-thieu-gia-gia-ca-nha-deu-trong-sinh",
+    "stt": "457",
+    "ten_truyen": "Sau Khi Xuyên Thành Thiếu Gia Giả Cả Nhà Đều Trọng Sinh",
+    "file": "novels/sau-khi-xuyen-thanh-thieu-gia-gia-ca-nha-deu-trong-sinh.json",
+    "chapters": 86,
+    "updatedAt": "2027-01-01T16:57:17.103Z"
+  },
+  "cho-em-huy-hon-rat-lau-roi": {
+    "slug": "cho-em-huy-hon-rat-lau-roi",
+    "stt": "458",
+    "ten_truyen": "Chờ Em Hủy Hôn Rất Lâu Rồi",
+    "file": "novels/cho-em-huy-hon-rat-lau-roi.json",
+    "chapters": 86,
+    "updatedAt": "2027-01-01T16:59:19.300Z"
+  },
+  "ho-ly-hang-ngay-xuong-nui": {
+    "slug": "ho-ly-hang-ngay-xuong-nui",
+    "stt": "459",
+    "ten_truyen": "Hồ Ly Hằng Ngày Xuống Núi",
+    "file": "novels/ho-ly-hang-ngay-xuong-nui.json",
+    "chapters": 80,
+    "updatedAt": "2027-01-01T17:01:15.770Z"
+  },
+  "yeu-thay-qua-man-hinh": {
+    "slug": "yeu-thay-qua-man-hinh",
+    "stt": "460",
+    "ten_truyen": "Yêu Thầy Qua Màn Hình",
+    "file": "novels/yeu-thay-qua-man-hinh.json",
+    "chapters": 9,
+    "updatedAt": "2027-01-01T17:01:25.896Z"
+  },
+  "alpha-nho-dang-thuong-cua-hao-mon-mang-bau-roi": {
+    "slug": "alpha-nho-dang-thuong-cua-hao-mon-mang-bau-roi",
+    "stt": "461",
+    "ten_truyen": "Alpha Nhỏ Đáng Thương Của Hào Môn Mang Bầu Rồi",
+    "file": "novels/alpha-nho-dang-thuong-cua-hao-mon-mang-bau-roi.json",
+    "chapters": 70,
+    "updatedAt": "2027-01-01T17:02:58.071Z"
   }
 }
